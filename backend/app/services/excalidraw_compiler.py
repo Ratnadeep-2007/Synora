@@ -1,9 +1,12 @@
 import hashlib
+import base64
 import logging
+import xml.etree.ElementTree as ET
 from typing import Any, Dict, List, Optional, Tuple
 
 from app.core.exceptions import SynesisException
 from app.schemas.visual_plan import VisualNode, VisualPlan, VisualRelationship
+from app.services.agent_visual_service import vector_asset
 
 logger = logging.getLogger(__name__)
 
@@ -409,6 +412,20 @@ class ExcalidrawCompiler:
         # Positioning is deliberately fixed here: diagrams/visuals stay left,
         # the living written notebook stays on the right.
         diagram_right = BASE_X + 360
+        # Mermaid descriptors need real width: the browser renderer
+        # scales the converted diagram into the reserved box below,
+        # so widen the visual zone (pushing the notebook right)
+        # when a diagram is planned.
+        for _viz in getattr(plan, "visualizations", []) or []:
+            _viz_content = (
+                _viz.get("content") if isinstance(_viz, dict)
+                else getattr(_viz, "content", None)
+            )
+            if isinstance(_viz_content, dict) and str(
+                _viz_content.get("mermaid") or _viz_content.get("svg") or ""
+            ).strip():
+                diagram_right = BASE_X + 900
+                break
         if positions:
             diagram_right = max(diagram_right, max(x + NODE_WIDTH for x, _ in positions.values()))
         notes_x = diagram_right + 120
@@ -478,13 +495,28 @@ class ExcalidrawCompiler:
             current_height = 96
             max_page_height = 2200
 
+            def unique_note_id(raw: str, used: set) -> str:
+                candidate = raw
+                occurrence = 2
+                while candidate in used:
+                    candidate = f"{raw}__occurrence_{occurrence}"
+                    occurrence += 1
+                used.add(candidate)
+                return candidate
+
+            used_section_ids: set = set()
+
             for section in ordered_sections:
                 sec = dict(section)
+                sec["id"] = unique_note_id(str(sec.get("id") or f"section_{len(used_section_ids)}"), used_section_ids)
                 blocks = [
                     block.model_dump(mode="json") if hasattr(block, "model_dump") else dict(block)
                     for block in (sec.get("blocks") or [])
                 ]
                 blocks = [b for b in blocks if _block_text(b) or str(b.get("block_type") or "").lower() == "divider"]
+                used_block_ids: set = set()
+                for block_index, block in enumerate(blocks):
+                    block["id"] = unique_note_id(str(block.get("id") or f"block_{block_index}"), used_block_ids)
                 if not blocks:
                     continue
                 if meeting_document and sec.get("id") == "meeting_transcript_appendix" and current_page:
@@ -970,12 +1002,94 @@ class ExcalidrawCompiler:
             kind = str(v.get("kind") or "custom")
             primitives = v.get("elements") or []
             vx = BASE_X
-            vy = visual_base_y + v_index * 260
+            vy = visual_base_y
+            viz_element_start = len(elements)
             # Stay entirely inside the visual side of the canvas. The notes
             # boundary is computed above, so custom visuals can be any shape
             # without crossing into the written notebook.
             vw = max(320, min(900, notes_x - BASE_X - 60))
             vh = 220
+
+            _content = v.get("content") or {}
+            svg_source = str(_content.get("svg") or "").strip() if isinstance(_content, dict) else ""
+            if svg_source:
+                try:
+                    if not v.get("evidence_ids"):
+                        raise ValueError("Artwork requires source evidence")
+                    asset, source_width, source_height = vector_asset(svg_source)
+                    sanitized_svg = base64.b64decode(asset["dataURL"].split(",", 1)[1]).decode("utf-8")
+                    svg_root = ET.fromstring(sanitized_svg)
+                    def has_connections(root):
+                        if root.tag.split("}")[-1] in {"defs", "marker", "clipPath"}:
+                            return False
+                        return root.tag.split("}")[-1] in {"line", "polyline", "path"} or any(has_connections(child) for child in root)
+                    image_height = vw * source_height / source_width
+                    digest = hashlib.sha1(vid.encode("utf-8")).hexdigest()[:12]
+                    elements.append({
+                        "id": f"visual_{digest}_image", "type": "image",
+                        "x": vx, "y": vy, "width": vw, "height": image_height,
+                        "fileId": asset["id"], "status": "saved", "scale": [1, 1], "crop": None,
+                        "angle": 0, "groupIds": [], "strokeColor": "transparent",
+                        "backgroundColor": "transparent", "fillStyle": "solid",
+                        "strokeWidth": 1, "roughness": 0, "opacity": 100,
+                        "isDeleted": False, "customData": {
+                            "diagramAsset": asset,
+                            "visual": {"type": "agent_visual_notebook", "visualization_id": vid,
+                                       "evidence_ids": v["evidence_ids"],
+                                       "support_type": v.get("support_type") or "explicit",
+                                       "has_connections": has_connections(svg_root),
+                                       "summary": _content.get("fallback_text") or v.get("purpose") or "",
+                                       "svg_source": sanitized_svg},
+                        },
+                    })
+                    visual_base_y = vy + image_height + 48
+                    continue
+                except (ValueError, TypeError, ArithmeticError) as exc:
+                    logger.warning("Agent artwork rejected: %s", str(exc))
+                    _content = {"text": "Visual image unavailable; review linked sources. " + str(_content.get("fallback_text") or v.get("purpose") or "")}
+                    v["content"] = _content
+            mermaid_source = (
+                str(_content.get("mermaid") or "").strip()
+                if isinstance(_content, dict) else ""
+            )
+            if mermaid_source:
+                # Reserve real geometry inside the project boundary.
+                # The browser converts this descriptor with the bundled
+                # Mermaid renderer; this wrapped text is the persisted,
+                # readable fallback if conversion is unavailable.
+                fallback = str(
+                    _content.get("fallback_text") or v.get("purpose")
+                    or v.get("title") or kind
+                )
+                _title = str(v.get("title") or "").strip()
+                if _title and _title not in fallback:
+                    fallback = _title + "\n" + fallback
+                fallback = _wrap_text(fallback, vw - 36, 18)
+                reserved_h = max(480, 24 * len(fallback.split("\n")) + 48)
+                digest = hashlib.sha1(vid.encode("utf-8")).hexdigest()[:12]
+                elements.append({
+                    "id": f"visual_{digest}_mermaid", "type": "text",
+                    "x": vx, "y": vy, "width": vw, "height": reserved_h,
+                    "text": fallback, "originalText": fallback,
+                    "fontSize": 18, "fontFamily": 1, "textAlign": "left",
+                    "verticalAlign": "top", "lineHeight": 1.35,
+                    "autoResize": False, "angle": 0, "groupIds": [],
+                    "strokeColor": "#1f3a34",
+                    "backgroundColor": "transparent",
+                    "fillStyle": "solid", "strokeWidth": 1, "roughness": 0,
+                    "opacity": 100, "isDeleted": False,
+                    "customData": {"visual": {
+                        "type": "mermaid_diagram",
+                        "visualization_id": vid,
+                        "mermaid": mermaid_source, "kind": kind,
+                        "evidence_ids": [
+                            str(e) for e in (v.get("evidence_ids") or [])
+                        ][:4],
+                        "support_type": v.get("support_type") or "inferred",
+                    }},
+                })
+                visual_base_y = vy + reserved_h + 48
+                continue
 
             if not primitives:
                 # A custom visualization is still allowed to be semantic-only.
@@ -1286,6 +1400,17 @@ class ExcalidrawCompiler:
                         "isDeleted": False,
                         "customData": {"visual": {"type": "freeform_visual_connector_label", "visualization_id": vid}},
                     })
+
+            # Stack the next composition below everything this one
+            # emitted, so tall visuals never overlap.
+            if len(elements) > viz_element_start:
+                visual_base_y = max(
+                    visual_base_y,
+                    max(
+                        float(e.get("y", 0)) + float(e.get("height", 0))
+                        for e in elements[viz_element_start:]
+                    ),
+                ) + 48
 
         self.validate_scene(elements)
         return elements

@@ -1,0 +1,217 @@
+[
+  {
+    "id": "tent_0509beb54b9b",
+    "source": "Stock Changes के लिए",
+    "english": "For stock changes"
+  },
+  {
+    "id": "tent_13cac2af8597",
+    "source": "MongoDB का",
+    "english": "MongoDB's"
+  },
+  {
+    "id": "tent_1949d5c14486",
+    "source": "हम लोग frappe agent यूज़ करेंगे यहाँ पर, you know, helping agents",
+    "english": "We will use a frappe agent here, you know, helping agents"
+  },
+  {
+    "id": "tent_1b0652e2c5d4",
+    "source": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+    "english": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes"
+  },
+  {
+    "id": "tent_1bb27e708992",
+    "source": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+    "english": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database"
+  },
+  {
+    "id": "tent_23eaa4d3145e",
+    "source": "जो correction submit करेगा, वो खुद उससे approve नहीं कर सकता है",
+    "english": "The person who submits the correction cannot approve it themselves"
+  },
+  {
+    "id": "tent_27af2cf69f9a",
+    "source": "For Nimbus cold chain",
+    "english": "For Nimbus cold chain"
+  },
+  {
+    "id": "tent_28c7ae96011a",
+    "source": "इस Release के लिए",
+    "english": "For this release"
+  },
+  {
+    "id": "tent_35ec2a65716f",
+    "source": "Now switching to different project",
+    "english": "Now switching to different project"
+  },
+  {
+    "id": "tent_3cba3d2cf44b",
+    "source": "Nimbus के लिए 50,000 रुपे का बचेट प्रक्सव है",
+    "english": "There is a budget of 50,000 rupees for Nimbus"
+  },
+  {
+    "id": "tent_41d5fdf07e4d",
+    "source": "लेकिन वो अभी अपरूट नहीं है",
+    "english": "But it is not yet approved"
+  },
+  {
+    "id": "tent_47e2dad57da8",
+    "source": "trucks need temporary sensor",
+    "english": "trucks need temporary sensor"
+  },
+  {
+    "id": "tent_4b91539e758a",
+    "source": "Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres",
+    "english": "Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres"
+  },
+  {
+    "id": "tent_550b5c6d600e",
+    "source": "Transcription ज़रूरी है.",
+    "english": "Transcription is required"
+  },
+  {
+    "id": "tent_55c2ad98cf95",
+    "source": "Harbor Inventory Demo, Supplier Derivory Csv Preview Mee Dikhaayega",
+    "english": "Harbor Inventory Demo, Supplier Derivory CSV preview will be shown"
+  },
+  {
+    "id": "tent_5e42060ba18a",
+    "source": "अभी scenario में बना है",
+    "english": "It is currently built in the scenario"
+  },
+  {
+    "id": "tent_5f5054fe9cfb",
+    "source": "Nobody can approve their own correction",
+    "english": "Nobody can approve their own correction"
+  },
+  {
+    "id": "tent_63b8894932cc",
+    "source": "उसमें हम automation कर लेंगे",
+    "english": "We will automate it"
+  },
+  {
+    "id": "tent_71be22b6f95e",
+    "source": "कोई भी manual stock correction नहीं होगा",
+    "english": "There will be no manual stock correction"
+  },
+  {
+    "id": "tent_7655ec60cbd3",
+    "source": "Harbor inventory demo में stop मिलना सबसे बड़ा ब्लोकर",
+    "english": "The biggest blocker in the Harbor inventory demo is getting a stop"
+  },
+  {
+    "id": "tent_7ead4cf00bb4",
+    "source": "क्योंकि",
+    "english": "Because"
+  },
+  {
+    "id": "tent_86ea7ff4c7e2",
+    "source": "This is the hard rule",
+    "english": "This is the hard rule"
+  },
+  {
+    "id": "tent_87c245ac28da",
+    "source": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+    "english": "Harbor mail should alert the manager immediately when low stock occurs"
+  },
+  {
+    "id": "tent_90a519cf650f",
+    "source": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+    "english": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason"
+  },
+  {
+    "id": "tent_94c8b47a853b",
+    "source": "Nimbus successful project होने वाला है",
+    "english": "Nimbus will become a successful project"
+  },
+  {
+    "id": "tent_9714409cd134",
+    "source": "Kripia, In Notes को Harbor में मत लिखना",
+    "english": "Kripia, do not write In Notes in Harbor"
+  },
+  {
+    "id": "tent_9ff6375a1f68",
+    "source": "Warehouse manager की मजोरी के बिना",
+    "english": "Without the warehouse manager's approval"
+  },
+  {
+    "id": "tent_a1fd6733dda6",
+    "source": "धन्यवाद",
+    "english": "Thank you"
+  },
+  {
+    "id": "tent_ac609b081f62",
+    "source": "and Warehouse Inventory Project",
+    "english": "and Warehouse Inventory Project"
+  },
+  {
+    "id": "tent_addf89570b2a",
+    "source": "Nimbus cold chain",
+    "english": "Nimbus cold chain"
+  },
+  {
+    "id": "tent_b1ab275aa26c",
+    "source": "Confirm Postgres SQL ही रहेगा.",
+    "english": "Confirm Postgres SQL will remain"
+  },
+  {
+    "id": "tent_b9b5f695b4c9",
+    "source": "आज की मिटिंग यही कतम होती है",
+    "english": "This is the end of today's meeting"
+  },
+  {
+    "id": "tent_bc50dbbd3063",
+    "source": "बना ही नहीं है",
+    "english": "It has not been built"
+  },
+  {
+    "id": "tent_bf7847fcfaae",
+    "source": "उसके बाद ही stock बदलेगा",
+    "english": "Only after that will the stock change"
+  },
+  {
+    "id": "tent_c911115c8f56",
+    "source": "reject किया जाता है",
+    "english": "is rejected"
+  },
+  {
+    "id": "tent_c9607fc55290",
+    "source": "This meeting is about Harbor Inventory Demo",
+    "english": "This meeting is about Harbor Inventory Demo"
+  },
+  {
+    "id": "tent_cae87f129841",
+    "source": "धन्यवाद",
+    "english": "Thank you"
+  },
+  {
+    "id": "tent_cb3d1ddc9ce8",
+    "source": "यह harbor की बात नहीं है",
+    "english": "This is not a Harbor issue"
+  },
+  {
+    "id": "tent_d8842ee2ede9",
+    "source": "May stock dashboard 30 October 2026 taw bana longka",
+    "english": "May stock dashboard 30 October 2026 taw bana longka"
+  },
+  {
+    "id": "tent_def8f3d7b8b7",
+    "source": "for refrigerated machines delivery",
+    "english": "for refrigerated machines delivery"
+  },
+  {
+    "id": "tent_e57a2da018e8",
+    "source": "We must block shipping until inventory connection passes",
+    "english": "We must block shipping until inventory connection passes"
+  },
+  {
+    "id": "tent_e6932f928100",
+    "source": "परस्तव",
+    "english": "Parastav"
+  },
+  {
+    "id": "tent_f4128961f220",
+    "source": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+    "english": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes"
+  }
+]

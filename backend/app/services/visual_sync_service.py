@@ -96,11 +96,12 @@ class VisualSyncService:
         db: Session,
         actor_id: str = "visual_sync_loop",
         tenant_id: str = "default_tenant",
+        force: bool = False,
     ) -> Dict[str, Any]:
         from app.models.evidence import Evidence
         from app.models.project import Project
         from app.services.project_state_service import ProjectStateService
-        from app.services.visual_plan_service import VisualPlanService
+        from app.services.visual_plan_service import VisualPlanService, VISUAL_PLAN_VERSION
         from app.services.visual_revision_service import VisualRevisionService
         from app.services.excalidraw_compiler import ExcalidrawCompiler, ExcalidrawCompileError
 
@@ -134,7 +135,7 @@ class VisualSyncService:
                 evidence_snippets.append({"id": row.id, "content": content, "source": getattr(row, "source", None)})
 
         input_fingerprint = hashlib.sha256(json.dumps({
-            "version": "english-canvas-inputs-v1", "state": state_summary,
+            "version": VISUAL_PLAN_VERSION, "state": state_summary,
             "profile": [project.name, project.description], "evidence": evidence_snippets,
             "human_scene": [element for element in base_scene if not _is_agent_managed(element)],
             "provider": settings.LLM_PROVIDER, "model": settings.GROQ_MODEL,
@@ -146,7 +147,7 @@ class VisualSyncService:
                 previous = json.loads(current_rev.app_state_json or "{}").get("living_canvas", {})
             except (TypeError, ValueError, AttributeError):
                 pass
-        if previous.get("input_fingerprint") == input_fingerprint:
+        if not force and previous.get("input_fingerprint") == input_fingerprint:
             created = getattr(current_rev, "created_at", None)
             if created and created.tzinfo is None:
                 created = created.replace(tzinfo=timezone.utc)

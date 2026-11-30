@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@excalidraw/excalidraw": "^0.18.1",
+    "@excalidraw/mermaid-to-excalidraw": "2.2.2",
     "@neondatabase/auth": "^0.5.0-beta",
     "@tanstack/react-query": "^5.103.2",
     "@xyflow/react": "^12.11.6",

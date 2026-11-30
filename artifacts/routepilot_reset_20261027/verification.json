@@ -1,0 +1,28 @@
+{
+  "project_canvas": {
+    "version": 2,
+    "elements": 57,
+    "arrows": 7,
+    "ai_status": null
+  },
+  "meeting_canvas": {
+    "version": 2,
+    "elements": 109,
+    "arrows": 12,
+    "ai_status": "ai"
+  },
+  "memory_version": 2,
+  "visible_projects": [
+    {
+      "id": "proj_2feb46e3",
+      "name": "RoutePilot Portal - Sample 2026-10-27"
+    }
+  ],
+  "counts": {
+    "evidence": 12,
+    "candidate_knowledge": 12,
+    "source_events": 12,
+    "project_state_versions": 2
+  },
+  "database_file": "E:\\webstack\\trikaal\\Synora\\synora.db"
+}

@@ -1,0 +1,2307 @@
+{
+  "hasMore": true,
+  "logs": [
+    {
+      "id": "3b7f2951-70d7-4a70-95d8-dcb9d8e1fcdf",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.16",
+      "timestamp": "2026-10-18T15:32:00.923201832Z"
+    },
+    {
+      "id": "de832d62-f26c-44d5-96d2-88e816c7e5f8",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:00.923203682Z"
+    },
+    {
+      "id": "767abeaa-0198-4560-8ba5-1ebca896378d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type. Retrying with next Groq key.",
+      "timestamp": "2026-10-18T15:32:00.923205572Z"
+    },
+    {
+      "id": "1dcc03df-a674-4333-8a25-73be5ba6560e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:01,548 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions \"HTTP/1.1 200 OK\"",
+      "timestamp": "2026-10-18T15:32:01.548502862Z"
+    },
+    {
+      "id": "42a2b917-cfee-414c-8008-ebcc3fbd6563",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:01,549 - app.services.llm - WARNING - Groq LLM call failed: 5 validation errors for Batch",
+      "timestamp": "2026-10-18T15:32:01.549860082Z"
+    },
+    {
+      "id": "5aeb2db1-ec08-4aa5-b6d7-b0ddf0049333",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.6",
+      "timestamp": "2026-10-18T15:32:01.549875713Z"
+    },
+    {
+      "id": "6846235c-b05d-4403-9d85-54b67777c1e6",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:01.549879103Z"
+    },
+    {
+      "id": "2c07edc3-bceb-4925-be02-721a96b9f62c",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:01.549882813Z"
+    },
+    {
+      "id": "d3d0f8ce-ad24-48c9-9a16-8ce54f301c7a",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.8",
+      "timestamp": "2026-10-18T15:32:01.549885353Z"
+    },
+    {
+      "id": "faa47296-a444-4455-a7f3-9ba50f7a1da5",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:01.549887863Z"
+    },
+    {
+      "id": "4c7742d7-3e9d-4c54-96a3-6291c05815f5",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:01.549890453Z"
+    },
+    {
+      "id": "bfa27941-496c-4ed8-9ac7-6db80f48f670",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.12",
+      "timestamp": "2026-10-18T15:32:01.549892893Z"
+    },
+    {
+      "id": "ca933f15-f120-4149-b87b-8b2adcfc3607",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:01.549895363Z"
+    },
+    {
+      "id": "1c15c3b5-3e88-4981-a223-6b920b4efc99",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:01.549897693Z"
+    },
+    {
+      "id": "9708791b-4c45-4ecc-9ff8-87612299cde1",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.14",
+      "timestamp": "2026-10-18T15:32:01.549916164Z"
+    },
+    {
+      "id": "decb8e01-02fb-45ca-adf0-a21933f7f1c5",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:01.549918754Z"
+    },
+    {
+      "id": "24f15586-52f3-4ef8-835b-2327f039d975",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:01.549921304Z"
+    },
+    {
+      "id": "21baf1a5-3be5-468b-9d89-a29f241151b6",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.16",
+      "timestamp": "2026-10-18T15:32:01.549923694Z"
+    },
+    {
+      "id": "c1fa572e-105e-4fff-b0a0-7157b72a2aed",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:01.549926074Z"
+    },
+    {
+      "id": "552143a5-f640-4dac-b218-1b94f82600fb",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type. Retrying with next Groq key.",
+      "timestamp": "2026-10-18T15:32:01.549928534Z"
+    },
+    {
+      "id": "848f8dba-c1e5-4df9-bd96-5a06b9690f98",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:02,238 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions \"HTTP/1.1 200 OK\"",
+      "timestamp": "2026-10-18T15:32:02.23842213Z"
+    },
+    {
+      "id": "ef5f955a-ac03-4836-b716-69308236b473",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:02,239 - app.services.llm - WARNING - Groq LLM call failed: 5 validation errors for Batch",
+      "timestamp": "2026-10-18T15:32:02.239493422Z"
+    },
+    {
+      "id": "2c27966c-559f-4ead-834f-0a1ce051925e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.6",
+      "timestamp": "2026-10-18T15:32:02.239662877Z"
+    },
+    {
+      "id": "ddd1139d-ab11-4cbb-b2dd-72ce57bdd841",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239672547Z"
+    },
+    {
+      "id": "4a5cf1ce-0495-453a-b0c2-e19f5d8f7938",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:02.239676307Z"
+    },
+    {
+      "id": "5d871710-5748-4380-b5fd-7887cea04f29",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.8",
+      "timestamp": "2026-10-18T15:32:02.239678627Z"
+    },
+    {
+      "id": "ffa718f4-7cd6-4f9e-b622-4a979e4f7ba2",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239680947Z"
+    },
+    {
+      "id": "082067dc-e62c-4d68-992c-4e0e8cce6cc8",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:02.239735729Z"
+    },
+    {
+      "id": "00e1d4f0-2381-4a96-8347-f9f3a36dd298",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.12",
+      "timestamp": "2026-10-18T15:32:02.239739469Z"
+    },
+    {
+      "id": "a87d9c4a-6936-4a63-b9d5-61caf4819875",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239742209Z"
+    },
+    {
+      "id": "8cd7127e-3e6a-4b01-8692-509adb2f750b",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:02.239744709Z"
+    },
+    {
+      "id": "604c764e-0c6e-43f5-a846-5989d437d9a4",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.14",
+      "timestamp": "2026-10-18T15:32:02.239746949Z"
+    },
+    {
+      "id": "aa0d1eb2-286c-4e73-81db-a7e212862e7c",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239749169Z"
+    },
+    {
+      "id": "185cbd84-0b38-4338-ae82-dab4fdd36298",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:02.23975145Z"
+    },
+    {
+      "id": "084e61cd-9812-4e16-a509-9282b63a1afa",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.16",
+      "timestamp": "2026-10-18T15:32:02.23975367Z"
+    },
+    {
+      "id": "2ece477d-14cb-4c17-abf0-ac096e559deb",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.2397559Z"
+    },
+    {
+      "id": "1c07800a-b4c1-4880-a768-6d9a11661af5",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type. Failing over to fallback client.",
+      "timestamp": "2026-10-18T15:32:02.23975908Z"
+    },
+    {
+      "id": "a9aa392d-e4c2-4c73-8d9a-0f6fad3984f7",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:02,239 - app.services.llm - WARNING - Groq keys exhausted (5 validation errors for Batch",
+      "timestamp": "2026-10-18T15:32:02.239804031Z"
+    },
+    {
+      "id": "3f6dd500-c96f-48ea-8d87-0da9afce1e32",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.6",
+      "timestamp": "2026-10-18T15:32:02.239807441Z"
+    },
+    {
+      "id": "6e802278-728c-4dfd-8ae2-bf55852b474b",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239812582Z"
+    },
+    {
+      "id": "70edc0fe-55da-442d-a20c-4cecff3b562e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:02.239815191Z"
+    },
+    {
+      "id": "aa65d179-a8e1-4a1c-bf96-48f76a0c3944",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.8",
+      "timestamp": "2026-10-18T15:32:02.239817811Z"
+    },
+    {
+      "id": "4ebe4e64-76d3-40ec-a9d3-097e95cd01df",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239820192Z"
+    },
+    {
+      "id": "e1802746-8b8b-4a10-a253-195946bb96a6",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:02.239822722Z"
+    },
+    {
+      "id": "855bf96f-5a2e-4494-8626-6c66d9ead0ad",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.12",
+      "timestamp": "2026-10-18T15:32:02.239825022Z"
+    },
+    {
+      "id": "8774db91-e8b8-4360-929d-d7ef51ebe8a4",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239827372Z"
+    },
+    {
+      "id": "6a17c115-6f28-4350-9c39-fd0424a92342",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:02.239829632Z"
+    },
+    {
+      "id": "e7146aa3-0ef2-4a67-b38c-2950ef6906ed",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.14",
+      "timestamp": "2026-10-18T15:32:02.239831812Z"
+    },
+    {
+      "id": "dc84b1d8-ca55-417a-9f88-943b342ecde8",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239834062Z"
+    },
+    {
+      "id": "651fdda4-055c-490c-a801-efa102417652",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type",
+      "timestamp": "2026-10-18T15:32:02.239836272Z"
+    },
+    {
+      "id": "dc5db3b0-996d-471c-aa2b-27fc827d2071",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "translations.16",
+      "timestamp": "2026-10-18T15:32:02.239838522Z"
+    },
+    {
+      "id": "fe19f0e1-e70e-4b69-8b99-ce8b89cab98e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  Input should be a valid dictionary or instance of Item [type=model_type, input_value='', input_type=str]",
+      "timestamp": "2026-10-18T15:32:02.239856503Z"
+    },
+    {
+      "id": "b90366b4-80fd-4366-b353-563b4f06fc3d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "    For further information visit https://errors.pydantic.dev/2.14/v/model_type). Failing over to fallback client.",
+      "timestamp": "2026-10-18T15:32:02.239882173Z"
+    },
+    {
+      "id": "1fa03969-cd81-40af-bea0-25a83d2841ec",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:02,239 - app.services.translation_service - WARNING - meeting_translation_fallback_failed: NotImplementedError",
+      "timestamp": "2026-10-18T15:32:02.239884884Z"
+    },
+    {
+      "id": "fc56348c-f0fa-454e-b5e7-618c6980e6fd",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:05,772 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_339cc979914d duration_ms=483.09",
+      "timestamp": "2026-10-18T15:32:05.772401741Z"
+    },
+    {
+      "id": "a28ebd25-ed08-4213-85af-a5108da2fa88",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:44002 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:05.774128872Z"
+    },
+    {
+      "id": "901828c0-cc74-4379-b062-bf3c1be5bf79",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:10,777 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_eb66a7f0d857 duration_ms=488.57",
+      "timestamp": "2026-10-18T15:32:10.777679995Z"
+    },
+    {
+      "id": "1199c1cd-973f-499b-ac9b-a448ff69ebab",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:44014 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:10.777987585Z"
+    },
+    {
+      "id": "25505f64-d309-4d31-9c13-64085aae6ffb",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:15,136 - app.services.visual_revision_service - INFO - visual_revision_committed: project=proj_workspace_atlas revision=vrev_c0169f9e6b60 number=92 parent=vrev_06fdb55840aa state_version=None evidence=0 actor=synora_atlas",
+      "timestamp": "2026-10-18T15:32:15.136610361Z"
+    },
+    {
+      "id": "5c151af1-04a8-419d-994a-d8bc154ef8cd",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:33774 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:15.775788049Z"
+    },
+    {
+      "id": "0f1fa714-782a-49ca-b964-7cb3ca7fb39d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:15,771 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_9dd5b67a3770 duration_ms=483.10",
+      "timestamp": "2026-10-18T15:32:15.775789549Z"
+    },
+    {
+      "id": "38355b75-147a-4724-8db8-815e08bdc1ed",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:19,690 - synesis.access - INFO - Request finished: method=GET path=/workspace/atlas status=200 correlation_id=req_de6d73a6b0b5 duration_ms=25941.84",
+      "timestamp": "2026-10-18T15:32:19.69034617Z"
+    },
+    {
+      "id": "18b71356-2d60-47c8-9ccb-dab57d5056c1",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.25.210.12:0 - \"GET /workspace/atlas HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:19.690871666Z"
+    },
+    {
+      "id": "af5b48a8-b270-4022-94fd-0c634123ec27",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:20,782 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_420aa8ba18d8 duration_ms=493.54",
+      "timestamp": "2026-10-18T15:32:20.782905867Z"
+    },
+    {
+      "id": "bf150dc8-bc3e-40b9-ac3a-eaa22472c248",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:33776 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:20.783187256Z"
+    },
+    {
+      "id": "91fdc22d-1aad-47bf-8c6e-38c4f2db3a40",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:22,016 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions \"HTTP/1.1 200 OK\"",
+      "timestamp": "2026-10-18T15:32:22.016774146Z"
+    },
+    {
+      "id": "082254e3-bce3-41a2-be83-9bacaaa2b90e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:22,314 - synesis.access - INFO - Request finished: method=GET path=/vexa/meetings/mtg_1e3590b49b4b status=200 correlation_id=req_8efeb89fefd9 duration_ms=662.18",
+      "timestamp": "2026-10-18T15:32:22.314500973Z"
+    },
+    {
+      "id": "8e9561fd-7c38-4503-a6a8-b62bc2b81b4a",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.29.81.109:0 - \"GET /vexa/meetings/mtg_1e3590b49b4b HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:22.314859023Z"
+    },
+    {
+      "id": "64b0c4b2-89ac-4f18-b9da-22c0a9a85a8e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:22,835 - app.services.context_intelligence - INFO - context_resolved: source=google_meet source_event_id=None decision=resolved project_id=proj_e42a80c4 confidence=0.750 margin=0.300 review=False",
+      "timestamp": "2026-10-18T15:32:22.835572931Z"
+    },
+    {
+      "id": "6dbb4644-a60f-45a4-afc8-e7599a0e99ac",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:22,921 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions \"HTTP/1.1 200 OK\"",
+      "timestamp": "2026-10-18T15:32:22.922047801Z"
+    },
+    {
+      "id": "3df1d38c-3556-40fb-8063-9033a420e90e",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:22,923 - app.services.excalidraw_compiler - INFO - visual_plan_free_mode: kept=2 ungrounded=4",
+      "timestamp": "2026-10-18T15:32:22.9237277Z"
+    },
+    {
+      "id": "5a2864f6-27ab-418a-8360-526127f32308",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:23,261 - app.services.note_verification_service - WARNING - notes_verification_unverified: checked=5 unverified=1",
+      "timestamp": "2026-10-18T15:32:23.262038829Z"
+    },
+    {
+      "id": "23cc66ab-c0fd-4a5b-939b-86d881e77220",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:26,527 - app.services.visual_revision_service - INFO - visual_revision_committed: project=proj_d3908082 revision=vrev_6dd6d96845ed number=262 parent=vrev_a8b7bd29583c state_version=2 evidence=1 actor=visual_sync_worker",
+      "timestamp": "2026-10-18T15:32:26.527539163Z"
+    },
+    {
+      "id": "32f6f8f1-ec46-495d-a647-8a56d2562a37",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:26,527 - app.services.visual_sync_service - INFO - visual_sync_reconciled: project=proj_d3908082 revision=vrev_6dd6d96845ed number=262 representation=mixed diagram=True",
+      "timestamp": "2026-10-18T15:32:26.527599334Z"
+    },
+    {
+      "id": "2ab3fc72-acc3-40bb-a43a-12664962bc98",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:26,527 - app.services.visual_sync_service - WARNING - visual_sync_unverified_items: project=proj_d3908082 unverified=1 checked=5",
+      "timestamp": "2026-10-18T15:32:26.527981356Z"
+    },
+    {
+      "id": "d13032e3-fdc4-43ae-87f1-8b23bd6ec50d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:26,779 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_621f41acce46 duration_ms=494.06",
+      "timestamp": "2026-10-18T15:32:26.779349481Z"
+    },
+    {
+      "id": "de1e4111-603f-4ace-b7f8-6a213accabd5",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:57638 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:26.779654619Z"
+    },
+    {
+      "id": "062c8fa8-686b-407c-93b7-117330fd7819",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:28,377 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_7dd13a7f5916 duration_ms=491.01",
+      "timestamp": "2026-10-18T15:32:28.378112839Z"
+    },
+    {
+      "id": "f8c47d9c-81c6-4020-aa19-d6cce1a9702d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:57650 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:28.378343356Z"
+    },
+    {
+      "id": "73ed03d6-3777-4219-867b-3a53fa9a5c07",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:29,273 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions \"HTTP/1.1 200 OK\"",
+      "timestamp": "2026-10-18T15:32:29.275717019Z"
+    },
+    {
+      "id": "0f88443b-bb87-4d14-b46b-418bbad54057",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:29,274 - app.services.excalidraw_compiler - INFO - visual_plan_free_mode: kept=4 ungrounded=1",
+      "timestamp": "2026-10-18T15:32:29.275747669Z"
+    },
+    {
+      "id": "f061929f-f4d2-451e-87c4-4c703ece45d8",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:29,684 - app.services.note_verification_service - WARNING - notes_verification_unverified: checked=7 unverified=1",
+      "timestamp": "2026-10-18T15:32:29.686481936Z"
+    },
+    {
+      "id": "aa3f12b7-c2a4-4d26-abbb-3bee93ed995d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:30,769 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_e597a90e609b duration_ms=480.76",
+      "timestamp": "2026-10-18T15:32:30.770104931Z"
+    },
+    {
+      "id": "f298022c-6ba8-4a45-a751-4854c99f9841",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:57662 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:30.770469651Z"
+    },
+    {
+      "id": "27435247-c495-4a99-9337-e2a910b9b10c",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:31,095 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions \"HTTP/1.1 200 OK\"",
+      "timestamp": "2026-10-18T15:32:31.098232821Z"
+    },
+    {
+      "id": "7d310623-b86f-4fb8-a107-e09101d50925",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:31,915 - app.services.context_intelligence - INFO - context_resolved: source=google_meet source_event_id=None decision=resolved project_id=proj_e42a80c4 confidence=0.920 margin=0.920 review=False",
+      "timestamp": "2026-10-18T15:32:31.916158419Z"
+    },
+    {
+      "id": "0f9b8155-7566-4feb-885c-9a48fad0ef9b",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:31,973 - app.services.visual_revision_service - INFO - visual_revision_committed: project=proj_e42a80c4 revision=vrev_d05676aa983d number=27 parent=vrev_5757524ee6f0 state_version=1 evidence=5 actor=visual_sync_worker",
+      "timestamp": "2026-10-18T15:32:31.973502534Z"
+    },
+    {
+      "id": "5e5198b9-7eff-4c25-81cf-c5eaf5f6e53d",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:31,973 - app.services.visual_sync_service - INFO - visual_sync_reconciled: project=proj_e42a80c4 revision=vrev_d05676aa983d number=27 representation=mixed diagram=True",
+      "timestamp": "2026-10-18T15:32:31.973835574Z"
+    },
+    {
+      "id": "985f550c-688c-4a65-9609-9e36fa2e1d63",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:31,973 - app.services.visual_sync_service - WARNING - visual_sync_unverified_items: project=proj_e42a80c4 unverified=1 checked=7",
+      "timestamp": "2026-10-18T15:32:31.974216535Z"
+    },
+    {
+      "id": "3804d801-9369-4d43-b007-acaa18ac4922",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:32,140 - app.services.visual_sync_service - INFO - visual_sync_cycle: projects=2 applied=2",
+      "timestamp": "2026-10-18T15:32:32.140921713Z"
+    },
+    {
+      "id": "3d45aade-7c12-41a6-8a80-0b8e7c4e205f",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:41378 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:35.780523686Z"
+    },
+    {
+      "id": "798510dd-8f80-4d41-a226-563d8df3d5a8",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:35,778 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_db7ad1650a1a duration_ms=489.87",
+      "timestamp": "2026-10-18T15:32:35.780523697Z"
+    },
+    {
+      "id": "46171e76-0e11-4fc5-b595-5147eca3a97a",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:39,260 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions \"HTTP/1.1 200 OK\"",
+      "timestamp": "2026-10-18T15:32:39.26113469Z"
+    },
+    {
+      "id": "d873acc5-fd2c-4ee1-b34b-00390492af1f",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:40,070 - app.services.context_intelligence - INFO - context_resolved: source=google_meet source_event_id=None decision=resolved project_id=proj_e42a80c4 confidence=0.920 margin=0.920 review=False",
+      "timestamp": "2026-10-18T15:32:40.070751065Z"
+    },
+    {
+      "id": "f0c129d9-f77c-4344-946e-63cf8f016e64",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "/app/app/services/memory_index_service.py:93: SAWarning: New instance <MemoryIndex at 0x7dd15db41f50> with identity key (<class 'app.models.memory_engine.MemoryIndex'>, ('evidence:ev_4aa53faec2ae:0',), None) conflicts with persistent instance <MemoryIndex at 0x7dd15db0fa10>",
+      "timestamp": "2026-10-18T15:32:40.098472549Z"
+    },
+    {
+      "id": "cf5b16d2-be18-4702-baa0-623ee61e050b",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  db.flush()",
+      "timestamp": "2026-10-18T15:32:40.09850268Z"
+    },
+    {
+      "id": "d3da0a6a-7618-4224-9ceb-1f8f8a57a682",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "/app/app/services/memory_index_service.py:93: SAWarning: Identity map already had an identity for (<class 'app.models.memory_engine.MemoryIndex'>, ('evidence:ev_4aa53faec2ae:0',), None), replacing it with newly flushed object.   Are there load operations occurring inside of an event handler within the flush?",
+      "timestamp": "2026-10-18T15:32:40.26324808Z"
+    },
+    {
+      "id": "d261dba1-54c3-4801-800e-e426f0368073",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "  db.flush()",
+      "timestamp": "2026-10-18T15:32:40.263301621Z"
+    },
+    {
+      "id": "c2a42377-a972-4cc1-8e4a-a0893defd8ee",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:32:40,789 - synesis.access - INFO - Request finished: method=GET path=/health/ready status=200 correlation_id=req_757516e05649 duration_ms=493.59",
+      "timestamp": "2026-10-18T15:32:40.789214022Z"
+    },
+    {
+      "id": "85c463b5-9869-4b11-a909-4a96854ee03c",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-52bj2"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "INFO:     10.213.25.81:41392 - \"GET /health/ready HTTP/1.1\" 200 OK",
+      "timestamp": "2026-10-18T15:32:40.789569712Z"
+    }
+  ],
+  "nextEndTime": "2026-10-18T15:32:00.923201832Z",
+  "nextStartTime": "2026-10-11T15:32:42.737958357Z"
+}

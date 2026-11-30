@@ -1,0 +1,99 @@
+{
+  "project": {
+    "name": "RoutePilot Portal - Sample 2026-10-27",
+    "description": "Sample customer portal with nested React routes, a FastAPI API and PostgreSQL. The discussion defines decisions, requirements, tasks and unresolved choices. This is synthetic test data.",
+    "workspace_id": "ws_default",
+    "sources": [
+      "google_meet",
+      "excalidraw"
+    ]
+  },
+  "meeting": {
+    "title": "RoutePilot Portal - architecture and delivery sample",
+    "provider": "manual_transcript",
+    "auto_process": false,
+    "entries": [
+      {
+        "speaker": "SPEAKER_00",
+        "text": "RoutePilot Portal is our new customer portal. Its first release covers a project list, a project details page, and a project activity timeline.",
+        "start_time": "2026-10-27T09:00:00+00:00",
+        "end_time": "2026-10-27T09:00:22+00:00"
+      },
+      {
+        "speaker": "SPEAKER_01",
+        "text": "For RoutePilot Portal, we agreed to use React Router with nested routes: /projects, /projects/:projectId, and /projects/:projectId/activity. The activity page is nested under the project layout.",
+        "start_time": "2026-10-27T09:00:25+00:00",
+        "end_time": "2026-10-27T09:00:47+00:00"
+      },
+      {
+        "speaker": "SPEAKER_02",
+        "text": "The RoutePilot React frontend will call the FastAPI project API over HTTPS. FastAPI will read projects and activity events from PostgreSQL. The browser must never connect directly to PostgreSQL.",
+        "start_time": "2026-10-27T09:00:50+00:00",
+        "end_time": "2026-10-27T09:01:12+00:00"
+      },
+      {
+        "speaker": "SPEAKER_00",
+        "text": "RoutePilot project details and project activity require sign-in. The API must also check workspace membership before returning project data; a frontend route guard alone is insufficient.",
+        "start_time": "2026-10-27T09:01:15+00:00",
+        "end_time": "2026-10-27T09:01:37+00:00"
+      },
+      {
+        "speaker": "SPEAKER_01",
+        "text": "For RoutePilot, we must keep a loading skeleton while each route loads, a retry button for API failures, an empty activity state, and a not-found page for unknown project IDs.",
+        "start_time": "2026-10-27T09:01:40+00:00",
+        "end_time": "2026-10-27T09:02:02+00:00"
+      },
+      {
+        "speaker": "SPEAKER_02",
+        "text": "I propose replacing PostgreSQL with Firebase for RoutePilot because it might shorten the prototype.",
+        "start_time": "2026-10-27T09:02:05+00:00",
+        "end_time": "2026-10-27T09:02:27+00:00"
+      },
+      {
+        "speaker": "SPEAKER_00",
+        "text": "We reject the Firebase replacement proposal for this release of RoutePilot. PostgreSQL remains the source of truth. No Firebase migration is approved.",
+        "start_time": "2026-10-27T09:02:30+00:00",
+        "end_time": "2026-10-27T09:02:52+00:00"
+      },
+      {
+        "speaker": "SPEAKER_01",
+        "text": "I, SPEAKER_01, will implement the RoutePilot nested routes and loading states by October 29, 2026.",
+        "start_time": "2026-10-27T09:02:55+00:00",
+        "end_time": "2026-10-27T09:03:17+00:00"
+      },
+      {
+        "speaker": "SPEAKER_02",
+        "text": "I, SPEAKER_02, will implement the RoutePilot project activity API and workspace membership checks by October 30, 2026.",
+        "start_time": "2026-10-27T09:03:20+00:00",
+        "end_time": "2026-10-27T09:03:42+00:00"
+      },
+      {
+        "speaker": "SPEAKER_00",
+        "text": "One open question for RoutePilot: should activity data refresh by polling every thirty seconds or by server-sent events? We have not decided; do not treat either approach as approved.",
+        "start_time": "2026-10-27T09:03:45+00:00",
+        "end_time": "2026-10-27T09:04:07+00:00"
+      },
+      {
+        "speaker": "SPEAKER_01",
+        "text": "For RoutePilot, a user may delete a project only after explicit confirmation. Without confirmation, there must be no delete API call. This is a conditional rule, not a blanket ban on deletion.",
+        "start_time": "2026-10-27T09:04:10+00:00",
+        "end_time": "2026-10-27T09:04:32+00:00"
+      },
+      {
+        "speaker": "SPEAKER_00",
+        "text": "Final RoutePilot recap: nested React routes call FastAPI, which uses PostgreSQL. Sign-in and backend workspace checks are required. Firebase was rejected. The refresh transport is still open, and the two implementation owners have the October 29 and October 30 deadlines already stated.",
+        "start_time": "2026-10-27T09:04:35+00:00",
+        "end_time": "2026-10-27T09:04:57+00:00"
+      }
+    ]
+  },
+  "expected": {
+    "speakers": 3,
+    "utterances": 12,
+    "architecture": "React Router -> FastAPI -> PostgreSQL",
+    "rejected": "Firebase replacement",
+    "open_question": "polling versus server-sent events",
+    "condition": "No delete API call without explicit confirmation",
+    "note": "Synthetic transcript fixture; no real audio capture or transcription is claimed."
+  }
+}

@@ -1,0 +1,6 @@
+SPEAKER_00: For Harbor Inventory Demo, we have decided to use PostgreSQL as the primary inventory database.
+SPEAKER_01: Harbor Inventory Demo requires stock movement audit logs and low-stock alerts for warehouse managers.
+SPEAKER_02: I will build the Harbor Inventory Demo stock dashboard by 30 October 2026.
+SPEAKER_00: The Harbor Inventory Demo API will use FastAPI and expose authenticated endpoints for inventory adjustments.
+SPEAKER_01: We must block shipping in Harbor Inventory Demo until inventory reconciliation passes.
+SPEAKER_02: The Harbor Inventory Demo frontend will use React. A warehouse manager must approve every manual stock correction.

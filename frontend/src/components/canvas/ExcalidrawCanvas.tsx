@@ -2,6 +2,7 @@
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import dynamic from "next/dynamic";
+import { collectCanvasFiles, renderCanvasDiagrams } from "@/lib/canvasDiagrams";
 import { CanvasEvidenceInspector } from "@/components/common/CanvasEvidenceInspector";
 import { AlertTriangle, Check, Eye, Info, Layers, Maximize2, Minimize2, PenTool, Save, ZoomIn } from "lucide-react";
 
@@ -198,6 +199,7 @@ const Excalidraw = dynamic(
 
 interface ExcalidrawCanvasProps {
   projectId?: string | null;
+  focusProjectId?: string | null;
   projectName?: string;
   version?: number;
   initialElements?: any[];
@@ -263,6 +265,7 @@ function saveSessionViewport(key: string, vp: ViewportState) {
 
 export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
   projectId,
+  focusProjectId,
   projectName = "Project",
   version = 1,
   initialElements = [],
@@ -306,6 +309,7 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
   const [isSaving, setIsSaving] = useState(false);
   const isDirtyRef = useRef(false);
   const appliedSceneKeyRef = useRef<string | null>(null);
+  const sceneRenderSeqRef = useRef(0);
   const [saveSuccess, setSaveSuccess] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -330,6 +334,7 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
     hasAutoFittedRef.current = !!savedVp;
     return {
       elements: sanitizeExcalidrawElements(compareMode ? compareElements : initialElements),
+      files: Object.fromEntries(collectCanvasFiles(compareMode ? compareElements : initialElements).map((file) => [file.id, file])),
       appState: {
         viewBackgroundColor: "#ffffff",
         gridSize: 20,
@@ -352,13 +357,33 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  const focusedElements = useCallback(() => {
+    if (!focusProjectId) return undefined;
+    const matches = latestVisibleElementsRef.current.filter(
+      (element) => element.customData?.atlas?.project_id === focusProjectId,
+    );
+    return matches.length ? matches : undefined;
+  }, [focusProjectId]);
+
+  const lastFocusedProjectRef = useRef<string | null>(null);
+  useEffect(() => {
+    if (!excalidrawAPI || !focusProjectId || lastFocusedProjectRef.current === focusProjectId) return;
+    const timer = window.setTimeout(() => {
+      const matches = focusedElements();
+      if (!matches) return;
+      excalidrawAPI.scrollToContent(matches, { fitToViewport: true, viewportZoomFactor: 0.85, animate: false });
+      lastFocusedProjectRef.current = focusProjectId;
+    }, 180);
+    return () => window.clearTimeout(timer);
+  }, [excalidrawAPI, focusProjectId, focusedElements, visibleElements.length]);
+
   // One-time auto-fit on first paint, but ONLY when no camera was restored
   // from cache. `scrollToContent: false` above suppresses Excalidraw's own
   // mount-time framing, so without this a cold first visit would sit at
   // scroll 0 / zoom 1 and look like the snap-back bug. Runs exactly once per
   // mount; the user's camera is never touched again.
   useEffect(() => {
-    if (!excalidrawAPI) return;
+    if (!excalidrawAPI || focusProjectId) return;
     if (hasAutoFittedRef.current) return;
     hasAutoFittedRef.current = true;
 
@@ -373,7 +398,7 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
       } catch {}
     }, 150);
     return () => window.clearTimeout(timer);
-  }, [excalidrawAPI]);
+  }, [excalidrawAPI, focusProjectId]);
 
   const handleExcalidrawAPI = useCallback((api: any) => {
     setExcalidrawAPI(api);
@@ -387,7 +412,7 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
     const timer = window.setTimeout(() => {
       try {
         if (latestVisibleElementsRef.current.length === 0) return;
-        excalidrawAPI.scrollToContent(undefined, {
+        excalidrawAPI.scrollToContent(focusedElements(), {
           fitToViewport: true,
           viewportZoomFactor: 0.85,
           animate: false,
@@ -395,7 +420,7 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
       } catch {}
     }, 180);
     return () => window.clearTimeout(timer);
-  }, [isFullscreen, excalidrawAPI]);
+  }, [isFullscreen, excalidrawAPI, focusedElements]);
 
   // Listen to viewport changes from API as well
   useEffect(() => {
@@ -444,10 +469,52 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
       compareMode ? String(compareToRevision ?? "na") : String(version),
     ].join(":");
 
+    // Image files are part of scene hydration, not an edit. Supply them before
+    // any dirty-scene guard or asynchronous diagram conversion can return.
+    const persistedFiles = collectCanvasFiles(latestVisibleElementsRef.current);
+    if (persistedFiles.length) excalidrawAPI.addFiles(persistedFiles);
+
     if (appliedSceneKeyRef.current === externalSceneKey) return;
 
     // Protect unsaved local edits from backend polling/reconciliation.
     if (isDirtyRef.current && isEditable && !readOnly) return;
+
+    const renderSeq = ++sceneRenderSeqRef.current;
+    let sceneElements = latestVisibleElementsRef.current;
+    let sceneFiles: any[] = [];
+
+    void (async () => {
+      // Convert Mermaid diagram descriptors into editable elements before
+      // applying the scene. On failure the server-rendered fallback text
+      // stays visible, so the canvas never ends up blank.
+      try {
+        const rendered = await renderCanvasDiagrams(sceneElements);
+        if (renderSeq !== sceneRenderSeqRef.current) return;
+        sceneElements = rendered.elements;
+        sceneFiles = rendered.files;
+      } catch {
+        // Keep the server-rendered fallback scene.
+      }
+      // The fallback scene below is applied synchronously; once rendering
+      // finishes, swap the converted diagram in (unless the user has
+      // unsaved edits or a newer scene superseded this one).
+      if (renderSeq !== sceneRenderSeqRef.current) return;
+      if (appliedSceneKeyRef.current !== externalSceneKey) return;
+      if (isDirtyRef.current && isEditable && !readOnly) return;
+      try {
+        syncingSceneRef.current = true;
+        if (sceneFiles.length) excalidrawAPI.addFiles(sceneFiles);
+        excalidrawAPI.updateScene({
+          elements: sceneElements,
+          commitToHistory: false,
+        });
+        window.queueMicrotask(() => {
+          syncingSceneRef.current = false;
+        });
+      } catch {
+        syncingSceneRef.current = false;
+      }
+    })();
 
     const getCurrentViewport = (): ViewportState | null => {
       try {
@@ -470,14 +537,16 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
       );
       if (isInteracting) {
         const timer = window.setTimeout(() => {
+          if (renderSeq !== sceneRenderSeqRef.current) return;
           if (appliedSceneKeyRef.current === externalSceneKey) return;
           if (isDirtyRef.current && isEditable && !readOnly) return;
 
           try {
             syncingSceneRef.current = true;
             const currentVp = getCurrentViewport();
+            if (sceneFiles.length) excalidrawAPI.addFiles(sceneFiles);
             excalidrawAPI.updateScene({
-              elements: latestVisibleElementsRef.current,
+              elements: sceneElements,
               appState: currentVp
                 ? {
                     scrollX: currentVp.scrollX,
@@ -503,8 +572,9 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
     try {
       syncingSceneRef.current = true;
       const currentVp = getCurrentViewport();
+      if (sceneFiles.length) excalidrawAPI.addFiles(sceneFiles);
       excalidrawAPI.updateScene({
-        elements: latestVisibleElementsRef.current,
+        elements: sceneElements,
         appState: currentVp
           ? {
               scrollX: currentVp.scrollX,
@@ -530,18 +600,19 @@ export const ExcalidrawCanvas = React.memo(function ExcalidrawCanvas({
     version,
     isEditable,
     readOnly,
+    visibleElements,
     viewportKey,
   ]);
 
   const center = useCallback(() => {
     try {
-      excalidrawAPI?.scrollToContent(undefined, {
+      excalidrawAPI?.scrollToContent(focusedElements(), {
         fitToViewport: true,
         viewportZoomFactor: 0.85,
         animate: true,
       });
     } catch {}
-  }, [excalidrawAPI]);
+  }, [excalidrawAPI, focusedElements]);
 
   const handleSave = useCallback(async () => {
     if (!excalidrawAPI || !onSaveCanvas) return;

@@ -1,0 +1,319 @@
+S
+Synora
+INTELLIGENCE
+Project memory that keeps moving
+NAVIGATE
+Home
+Start here
+1
+State
+Authoritative brain
+2
+Project Context
+Sources & memory
+3
+Atlas
+Living visual brain
+4
+Meetings
+Conversation memory
+5
+Sources
+Connected streams
+6
+18
+WORKSPACE
+Settings
+How Synora works
+See the intelligence pipeline
+Synora is watching
+state v3 · continuous cognition
+Harbor_inventory
+v3
+Synora Demo Workspace · project intelligence
+U
+Back to Meetings
+Delete meeting
+
+Meeting notes
+
+Google Meet (Vexa capture)
+
+Follow the transcript, read the English notes, and explore the discussion visually.
+
+Transcript
+43 turns
+English notes
+26
+Diagrams
+Available
+Transcript
+
+Original discussion, kept in the language spoken.
+
+Unknown Speaker
+08:20 pm
+
+This meeting is about Harbor Inventory Demo
+
+Unknown Speaker
+08:20 pm
+
+and Warehouse Inventory Project
+
+Unknown Speaker
+08:20 pm
+
+For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database
+
+Source for selected note
+Unknown Speaker
+08:20 pm
+
+Harbor Inventory Demo, Supplier Derivory Csv Preview Mee Dikhaayega
+
+Unknown Speaker
+08:20 pm
+
+उसके बाद ही stock बदलेगा
+
+Unknown Speaker
+08:20 pm
+
+We must block shipping until inventory connection passes
+
+Unknown Speaker
+08:20 pm
+
+This is the hard rule
+
+Unknown Speaker
+08:20 pm
+
+Warehouse manager की मजोरी के बिना
+
+Unknown Speaker
+08:21 pm
+
+कोई भी manual stock correction नहीं होगा
+
+Unknown Speaker
+08:21 pm
+
+Nobody can approve their own correction
+
+Unknown Speaker
+08:21 pm
+
+जो correction submit करेगा, वो खुद उससे approve नहीं कर सकता है
+
+Source for selected note
+Unknown Speaker
+08:21 pm
+
+हम लोग frappe agent यूज़ करेंगे यहाँ पर, you know, helping agents
+
+Unknown Speaker
+08:21 pm
+
+The audit log must save the old quantity, new quantity, who submitted, who approved and the reason
+
+Unknown Speaker
+08:21 pm
+
+Harbor mail low stock honne per manager ko turanth alert milna chaiye
+
+Unknown Speaker
+08:21 pm
+
+May stock dashboard 30 October 2026 taw bana longka
+
+Unknown Speaker
+08:21 pm
+
+Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres
+
+Unknown Speaker
+08:22 pm
+
+क्योंकि
+
+Unknown Speaker
+08:22 pm
+
+Stock Changes के लिए
+
+Unknown Speaker
+08:22 pm
+
+Transcription ज़रूरी है.
+
+Unknown Speaker
+08:22 pm
+
+Confirm Postgres SQL ही रहेगा.
+
+Unknown Speaker
+08:22 pm
+
+इस Release के लिए
+
+Unknown Speaker
+08:22 pm
+
+MongoDB का
+
+Unknown Speaker
+08:22 pm
+
+परस्तव
+
+Unknown Speaker
+08:22 pm
+
+reject किया जाता है
+
+Unknown Speaker
+08:22 pm
+
+Now switching to different project
+
+Unknown Speaker
+08:22 pm
+
+यह harbor की बात नहीं है
+
+Unknown Speaker
+08:22 pm
+
+For Nimbus cold chain
+
+Unknown Speaker
+08:22 pm
+
+trucks need temporary sensor
+
+Unknown Speaker
+08:22 pm
+
+for refrigerated machines delivery
+
+Unknown Speaker
+08:22 pm
+
+Nimbus cold chain
+
+Unknown Speaker
+08:22 pm
+
+अभी scenario में बना है
+
+Unknown Speaker
+08:22 pm
+
+बना ही नहीं है
+
+Unknown Speaker
+08:22 pm
+
+Kripia, In Notes को Harbor में मत लिखना
+
+Unknown Speaker
+08:23 pm
+
+Nimbus के लिए 50,000 रुपे का बचेट प्रक्सव है
+
+Unknown Speaker
+08:23 pm
+
+लेकिन वो अभी अपरूट नहीं है
+
+Unknown Speaker
+08:23 pm
+
+Nimbus successful project होने वाला है
+
+Unknown Speaker
+08:23 pm
+
+उसमें हम automation कर लेंगे
+
+Unknown Speaker
+08:23 pm
+
+Harbor inventory demo में stop मिलना सबसे बड़ा ब्लोकर
+
+Unknown Speaker
+08:23 pm
+
+Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+Unknown Speaker
+08:23 pm
+
+Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+Unknown Speaker
+08:23 pm
+
+आज की मिटिंग यही कतम होती है
+
+Unknown Speaker
+08:23 pm
+
+धन्यवाद
+
+Unknown Speaker
+08:23 pm
+
+धन्यवाद
+
+English notes
+
+Bullet points from the same notebook shown in the diagram workspace.
+
+Draft
+Key Decisions
+Postgres SQL remains the primary inventory database for Harbor Inventory Demo.Show source
+MongoDB proposal rejected; Postgres will be used for this release.Show source
+Postgres SQL remains the primary inventory database; MongoDB proposal rejected.Show source
+Supplier Derivory CSV preview will be shown before any stock change.
+Shipping is blocked until Inventory Connection API passes.
+Hard rule: No manual stock correction; submitter cannot approve own correction.
+Audit log must record old/new qty, submitter, approver, reason.
+Low‑stock alert emails manager immediately.
+Stock dashboard due 30 Oct 2026.
+Frappe agent will handle approvals.
+Process Flow
+Supplier Derivory CSV preview is shown before stock changes.Show source
+Inventory Connection API must pass before shipping is unblocked.Show source
+Audit log records old/new quantity, submitter, approver, and reason.Show source
+Low‑stock alert emails manager immediately.Show source
+Rules & Constraints
+No manual stock correction allowed.Show source
+Submitter cannot approve their own correction.Show source
+Nimbus Cold Chain Notes
+Project separate from Harbor; trucks need temporary sensors for refrigerated delivery.
+Budget 50,000 rupees, not yet approved.
+Harbor Inventory Demo – Key Points
+Postgres SQL chosen as primary inventory database (confirmed, not replaced by MongoDB).Show source
+React used for frontend, API exposes inventory data.Show source
+Supplier Derivory CSV preview will be shown before stock changes.Show source
+Shipping is blocked until inventory connection passes – hard rule.Show source
+Audit log records old/new quantity, submitter, approver, reason.Show source
+Low‑stock alert emails manager immediately.Show source
+Frappe agent handles approvals; submitter cannot approve own correction.Show source
+MongoDB proposal rejected; Postgres remains for this release.Show source
+Diagrams & visual notes
+
+Explore the flow and relationships alongside the transcript. Use fullscreen for more room.
+
+Google Meet (Vexa capture)
+v6
+
+233 elements • AI-maintained • database-backed
+
+Save
+Shapes
+Drag to move elements. Scroll, space+drag, or middle-mouse to pan.
+Review extracted items (38)

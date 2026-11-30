@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-10-19T06:56:36.428120+00:00",
+  "http": 200,
+  "version": 9,
+  "ai_status": "ai",
+  "notes_structure_version": "meeting-notes-v2",
+  "refresh_reason": null,
+  "sections": [
+    "Meeting",
+    "Summary",
+    "Decisions",
+    "Next steps",
+    "Topics discussed",
+    "Discussed and rejected",
+    "Open questions",
+    "Details",
+    "Transcript appendix · source excerpts"
+  ],
+  "elements": 175,
+  "checklists": 1,
+  "wrapped_text": true,
+  "arrows": 17
+}

@@ -1,0 +1,191 @@
+{
+  "hasMore": false,
+  "logs": [
+    {
+      "id": "1eb32444-9f62-464a-9f43-754a547ef442",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-fs2gl"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:52:29,769 - app.services.translation_service - WARNING - sarvam_translate_http_402",
+      "timestamp": "2026-10-18T15:52:29.76962542Z"
+    },
+    {
+      "id": "2d5d5df5-6f80-4982-8f3d-36e6ab2c2778",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-fs2gl"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "/app/app/services/memory_index_service.py:93: SAWarning: New instance <MemoryIndex at 0x7170e82d8f90> with identity key (<class 'app.models.memory_engine.MemoryIndex'>, ('evidence:ev_bb75d097f4c2:0',), None) conflicts with persistent instance <MemoryIndex at 0x7170e81e9390>",
+      "timestamp": "2026-10-18T15:54:00.070287704Z"
+    },
+    {
+      "id": "3955f42d-a081-4a29-98dd-ea70c1c23271",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-fs2gl"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "/app/app/services/memory_index_service.py:93: SAWarning: Identity map already had an identity for (<class 'app.models.memory_engine.MemoryIndex'>, ('evidence:ev_bb75d097f4c2:0',), None), replacing it with newly flushed object.   Are there load operations occurring inside of an event handler within the flush?",
+      "timestamp": "2026-10-18T15:54:00.23252793Z"
+    },
+    {
+      "id": "25f834e4-4e76-49d4-ad1c-6ab2a4fe6546",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-fs2gl"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "/app/app/services/memory_index_service.py:93: SAWarning: New instance <MemoryIndex at 0x7170e855dd50> with identity key (<class 'app.models.memory_engine.MemoryIndex'>, ('evidence:ev_f9e903de7bee:0',), None) conflicts with persistent instance <MemoryIndex at 0x7170e8767e50>",
+      "timestamp": "2026-10-18T15:54:03.304899515Z"
+    },
+    {
+      "id": "a2a1c353-c7dd-4076-b311-19428cb2e83b",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-fs2gl"
+        },
+        {
+          "name": "level",
+          "value": "info"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "/app/app/services/memory_index_service.py:93: SAWarning: Identity map already had an identity for (<class 'app.models.memory_engine.MemoryIndex'>, ('evidence:ev_f9e903de7bee:0',), None), replacing it with newly flushed object.   Are there load operations occurring inside of an event handler within the flush?",
+      "timestamp": "2026-10-18T15:54:03.466419415Z"
+    },
+    {
+      "id": "c4d797aa-8916-4790-9da1-b2861e2e76cc",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-fs2gl"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:55:09,469 - app.services.note_verification_service - WARNING - notes_verification_unverified: checked=10 unverified=3",
+      "timestamp": "2026-10-18T15:55:09.469640198Z"
+    },
+    {
+      "id": "67f77690-8fbe-4377-ae87-64460a442a3b",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-fs2gl"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:55:11,987 - app.services.visual_sync_service - WARNING - visual_sync_unverified_items: project=proj_e42a80c4 unverified=3 checked=10",
+      "timestamp": "2026-10-18T15:55:11.987687403Z"
+    },
+    {
+      "id": "d73126e5-0ef9-45af-b4b7-eb96c5e03f2c",
+      "labels": [
+        {
+          "name": "resource",
+          "value": "srv-db85cm5g1s2s7393sd20"
+        },
+        {
+          "name": "instance",
+          "value": "srv-db85cm5g1s2s7393sd20-fs2gl"
+        },
+        {
+          "name": "level",
+          "value": "warning"
+        },
+        {
+          "name": "type",
+          "value": "app"
+        }
+      ],
+      "message": "2026-10-18 15:55:29,360 - app.services.note_verification_service - WARNING - notes_verification_unverified: checked=59 unverified=2",
+      "timestamp": "2026-10-18T15:55:29.360969782Z"
+    }
+  ],
+  "nextEndTime": "2026-10-18T15:52:29.76962542Z",
+  "nextStartTime": "2026-10-18T15:52:00Z"
+}

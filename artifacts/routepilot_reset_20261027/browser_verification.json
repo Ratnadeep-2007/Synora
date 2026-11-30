@@ -1,0 +1,28 @@
+{
+  "errors": [],
+  "requests": [
+    {
+      "path": "/meetings/mtg_a3dbb38ba47b/canvas",
+      "status": 200
+    },
+    {
+      "path": "/workspace/atlas",
+      "status": 200
+    }
+  ],
+  "transcript_turns": 12,
+  "note_sections": [
+    "Meeting",
+    "Summary",
+    "Decisions",
+    "Next steps",
+    "Topics discussed",
+    "Discussed and rejected",
+    "Open questions",
+    "Details",
+    "Transcript appendix · source excerpts"
+  ],
+  "meeting_canvas_layers": 2,
+  "project_canvas_layers": 2,
+  "project_visible": true
+}

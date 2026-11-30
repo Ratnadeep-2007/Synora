@@ -126,6 +126,7 @@ export const WorkspaceAtlasView = React.memo(function WorkspaceAtlasView({
             <ExcalidrawCanvas
               key={atlas.artifact.project_id || "workspace_atlas"}
               projectId={atlas.artifact.project_id}
+              focusProjectId={activeProjectId}
               projectName="Synora Project Atlas"
               version={atlas.artifact.version}
               initialElements={atlas.artifact.elements || []}

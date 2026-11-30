@@ -1,0 +1,135 @@
+{
+  "source_hashes_unchanged": true,
+  "entry_count": 43,
+  "evidence_count": 43,
+  "evidence_by_project": {
+    "proj_e42a80c4": 25,
+    "proj_unknown_context": 18
+  },
+  "unknown_by_status": {
+    "pending": 18,
+    "assigned": 24
+  },
+  "candidate_count": 44,
+  "candidate_statuses": {
+    "proposed": 27,
+    "candidate": 10,
+    "approved": 1,
+    "superseded": 6
+  },
+  "candidate_categories": {
+    "decision_candidate": 12,
+    "requirement_candidate": 6,
+    "constraint": 6,
+    "proposal": 3,
+    "action_item": 2,
+    "informational": 10,
+    "question": 2,
+    "assumption": 2,
+    "conflict_signal": 1
+  },
+  "session_counts": {
+    "decisions": 7,
+    "requirements": 1,
+    "action_items": 0,
+    "open_questions": 0
+  },
+  "memory_version": 3,
+  "canvas_version": 6,
+  "canvas_elements": 233,
+  "canvas_types": {
+    "rectangle": 68,
+    "text": 125,
+    "arrow": 40
+  },
+  "canvas_metadata": {
+    "meeting_id": "mtg_1e3590b49b4b",
+    "ai_status": "ai",
+    "plan_fingerprint": "60d1f274239c27963c767bebe732d9ed3f3d231f6c599f7a51236e03fc3fdb0d",
+    "evidence_ids": [
+      "ev_4aa53faec2ae",
+      "ev_5073d993390a",
+      "ev_573898386c72",
+      "ev_c9619932b298",
+      "ev_23a1f82cd731",
+      "ev_598d46ffca76",
+      "ev_7af2caabd5b2",
+      "ev_e64c9b992a40",
+      "ev_0020365432fb",
+      "ev_9bbea9378017",
+      "ev_8b12a04193b7",
+      "ev_57a2dc30e5b8",
+      "ev_5040ec1cf723",
+      "ev_c02809852e23",
+      "ev_312662c86465",
+      "ev_55c90d00f070",
+      "ev_abcef35f2337",
+      "ev_d33d0b6b18c3",
+      "ev_60d40cd6f0f9",
+      "ev_6f6f21e7c5bf",
+      "ev_131f36d722f5",
+      "ev_4d4620f214a3",
+      "ev_c66d43d84003",
+      "ev_6fb403317f74",
+      "ev_9f4dcde1bb3c",
+      "ev_74b6f04e3662",
+      "ev_bb75d097f4c2",
+      "ev_f9e903de7bee",
+      "ev_9e3d2cc36a2c",
+      "ev_626b7b142d9c",
+      "ev_6e042ae7a6c1",
+      "ev_9da5edf3eca3",
+      "ev_2d2f534f8085",
+      "ev_7e9ff572ab59",
+      "ev_ef8a1c7cb28b",
+      "ev_1efb07db927a",
+      "ev_d7d6ad29d8bd",
+      "ev_4982fa89088e",
+      "ev_c1f5d015b85a",
+      "ev_9d913d33f1cb",
+      "ev_bde0af437acb",
+      "ev_60c65edce449",
+      "ev_a2d3ba4cb4dc"
+    ],
+    "transcript_entry_count": 43,
+    "discussion_snippet_count": 42,
+    "context_scope": "complete_meeting_discussion",
+    "project_filtering": false,
+    "discussion_filter": {
+      "kept": 42,
+      "dropped_noise": 1,
+      "total": 43
+    },
+    "batches": 3,
+    "batches_ai": 3,
+    "notes_language": "en",
+    "translation_pending_count": 0,
+    "non_english_fields_withheld": 0,
+    "verification": {
+      "checked": 62,
+      "verified": 61,
+      "unverified": [
+        {
+          "element_id": "edge_label_4_m0_n9_m0_n7",
+          "excerpt": "triggers email to manager",
+          "score": 0.33
+        }
+      ],
+      "unverified_total": 1,
+      "version": 2
+    }
+  },
+  "note_block_types": {
+    "bullet": 26
+  },
+  "indic_canvas_fields": [],
+  "roman_canvas_fields": [],
+  "pending_translation_entries": [],
+  "missing_fixed_text_dimensions": [],
+  "nimbus_candidates_in_harbor": [],
+  "active_candidate_scope_violations": [],
+  "unknown_discussion_entries": 13,
+  "unknown_discussion_misfiled_entries": [],
+  "nimbus_in_current_harbor_memory": false,
+  "nimbus_project_created": false
+}

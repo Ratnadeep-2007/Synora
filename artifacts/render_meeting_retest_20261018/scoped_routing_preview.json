@@ -1,0 +1,129 @@
+[
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_c9607fc55290",
+      "tent_ac609b081f62"
+    ],
+    "text": "This meeting is about Harbor Inventory Demo and Warehouse Inventory Project"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_1bb27e708992"
+    ],
+    "text": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_55c2ad98cf95",
+      "tent_bf7847fcfaae",
+      "tent_e57a2da018e8",
+      "tent_86ea7ff4c7e2",
+      "tent_9ff6375a1f68",
+      "tent_71be22b6f95e",
+      "tent_5f5054fe9cfb"
+    ],
+    "text": "Harbor Inventory Demo, Supplier Derivory CSV preview will be shown Only after that will the stock change We must block shipping until inventory connection passes This is the hard rule Without the warehouse manager's approval There will be no manual stock correction Nobody can approve their own correction"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_23eaa4d3145e",
+      "tent_1949d5c14486",
+      "tent_90a519cf650f"
+    ],
+    "text": "The person who submits the correction cannot approve it themselves We will use a frappe agent here, you know, helping agents The audit log must save the old quantity, new quantity, who submitted, who approved and the reason"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_87c245ac28da",
+      "tent_d8842ee2ede9"
+    ],
+    "text": "Harbor mail should alert the manager immediately when low stock occurs May stock dashboard 30 October 2026 taw bana longka"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_4b91539e758a",
+      "tent_7ead4cf00bb4"
+    ],
+    "text": "Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres Because"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_0509beb54b9b",
+      "tent_550b5c6d600e",
+      "tent_b1ab275aa26c"
+    ],
+    "text": "For stock changes Transcription is required Confirm Postgres SQL will remain"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_28c7ae96011a",
+      "tent_13cac2af8597",
+      "tent_e6932f928100",
+      "tent_c911115c8f56"
+    ],
+    "text": "For this release MongoDB's Parastav is rejected"
+  },
+  {
+    "unknown_scope": true,
+    "ids": [
+      "tent_35ec2a65716f"
+    ],
+    "text": "Now switching to different project"
+  },
+  {
+    "unknown_scope": true,
+    "ids": [
+      "tent_cb3d1ddc9ce8"
+    ],
+    "text": "This is not a Harbor issue"
+  },
+  {
+    "unknown_scope": true,
+    "ids": [
+      "tent_27af2cf69f9a",
+      "tent_47e2dad57da8"
+    ],
+    "text": "For Nimbus cold chain trucks need temporary sensor"
+  },
+  {
+    "unknown_scope": true,
+    "ids": [
+      "tent_def8f3d7b8b7",
+      "tent_addf89570b2a",
+      "tent_5e42060ba18a",
+      "tent_bc50dbbd3063",
+      "tent_9714409cd134",
+      "tent_3cba3d2cf44b",
+      "tent_41d5fdf07e4d",
+      "tent_94c8b47a853b",
+      "tent_63b8894932cc",
+      "tent_7655ec60cbd3"
+    ],
+    "text": "for refrigerated machines delivery Nimbus cold chain It is currently built in the scenario It has not been built Kripia, do not write In Notes in Harbor There is a budget of 50,000 rupees for Nimbus But it is not yet approved Nimbus will become a successful project We will automate it The biggest blocker in the Harbor inventory demo is getting a stop"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_1b0652e2c5d4"
+    ],
+    "text": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes"
+  },
+  {
+    "unknown_scope": false,
+    "ids": [
+      "tent_f4128961f220",
+      "tent_b9b5f695b4c9",
+      "tent_a1fd6733dda6",
+      "tent_cae87f129841"
+    ],
+    "text": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes This is the end of today's meeting Thank you Thank you"
+  }
+]

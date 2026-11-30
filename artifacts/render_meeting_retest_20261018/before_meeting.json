@@ -1,0 +1,640 @@
+{
+  "id": "mtg_1e3590b49b4b",
+  "project_id": "proj_e42a80c4",
+  "user_id": "usr_neon_8b041c12ea687af343f68f3276144c7e",
+  "provider": "google",
+  "provider_conference_id": "cqr-foqh-ion",
+  "meeting_space_id": null,
+  "title": "Google Meet (Vexa capture)",
+  "start_time": "2026-10-18T14:50:17.557202Z",
+  "end_time": "2026-10-18T15:02:09.992428Z",
+  "status": "ENDED",
+  "created_at": "2026-10-18T14:50:17.559345Z",
+  "updated_at": "2026-10-18T15:10:16.285506Z",
+  "participants": [
+    {
+      "id": "part_f753e88b96fa",
+      "meeting_id": "mtg_1e3590b49b4b",
+      "provider_participant_id": "vexa:Unknown Speaker",
+      "display_name": "Unknown Speaker",
+      "email": null,
+      "created_at": "2026-10-18T14:54:36.570224Z"
+    }
+  ],
+  "transcripts": [
+    {
+      "id": "trsc_ffc9c3931597",
+      "meeting_id": "mtg_1e3590b49b4b",
+      "provider": "google",
+      "provider_transcript_id": "vexa_mtg_1e3590b49b4b",
+      "state": "AVAILABLE",
+      "start_time": "2026-10-18T14:50:17.557202Z",
+      "end_time": "2026-10-18T14:54:36.066025Z",
+      "docs_destination_url": null,
+      "created_at": "2026-10-18T14:54:36.067830Z",
+      "entries": [
+        {
+          "id": "tent_7ead4cf00bb4",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000016",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "क्योंकि",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:14.507207Z",
+          "end_time": "2026-10-18T14:52:15.147206Z",
+          "created_at": "2026-10-18T14:56:08.063702Z"
+        },
+        {
+          "id": "tent_0509beb54b9b",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000017",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Stock Changes के लिए",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:15.147206Z",
+          "end_time": "2026-10-18T14:52:17.867207Z",
+          "created_at": "2026-10-18T14:56:09.368253Z"
+        },
+        {
+          "id": "tent_550b5c6d600e",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000018",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Transcription ज़रूरी है.",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:17.867207Z",
+          "end_time": "2026-10-18T14:52:20.407208Z",
+          "created_at": "2026-10-18T14:56:15.356682Z"
+        },
+        {
+          "id": "tent_b1ab275aa26c",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000019",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Confirm Postgres SQL ही रहेगा.",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:21.367207Z",
+          "end_time": "2026-10-18T14:52:23.747202Z",
+          "created_at": "2026-10-18T14:56:16.651887Z"
+        },
+        {
+          "id": "tent_28c7ae96011a",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000020",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "इस Release के लिए",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:24.987202Z",
+          "end_time": "2026-10-18T14:52:26.467202Z",
+          "created_at": "2026-10-18T14:56:17.943502Z"
+        },
+        {
+          "id": "tent_13cac2af8597",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000021",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "MongoDB का",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:26.467202Z",
+          "end_time": "2026-10-18T14:52:27.707202Z",
+          "created_at": "2026-10-18T14:56:19.241899Z"
+        },
+        {
+          "id": "tent_e6932f928100",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000022",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "परस्तव",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:27.707202Z",
+          "end_time": "2026-10-18T14:52:29.687202Z",
+          "created_at": "2026-10-18T14:56:20.534975Z"
+        },
+        {
+          "id": "tent_c911115c8f56",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000023",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "reject किया जाता है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:29.687202Z",
+          "end_time": "2026-10-18T14:52:32.047202Z",
+          "created_at": "2026-10-18T14:56:22.309362Z"
+        },
+        {
+          "id": "tent_35ec2a65716f",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000024",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Now switching to different project",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:32.047202Z",
+          "end_time": "2026-10-18T14:52:37.227202Z",
+          "created_at": "2026-10-18T14:56:24.408026Z"
+        },
+        {
+          "id": "tent_cb3d1ddc9ce8",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000025",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "यह harbor की बात नहीं है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:37.227202Z",
+          "end_time": "2026-10-18T14:52:40.047202Z",
+          "created_at": "2026-10-18T14:56:25.700726Z"
+        },
+        {
+          "id": "tent_27af2cf69f9a",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000026",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "For Nimbus cold chain",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:40.047202Z",
+          "end_time": "2026-10-18T14:52:42.847212Z",
+          "created_at": "2026-10-18T14:56:26.996416Z"
+        },
+        {
+          "id": "tent_47e2dad57da8",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000027",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "trucks need temporary sensor",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:42.847212Z",
+          "end_time": "2026-10-18T14:52:45.987212Z",
+          "created_at": "2026-10-18T14:56:33.158324Z"
+        },
+        {
+          "id": "tent_def8f3d7b8b7",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000028",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "for refrigerated machines delivery",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:45.987212Z",
+          "end_time": "2026-10-18T14:52:51.247202Z",
+          "created_at": "2026-10-18T14:56:34.458371Z"
+        },
+        {
+          "id": "tent_addf89570b2a",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000029",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Nimbus cold chain",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:51.247202Z",
+          "end_time": "2026-10-18T14:52:53.447202Z",
+          "created_at": "2026-10-18T14:56:40.698679Z"
+        },
+        {
+          "id": "tent_5e42060ba18a",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000030",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "अभी scenario में बना है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:53.447202Z",
+          "end_time": "2026-10-18T14:52:56.187202Z",
+          "created_at": "2026-10-18T14:56:41.979795Z"
+        },
+        {
+          "id": "tent_bc50dbbd3063",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000031",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "बना ही नहीं है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:56.187202Z",
+          "end_time": "2026-10-18T14:52:57.667202Z",
+          "created_at": "2026-10-18T14:56:43.260922Z"
+        },
+        {
+          "id": "tent_9714409cd134",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000032",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Kripia, In Notes को Harbor में मत लिखना",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:52:57.667202Z",
+          "end_time": "2026-10-18T14:53:02.627202Z",
+          "created_at": "2026-10-18T14:56:45.024191Z"
+        },
+        {
+          "id": "tent_3cba3d2cf44b",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000033",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Nimbus के लिए 50,000 रुपे का बचेट प्रक्सव है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:02.627202Z",
+          "end_time": "2026-10-18T14:53:10.167202Z",
+          "created_at": "2026-10-18T14:56:47.100233Z"
+        },
+        {
+          "id": "tent_41d5fdf07e4d",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000034",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "लेकिन वो अभी अपरूट नहीं है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:10.167202Z",
+          "end_time": "2026-10-18T14:53:13.747202Z",
+          "created_at": "2026-10-18T14:56:48.380943Z"
+        },
+        {
+          "id": "tent_94c8b47a853b",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000035",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Nimbus successful project होने वाला है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:13.747202Z",
+          "end_time": "2026-10-18T14:53:17.607202Z",
+          "created_at": "2026-10-18T14:56:49.661232Z"
+        },
+        {
+          "id": "tent_63b8894932cc",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000036",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "उसमें हम automation कर लेंगे",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:17.607202Z",
+          "end_time": "2026-10-18T14:53:19.987202Z",
+          "created_at": "2026-10-18T14:56:50.941756Z"
+        },
+        {
+          "id": "tent_7655ec60cbd3",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000037",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Harbor inventory demo में stop मिलना सबसे बड़ा ब्लोकर",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:19.987202Z",
+          "end_time": "2026-10-18T14:53:26.407202Z",
+          "created_at": "2026-10-18T14:56:52.221966Z"
+        },
+        {
+          "id": "tent_1b0652e2c5d4",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000038",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:26.407202Z",
+          "end_time": "2026-10-18T14:53:36.407202Z",
+          "created_at": "2026-10-18T14:56:53.510057Z"
+        },
+        {
+          "id": "tent_f4128961f220",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000039",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:26.407202Z",
+          "end_time": "2026-10-18T14:53:36.407202Z",
+          "created_at": "2026-10-18T14:57:39.451289Z"
+        },
+        {
+          "id": "tent_b9b5f695b4c9",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000040",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "आज की मिटिंग यही कतम होती है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:37.007202Z",
+          "end_time": "2026-10-18T14:53:39.607192Z",
+          "created_at": "2026-10-18T14:57:45.473872Z"
+        },
+        {
+          "id": "tent_a1fd6733dda6",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000041",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "धन्यवाद",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:39.607192Z",
+          "end_time": "2026-10-18T14:53:40.747202Z",
+          "created_at": "2026-10-18T14:57:46.787939Z"
+        },
+        {
+          "id": "tent_cae87f129841",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000042",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "धन्यवाद",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:53:39.607192Z",
+          "end_time": "2026-10-18T14:53:40.747202Z",
+          "created_at": "2026-10-18T15:02:03.796939Z"
+        },
+        {
+          "id": "tent_c9607fc55290",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000000",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "This meeting is about Harbor Inventory Demo",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:50:17.557202Z",
+          "end_time": "2026-10-18T14:50:23.477202Z",
+          "created_at": "2026-10-18T14:54:36.737121Z"
+        },
+        {
+          "id": "tent_ac609b081f62",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000001",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "and Warehouse Inventory Project",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:50:23.477202Z",
+          "end_time": "2026-10-18T14:50:25.937202Z",
+          "created_at": "2026-10-18T14:54:42.278731Z"
+        },
+        {
+          "id": "tent_1bb27e708992",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000002",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:50:25.937202Z",
+          "end_time": "2026-10-18T14:50:33.757201Z",
+          "created_at": "2026-10-18T14:54:43.586540Z"
+        },
+        {
+          "id": "tent_55c2ad98cf95",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000003",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Harbor Inventory Demo, Supplier Derivory Csv Preview Mee Dikhaayega",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:50:33.757201Z",
+          "end_time": "2026-10-18T14:50:42.917201Z",
+          "created_at": "2026-10-18T14:54:49.687053Z"
+        },
+        {
+          "id": "tent_bf7847fcfaae",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000004",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "उसके बाद ही stock बदलेगा",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:50:42.917201Z",
+          "end_time": "2026-10-18T14:50:46.997201Z",
+          "created_at": "2026-10-18T14:54:50.969486Z"
+        },
+        {
+          "id": "tent_e57a2da018e8",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000005",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "We must block shipping until inventory connection passes",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:50:46.997201Z",
+          "end_time": "2026-10-18T14:50:51.557202Z",
+          "created_at": "2026-10-18T14:54:52.271023Z"
+        },
+        {
+          "id": "tent_86ea7ff4c7e2",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000006",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "This is the hard rule",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:50:51.557202Z",
+          "end_time": "2026-10-18T14:50:53.697202Z",
+          "created_at": "2026-10-18T14:54:53.551879Z"
+        },
+        {
+          "id": "tent_9ff6375a1f68",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000007",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Warehouse manager की मजोरी के बिना",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:50:53.697202Z",
+          "end_time": "2026-10-18T14:51:01.597199Z",
+          "created_at": "2026-10-18T14:54:54.831363Z"
+        },
+        {
+          "id": "tent_71be22b6f95e",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000008",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "कोई भी manual stock correction नहीं होगा",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:51:01.597199Z",
+          "end_time": "2026-10-18T14:51:04.737198Z",
+          "created_at": "2026-10-18T14:54:56.588415Z"
+        },
+        {
+          "id": "tent_5f5054fe9cfb",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000009",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Nobody can approve their own correction",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:51:04.737198Z",
+          "end_time": "2026-10-18T14:51:09.157202Z",
+          "created_at": "2026-10-18T14:54:58.666065Z"
+        },
+        {
+          "id": "tent_23eaa4d3145e",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000010",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "जो correction submit करेगा, वो खुद उससे approve नहीं कर सकता है",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:51:09.157202Z",
+          "end_time": "2026-10-18T14:51:15.657202Z",
+          "created_at": "2026-10-18T14:54:59.947453Z"
+        },
+        {
+          "id": "tent_1949d5c14486",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000011",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "हम लोग frappe agent यूज़ करेंगे यहाँ पर, you know, helping agents",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:51:15.657202Z",
+          "end_time": "2026-10-18T14:51:25.737202Z",
+          "created_at": "2026-10-18T14:55:06.059210Z"
+        },
+        {
+          "id": "tent_90a519cf650f",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000012",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:51:25.737202Z",
+          "end_time": "2026-10-18T14:51:40.997202Z",
+          "created_at": "2026-10-18T14:55:07.344365Z"
+        },
+        {
+          "id": "tent_87c245ac28da",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000013",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:51:40.997202Z",
+          "end_time": "2026-10-18T14:51:47.637202Z",
+          "created_at": "2026-10-18T14:55:08.636128Z"
+        },
+        {
+          "id": "tent_d8842ee2ede9",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000014",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "May stock dashboard 30 October 2026 taw bana longka",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:51:47.637202Z",
+          "end_time": "2026-10-18T14:51:52.777202Z",
+          "created_at": "2026-10-18T14:55:09.920324Z"
+        },
+        {
+          "id": "tent_4b91539e758a",
+          "transcript_id": "trsc_ffc9c3931597",
+          "provider_entry_id": "vexa_whisper_groq_api:groq_whisper_seg_000015",
+          "participant_id": "part_f753e88b96fa",
+          "participant_display_name": null,
+          "text": "Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres",
+          "language_code": "english",
+          "start_time": "2026-10-18T14:51:52.777202Z",
+          "end_time": "2026-10-18T14:52:12.367207Z",
+          "created_at": "2026-10-18T14:55:11.205041Z"
+        }
+      ]
+    }
+  ],
+  "session_intelligence": {
+    "version": "v2",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "provider": "google",
+    "summary": "0 decisions · 0 requirements · 0 action items · 0 open questions across 1 project",
+    "participant_count": 1,
+    "participants": [
+      "Unknown Speaker"
+    ],
+    "transcript_entry_count": 43,
+    "routing_window_count": 4,
+    "segment_count": 4,
+    "segments": [
+      {
+        "segment_id": "mtg_1e3590b49b4b:seg0",
+        "start_time": "2026-10-18T14:50:17.557202+00:00",
+        "end_time": "2026-10-18T14:51:25.737202+00:00",
+        "entry_count": 12,
+        "speakers": [
+          "Unknown Speaker"
+        ],
+        "topics": [],
+        "preview": "Unknown Speaker: This meeting is about Harbor Inventory Demo Unknown Speaker: and Warehouse Inventory Project Unknown Speaker: For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+        "candidate_ids": []
+      },
+      {
+        "segment_id": "mtg_1e3590b49b4b:seg1",
+        "start_time": "2026-10-18T14:51:25.737202+00:00",
+        "end_time": "2026-10-18T14:52:32.047202+00:00",
+        "entry_count": 12,
+        "speakers": [
+          "Unknown Speaker"
+        ],
+        "topics": [],
+        "preview": "Unknown Speaker: The audit log must save the old quantity, new quantity, who submitted, who approved and the reason Unknown Speaker: Harbor mail low stock honne per manager ko turanth alert milna chaiye Unknown Speaker: May stock dashboard 30 October 2026 taw bana longka",
+        "candidate_ids": []
+      },
+      {
+        "segment_id": "mtg_1e3590b49b4b:seg2",
+        "start_time": "2026-10-18T14:52:32.047202+00:00",
+        "end_time": "2026-10-18T14:53:17.607202+00:00",
+        "entry_count": 12,
+        "speakers": [
+          "Unknown Speaker"
+        ],
+        "topics": [],
+        "preview": "Unknown Speaker: Now switching to different project Unknown Speaker: English translation pending. Unknown Speaker: For Nimbus cold chain",
+        "candidate_ids": []
+      },
+      {
+        "segment_id": "mtg_1e3590b49b4b:seg3",
+        "start_time": "2026-10-18T14:53:17.607202+00:00",
+        "end_time": "2026-10-18T14:53:40.747202+00:00",
+        "entry_count": 7,
+        "speakers": [
+          "Unknown Speaker"
+        ],
+        "topics": [],
+        "preview": "Unknown Speaker: English translation pending. Unknown Speaker: English translation pending. Unknown Speaker: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+        "candidate_ids": []
+      }
+    ],
+    "decisions": [],
+    "requirements": [],
+    "action_items": [],
+    "open_questions": [],
+    "constraints": [],
+    "assumptions": [],
+    "memory_delta": [
+      {
+        "project_id": "proj_e42a80c4",
+        "version_before": 1,
+        "version_after": 1,
+        "applied": 0,
+        "skipped": 0
+      }
+    ],
+    "source_sync": {
+      "retrieval_mode": "completed_meeting_once",
+      "intelligence_input": "full_persisted_transcript",
+      "google_api_calls_after_persistence": 0,
+      "transcript_entry_count": 43
+    },
+    "generated_at": "2026-10-18T15:09:12.517549+00:00"
+  }
+}

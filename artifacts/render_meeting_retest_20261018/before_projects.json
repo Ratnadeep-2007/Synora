@@ -1,0 +1,22 @@
+[
+  {
+    "id": "proj_e42a80c4",
+    "workspace_id": "ws_default",
+    "name": "Harbor_inventory",
+    "description": "",
+    "project_agent_id": "pagent_26ea829f1a04",
+    "current_state_version": 1,
+    "created_at": "2026-10-18T13:40:11.064299Z",
+    "updated_at": "2026-10-18T13:40:11.064306Z"
+  },
+  {
+    "id": "proj_d3908082",
+    "workspace_id": "ws_default",
+    "name": "Orion Water Demo",
+    "description": "Separate sample context for village water tank sensors, pump scheduling, and water level alerts.",
+    "project_agent_id": "pagent_454aa2c690aa",
+    "current_state_version": 1,
+    "created_at": "2026-10-15T06:19:32.344920Z",
+    "updated_at": "2026-10-15T06:19:32.344926Z"
+  }
+]

@@ -1,0 +1,707 @@
+{
+  "title": "Google Meet (Vexa capture)",
+  "canvas_strategy": "mixed",
+  "layout_direction": "horizontal",
+  "grouping_intent": [],
+  "nodes": [],
+  "relationships": [],
+  "groups": [],
+  "layout": null,
+  "emphasis": [],
+  "preserve": [],
+  "add": [],
+  "change": [],
+  "remove": [],
+  "notes_document": {
+    "title": "Google Meet (Vexa capture)",
+    "subtitle": "Meeting notes · memory proposals require separate approval",
+    "sections": [
+      {
+        "id": "meeting_header",
+        "title": "Meeting",
+        "blocks": [
+          {
+            "id": "meeting_metadata",
+            "block_type": "key_value",
+            "text": "",
+            "items": [],
+            "rows": [
+              [
+                "Title",
+                "Google Meet (Vexa capture)"
+              ],
+              [
+                "Date / time",
+                "Not recorded"
+              ],
+              [
+                "Speakers",
+                "Not identified"
+              ],
+              [
+                "Observed duration",
+                "Not recorded"
+              ]
+            ],
+            "title": null,
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 0,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_1",
+        "title": "Summary",
+        "blocks": [
+          {
+            "id": "meeting_claim_7bbc1908bae29992",
+            "block_type": "callout",
+            "text": "Without the warehouse manager's approval, There will be no manual stock correction",
+            "items": [],
+            "rows": [],
+            "title": "Summary",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_9ff6375a1f68",
+              "tent_71be22b6f95e"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 1,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_2",
+        "title": "Decisions",
+        "blocks": [
+          {
+            "id": "meeting_claim_8e27fb041d1b0cf2",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "Use Postgres SQL as primary inventory database for Harbor Inventory Demo."
+            ],
+            "rows": [],
+            "title": "Decisions",
+            "level": 2,
+            "tone": "success",
+            "evidence_ids": [
+              "tent_1bb27e708992"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_192cb6fab360a70d",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "Block shipping until inventory connection passes."
+            ],
+            "rows": [],
+            "title": "Decisions",
+            "level": 2,
+            "tone": "success",
+            "evidence_ids": [
+              "tent_e57a2da018e8"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_24e7c73a1c11976b",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "Harbor mail should alert manager immediately when low stock occurs."
+            ],
+            "rows": [],
+            "title": "Decisions",
+            "level": 2,
+            "tone": "success",
+            "evidence_ids": [
+              "tent_87c245ac28da"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_cbea7e5957784b8a",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "Use a frappe agent to handle corrections."
+            ],
+            "rows": [],
+            "title": "Decisions",
+            "level": 2,
+            "tone": "success",
+            "evidence_ids": [
+              "tent_1949d5c14486"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 2,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_3",
+        "title": "Next steps",
+        "blocks": [
+          {
+            "id": "meeting_claim_838b1054cb9acda0",
+            "block_type": "checklist",
+            "text": "",
+            "items": [
+              "Harbor_inventory — Block shipping until inventory connection passes"
+            ],
+            "rows": [],
+            "title": "Next steps",
+            "level": 2,
+            "tone": "warning",
+            "evidence_ids": [
+              "tent_e57a2da018e8"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 3,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_4",
+        "title": "Topics discussed",
+        "blocks": [
+          {
+            "id": "meeting_claim_f483a319e1322515",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "Harbor_inventory (00:29)"
+            ],
+            "rows": [],
+            "title": "Topics discussed",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_e57a2da018e8",
+              "tent_90a519cf650f",
+              "tent_87c245ac28da"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_82eed82a0eceea81",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "We must block shipping until inventory connection passes (00:29)"
+            ],
+            "rows": [],
+            "title": "Topics discussed",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_e57a2da018e8"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_b149f0fa39135157",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason (01:08)"
+            ],
+            "rows": [],
+            "title": "Topics discussed",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_90a519cf650f"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_128de63fd27ac79a",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "Harbor mail should alert the manager immediately when low stock occurs (01:23)"
+            ],
+            "rows": [],
+            "title": "Topics discussed",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_87c245ac28da"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 4,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_5",
+        "title": "Discussed and rejected",
+        "blocks": [
+          {
+            "id": "meeting_claim_9144037062b8216b",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "Additional discussion · source excerpts — For this release MongoDB's Parastav is rejected Now switching to different project (02:07)"
+            ],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_28c7ae96011a",
+              "tent_13cac2af8597",
+              "tent_e6932f928100",
+              "tent_c911115c8f56",
+              "tent_35ec2a65716f"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 5,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_6",
+        "title": "Open questions",
+        "blocks": [
+          {
+            "id": "meeting_claim_1d2a93a0f7a68a31",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "Harbor_inventory — Confirm Postgres SQL will remain"
+            ],
+            "rows": [],
+            "title": "Open questions",
+            "level": 2,
+            "tone": "info",
+            "evidence_ids": [
+              "tent_b1ab275aa26c"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 6,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_7",
+        "title": "Details",
+        "blocks": [
+          {
+            "id": "meeting_claim_d798a8d51e05f8e7",
+            "block_type": "paragraph",
+            "text": "Without the warehouse manager's approval, There will be no manual stock correction (00:36)",
+            "items": [],
+            "rows": [],
+            "title": "Details",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_9ff6375a1f68",
+              "tent_71be22b6f95e"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_topic_7_1",
+            "block_type": "heading",
+            "text": "Additional discussion · source excerpts",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_c9607fc55290",
+              "tent_ac609b081f62",
+              "tent_55c2ad98cf95",
+              "tent_bf7847fcfaae",
+              "tent_86ea7ff4c7e2",
+              "tent_5f5054fe9cfb",
+              "tent_23eaa4d3145e",
+              "tent_d8842ee2ede9",
+              "tent_4b91539e758a",
+              "tent_7ead4cf00bb4",
+              "tent_0509beb54b9b",
+              "tent_550b5c6d600e",
+              "tent_cb3d1ddc9ce8",
+              "tent_27af2cf69f9a",
+              "tent_47e2dad57da8",
+              "tent_def8f3d7b8b7",
+              "tent_addf89570b2a",
+              "tent_5e42060ba18a",
+              "tent_bc50dbbd3063",
+              "tent_9714409cd134",
+              "tent_3cba3d2cf44b",
+              "tent_41d5fdf07e4d",
+              "tent_94c8b47a853b",
+              "tent_63b8894932cc",
+              "tent_7655ec60cbd3",
+              "tent_1b0652e2c5d4",
+              "tent_f4128961f220",
+              "tent_b9b5f695b4c9",
+              "tent_a1fd6733dda6",
+              "tent_cae87f129841"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_0f02ad4845b1da3d",
+            "block_type": "paragraph",
+            "text": "This meeting is about Harbor Inventory Demo and Warehouse Inventory Project (00:00)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_c9607fc55290",
+              "tent_ac609b081f62"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_b8399b1dd3136cca",
+            "block_type": "paragraph",
+            "text": "Harbor Inventory Demo, Supplier Derivory CSV preview will be shown Only after that will the stock change (00:16)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_55c2ad98cf95",
+              "tent_bf7847fcfaae"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_d0c74425c6fa78bb",
+            "block_type": "paragraph",
+            "text": "This is the hard rule (00:34)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_86ea7ff4c7e2"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_a5f0ccbbfe2281d0",
+            "block_type": "paragraph",
+            "text": "Nobody can approve their own correction The person who submits the correction cannot approve it themselves (00:47)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_5f5054fe9cfb",
+              "tent_23eaa4d3145e"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_317bbb45c43d3775",
+            "block_type": "paragraph",
+            "text": "May stock dashboard 30 October 2026 taw bana longka Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres Because For stock changes Transcription is required (01:30)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_d8842ee2ede9",
+              "tent_4b91539e758a",
+              "tent_7ead4cf00bb4",
+              "tent_0509beb54b9b",
+              "tent_550b5c6d600e"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_5aa7be89416f22e0",
+            "block_type": "paragraph",
+            "text": "This is not a Harbor issue For Nimbus cold chain trucks need temporary sensor for refrigerated machines delivery Nimbus cold chain (02:19)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_cb3d1ddc9ce8",
+              "tent_27af2cf69f9a",
+              "tent_47e2dad57da8",
+              "tent_def8f3d7b8b7",
+              "tent_addf89570b2a"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_b5b12ff2862d981d",
+            "block_type": "paragraph",
+            "text": "It is currently built in the scenario It has not been built Kripia, do not write In Notes in Harbor There is a budget of 50,000 rupees for Nimbus But it is not yet approved (02:35)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_5e42060ba18a",
+              "tent_bc50dbbd3063",
+              "tent_9714409cd134",
+              "tent_3cba3d2cf44b",
+              "tent_41d5fdf07e4d"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_f7e69608abe54ffa",
+            "block_type": "paragraph",
+            "text": "Nimbus will become a successful project We will automate it The biggest blocker in the Harbor inventory demo is getting a stop Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes (02:56)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_94c8b47a853b",
+              "tent_63b8894932cc",
+              "tent_7655ec60cbd3",
+              "tent_1b0652e2c5d4",
+              "tent_f4128961f220"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_eeeddfde71b33d41",
+            "block_type": "paragraph",
+            "text": "This is the end of today's meeting Thank you Thank you (03:19)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_b9b5f695b4c9",
+              "tent_a1fd6733dda6",
+              "tent_cae87f129841"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 7,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_transcript_appendix",
+        "title": "Transcript appendix · source excerpts",
+        "blocks": [
+          {
+            "id": "meeting_source_tent_c9607fc55290",
+            "block_type": "paragraph",
+            "text": "(00:00) This meeting is about Harbor Inventory Demo",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_c9607fc55290"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_ac609b081f62",
+            "block_type": "paragraph",
+            "text": "(00:05) and Warehouse Inventory Project",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_ac609b081f62"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_1bb27e708992",
+            "block_type": "paragraph",
+            "text": "(00:08) For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_1bb27e708992"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_55c2ad98cf95",
+            "block_type": "paragraph",
+            "text": "(00:16) Harbor Inventory Demo, Supplier Derivory CSV preview will be shown",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_55c2ad98cf95"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_bf7847fcfaae",
+            "block_type": "paragraph",
+            "text": "(00:25) Only after that will the stock change",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_bf7847fcfaae"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_e57a2da018e8",
+            "block_type": "paragraph",
+            "text": "(00:29) We must block shipping until inventory connection passes",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_e57a2da018e8"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_86ea7ff4c7e2",
+            "block_type": "paragraph",
+            "text": "(00:34) This is the hard rule",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_86ea7ff4c7e2"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_9ff6375a1f68",
+            "block_type": "paragraph",
+            "text": "(00:36) Without the warehouse manager's approval",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_9ff6375a1f68"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_71be22b6f95e",
+            "block_type": "paragraph",
+            "text": "(00:44) There will be no manual stock correction",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_71be22b6f95e"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_5f5054fe9cfb",
+            "block_type": "paragraph",
+            "text": "(00:47) Nobody can approve their own correction",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_5f5054fe9cfb"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_23eaa4d3145e",
+            "block_type": "paragraph",
+            "text": "(00:51) The person who submits the correction cannot approve it themselves",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_23eaa4d3145e"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_1949d5c14486",
+            "block_type": "paragraph",
+            "text": "(00:58) We will use a frappe agent here, you know, helping agents",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_1949d5c14486"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 9,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      }
+    ],
+    "updated_label": null
+  },
+  "notes_sections": [],
+  "visualizations": [],
+  "notes": [],
+  "model": "",
+  "prompt_version": "meeting-notes-v1"
+}

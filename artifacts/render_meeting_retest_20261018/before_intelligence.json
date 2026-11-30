@@ -1,0 +1,85 @@
+{
+  "version": "v2",
+  "meeting_id": "mtg_1e3590b49b4b",
+  "provider": "google",
+  "summary": "0 decisions · 0 requirements · 0 action items · 0 open questions across 1 project",
+  "participant_count": 1,
+  "participants": [
+    "Unknown Speaker"
+  ],
+  "transcript_entry_count": 43,
+  "routing_window_count": 4,
+  "segment_count": 4,
+  "segments": [
+    {
+      "segment_id": "mtg_1e3590b49b4b:seg0",
+      "start_time": "2026-10-18T14:50:17.557202+00:00",
+      "end_time": "2026-10-18T14:51:25.737202+00:00",
+      "entry_count": 12,
+      "speakers": [
+        "Unknown Speaker"
+      ],
+      "topics": [],
+      "preview": "Unknown Speaker: This meeting is about Harbor Inventory Demo Unknown Speaker: and Warehouse Inventory Project Unknown Speaker: For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+      "candidate_ids": []
+    },
+    {
+      "segment_id": "mtg_1e3590b49b4b:seg1",
+      "start_time": "2026-10-18T14:51:25.737202+00:00",
+      "end_time": "2026-10-18T14:52:32.047202+00:00",
+      "entry_count": 12,
+      "speakers": [
+        "Unknown Speaker"
+      ],
+      "topics": [],
+      "preview": "Unknown Speaker: The audit log must save the old quantity, new quantity, who submitted, who approved and the reason Unknown Speaker: Harbor mail low stock honne per manager ko turanth alert milna chaiye Unknown Speaker: May stock dashboard 30 October 2026 taw bana longka",
+      "candidate_ids": []
+    },
+    {
+      "segment_id": "mtg_1e3590b49b4b:seg2",
+      "start_time": "2026-10-18T14:52:32.047202+00:00",
+      "end_time": "2026-10-18T14:53:17.607202+00:00",
+      "entry_count": 12,
+      "speakers": [
+        "Unknown Speaker"
+      ],
+      "topics": [],
+      "preview": "Unknown Speaker: Now switching to different project Unknown Speaker: English translation pending. Unknown Speaker: For Nimbus cold chain",
+      "candidate_ids": []
+    },
+    {
+      "segment_id": "mtg_1e3590b49b4b:seg3",
+      "start_time": "2026-10-18T14:53:17.607202+00:00",
+      "end_time": "2026-10-18T14:53:40.747202+00:00",
+      "entry_count": 7,
+      "speakers": [
+        "Unknown Speaker"
+      ],
+      "topics": [],
+      "preview": "Unknown Speaker: English translation pending. Unknown Speaker: English translation pending. Unknown Speaker: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "candidate_ids": []
+    }
+  ],
+  "decisions": [],
+  "requirements": [],
+  "action_items": [],
+  "open_questions": [],
+  "constraints": [],
+  "assumptions": [],
+  "memory_delta": [
+    {
+      "project_id": "proj_e42a80c4",
+      "version_before": 1,
+      "version_after": 1,
+      "applied": 0,
+      "skipped": 0
+    }
+  ],
+  "source_sync": {
+    "retrieval_mode": "completed_meeting_once",
+    "intelligence_input": "full_persisted_transcript",
+    "google_api_calls_after_persistence": 0,
+    "transcript_entry_count": 43
+  },
+  "generated_at": "2026-10-18T15:09:12.517549+00:00"
+}

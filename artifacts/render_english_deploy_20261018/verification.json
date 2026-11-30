@@ -1,0 +1,43 @@
+{
+  "checked_at": "2026-10-18T05:54:59.588Z",
+  "commit": "9aaccd0",
+  "requests_failed": [],
+  "http_errors": [],
+  "javascript_errors": [],
+  "/health/ready": {
+    "status": 200,
+    "cors": "https://synora-frontend.onrender.com",
+    "data": {
+      "status": "ready"
+    }
+  },
+  "/projects": {
+    "status": 200,
+    "cors": "https://synora-frontend.onrender.com"
+  },
+  "/vexa/readiness": {
+    "status": 200,
+    "cors": "https://synora-frontend.onrender.com",
+    "data": {
+      "checked_at": "2026-10-18T05:55:08.597857+00:00",
+      "can_start": false,
+      "capture": {
+        "status": "unavailable",
+        "message": "Cannot reach the capture service. Start the local agent, keep the computer awake, and check its connection."
+      },
+      "transcription": {
+        "status": "configured",
+        "providers": [
+          "Sarvam",
+          "Hosted Whisper"
+        ],
+        "message": "Configured: Sarvam, Hosted Whisper. Credits, model availability, and speaker recognition have not been checked."
+      }
+    }
+  },
+  "browser_login": true,
+  "readiness_panel": true,
+  "start_disabled": true,
+  "disabled_matches_readiness": true,
+  "note": "No capture, translation, routing, memory update or canvas generation was started."
+}

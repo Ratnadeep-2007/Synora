@@ -1,0 +1,687 @@
+S
+Synora
+INTELLIGENCE
+Project memory that keeps moving
+NAVIGATE
+Home
+Start here
+1
+State
+Authoritative brain
+2
+Project Context
+Sources & memory
+3
+Atlas
+Living visual brain
+4
+Meetings
+Conversation memory
+5
+Sources
+Connected streams
+6
+18
+WORKSPACE
+Settings
+How Synora works
+See the intelligence pipeline
+Synora is watching
+state v3 · continuous cognition
+Harbor_inventory
+v3
+Synora Demo Workspace · project intelligence
+State v3
+Live
+Search Synora
+⌘K
+Synora is watching
+U
+Back to Meetings
+Delete meeting
+CONFERENCE DETAIL
+ID: mtg_1e3590b49b4b
+Google Meet (Vexa capture)
+Meeting Canvas
+Meeting Intelligence
+TRANSCRIPT + EXTRACTED INTELLIGENCE
+MEETING SESSION INTELLIGENCE
+
+Built from the complete persisted transcript. Routing windows are only for project routing and timeline navigation; intelligence uses the full project-specific transcript context.
+
+Completed sync
+TRANSCRIPT SOURCE
+Complete persisted transcript
+GOOGLE API AFTER SYNC
+0 calls
+SYNC MODE
+One completed-meeting sync
+TRANSCRIPT TURNS
+43
+ROUTING WINDOWS
+4
+PARTICIPANTS
+1
+ACTION ITEMS
+0
+CONVERSATION TIMELINE
+Routing/timeline windows only — no separate AI pass per window.
+seg0
+12 turns
+08:20 pm → 08:21 pm
+Unknown Speaker
+Decision: Use Postgres SQL as the primary inventory database for Harbor Inventory Demo · Decision: Supplier Derivory CSV preview will be shown
+
+Unknown Speaker: This meeting is about Harbor Inventory Demo Unknown Speaker: and Warehouse Inventory Project Unknown Speaker: For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database
+
+seg1
+12 turns
+08:21 pm → 08:22 pm
+Unknown Speaker
+Requirement: Audit log must record old quantity, new quantity, submitter, approver, and reason · Decision: Harbor mail should alert the manager immediately when low stock occurs
+
+Unknown Speaker: The audit log must save the old quantity, new quantity, who submitted, who approved and the reason Unknown Speaker: Harbor mail should alert the manager immediately when low stock occurs Unknown Speaker: May stock dashboard 30 October 2026 taw bana longka
+
+seg2
+12 turns
+08:22 pm → 08:23 pm
+Unknown Speaker
+
+Unknown Speaker: Now switching to different project Unknown Speaker: This is not a Harbor issue Unknown Speaker: For Nimbus cold chain
+
+seg3
+7 turns
+08:23 pm → 08:23 pm
+Unknown Speaker
+Decision: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+Unknown Speaker: We will automate it Unknown Speaker: The biggest blocker in the Harbor inventory demo is getting a stop Unknown Speaker: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+ACTION ITEMS
+
+No action items extracted from this meeting.
+
+MEMORY DELTA
+proj_e42a80c4
+v3 → v3 · 0 applied
+Meeting discussion
+
+Every spoken turn, attributed to its speaker and kept verbatim.
+
+43 messages
+P
+Participant
+08:20 pm
+
+This meeting is about Harbor Inventory Demo
+
+P
+Participant
+08:20 pm
+
+and Warehouse Inventory Project
+
+P
+Participant
+08:20 pm
+
+For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database
+
+P
+Participant
+08:20 pm
+
+Harbor Inventory Demo, Supplier Derivory Csv Preview Mee Dikhaayega
+
+P
+Participant
+08:20 pm
+
+उसके बाद ही stock बदलेगा
+
+P
+Participant
+08:20 pm
+
+We must block shipping until inventory connection passes
+
+P
+Participant
+08:20 pm
+
+This is the hard rule
+
+P
+Participant
+08:20 pm
+
+Warehouse manager की मजोरी के बिना
+
+P
+Participant
+08:21 pm
+
+कोई भी manual stock correction नहीं होगा
+
+P
+Participant
+08:21 pm
+
+Nobody can approve their own correction
+
+P
+Participant
+08:21 pm
+
+जो correction submit करेगा, वो खुद उससे approve नहीं कर सकता है
+
+P
+Participant
+08:21 pm
+
+हम लोग frappe agent यूज़ करेंगे यहाँ पर, you know, helping agents
+
+P
+Participant
+08:21 pm
+
+The audit log must save the old quantity, new quantity, who submitted, who approved and the reason
+
+P
+Participant
+08:21 pm
+
+Harbor mail low stock honne per manager ko turanth alert milna chaiye
+
+P
+Participant
+08:21 pm
+
+May stock dashboard 30 October 2026 taw bana longka
+
+P
+Participant
+08:21 pm
+
+Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres
+
+P
+Participant
+08:22 pm
+
+क्योंकि
+
+P
+Participant
+08:22 pm
+
+Stock Changes के लिए
+
+P
+Participant
+08:22 pm
+
+Transcription ज़रूरी है.
+
+P
+Participant
+08:22 pm
+
+Confirm Postgres SQL ही रहेगा.
+
+P
+Participant
+08:22 pm
+
+इस Release के लिए
+
+P
+Participant
+08:22 pm
+
+MongoDB का
+
+P
+Participant
+08:22 pm
+
+परस्तव
+
+P
+Participant
+08:22 pm
+
+reject किया जाता है
+
+P
+Participant
+08:22 pm
+
+Now switching to different project
+
+P
+Participant
+08:22 pm
+
+यह harbor की बात नहीं है
+
+P
+Participant
+08:22 pm
+
+For Nimbus cold chain
+
+P
+Participant
+08:22 pm
+
+trucks need temporary sensor
+
+P
+Participant
+08:22 pm
+
+for refrigerated machines delivery
+
+P
+Participant
+08:22 pm
+
+Nimbus cold chain
+
+P
+Participant
+08:22 pm
+
+अभी scenario में बना है
+
+P
+Participant
+08:22 pm
+
+बना ही नहीं है
+
+P
+Participant
+08:22 pm
+
+Kripia, In Notes को Harbor में मत लिखना
+
+P
+Participant
+08:23 pm
+
+Nimbus के लिए 50,000 रुपे का बचेट प्रक्सव है
+
+P
+Participant
+08:23 pm
+
+लेकिन वो अभी अपरूट नहीं है
+
+P
+Participant
+08:23 pm
+
+Nimbus successful project होने वाला है
+
+P
+Participant
+08:23 pm
+
+उसमें हम automation कर लेंगे
+
+P
+Participant
+08:23 pm
+
+Harbor inventory demo में stop मिलना सबसे बड़ा ब्लोकर
+
+P
+Participant
+08:23 pm
+
+Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+P
+Participant
+08:23 pm
+
+Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+P
+Participant
+08:23 pm
+
+आज की मिटिंग यही कतम होती है
+
+P
+Participant
+08:23 pm
+
+धन्यवाद
+
+P
+Participant
+08:23 pm
+
+धन्यवाद
+
+INTELLIGENCE (44)
+All44
+Decision12
+Requirement6
+Action Item2
+Constraint6
+Proposal3
+Question2
+Assumption2
+Other11
+KNOWLEDGE
+Candidate
+
+Hard rule regarding shipping blocking
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+Meet · 2 evidence refs
+Why?
+DECISION
+Proposed
+
+Confirm Postgres SQL will remain
+
+Meet · 1 evidence ref
+Why?
+PROPOSAL
+Proposed
+
+Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+Harbor mail should alert the manager immediately when low stock occurs
+
+Meet · 1 evidence ref
+Why?
+CONSTRAINT
+Proposed
+
+Nobody can approve their own correction The person who submits the correction cannot approve it themselves
+
+Meet · 2 evidence refs
+Why?
+DECISION
+Proposed
+
+Harbor Inventory Demo, Supplier Derivory CSV preview will be shown
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+Harbor mail should alert the manager immediately when low stock occurs
+
+Meet · 1 evidence ref
+Why?
+REQUIREMENT
+Proposed
+
+The audit log must save the old quantity, new quantity, who submitted, who approved and the reason
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+We will use a frappe agent here, you know, helping agents
+
+Meet · 1 evidence ref
+Why?
+CONSTRAINT
+Proposed
+
+Nobody can approve their own correction The person who submits the correction cannot approve it themselves
+
+Meet · 2 evidence refs
+Why?
+CONSTRAINT
+Proposed
+
+There will be no manual stock correction
+
+Meet · 1 evidence ref
+Why?
+CONSTRAINT
+Proposed
+
+This is the hard rule Without the warehouse manager's approval
+
+Meet · 2 evidence refs
+Why?
+DECISION
+Proposed
+
+We must block shipping until inventory connection passes
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Superseded
+
+Topic includes refrigerated machines delivery.
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Superseded
+
+Discussion is not about harbor.
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Candidate
+
+Transcription is required.
+
+Meet · 1 evidence ref
+Why?
+PROPOSAL
+Proposed
+
+Create a stock dashboard by 30 October 2026.
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Candidate
+
+Use of frappe agent to assist agents.
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Candidate
+
+Stock will change after a certain event.
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Candidate
+
+Harbor Inventory Demo includes Supplier Derivory CSV preview.
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Candidate
+
+Meeting discussed Harbor Inventory Demo and Warehouse Inventory Project.
+
+Meet · 2 evidence refs
+Why?
+ACTION_ITEM
+Superseded
+
+We will automate it
+
+Meet · 1 evidence ref
+Why?
+ASSUMPTION
+Superseded
+
+Nimbus will become a successful project
+
+Meet · 1 evidence ref
+Why?
+QUESTION
+Superseded
+
+But it is not yet approved
+
+Meet · 1 evidence ref
+Why?
+ASSUMPTION
+Superseded
+
+There is a budget of 50,000 rupees for Nimbus
+
+Meet · 1 evidence ref
+Why?
+QUESTION
+Approved
+
+Confirm Postgres SQL will remain
+
+Meet · 1 evidence ref
+Why?
+REQUIREMENT
+Proposed
+
+Harbor mail should alert the manager immediately when low stock occurs
+
+Meet · 1 evidence ref
+Why?
+REQUIREMENT
+Proposed
+
+The audit log must save the old quantity, new quantity, who submitted, who approved and the reason
+
+Meet · 1 evidence ref
+Why?
+CONSTRAINT
+Proposed
+
+This is the hard rule Without the warehouse manager's approval There will be no manual stock correction Nobody can approve their own correction The person who submits the correction cannot approve it themselves
+
+Meet · 5 evidence refs
+Why?
+REQUIREMENT
+Proposed
+
+We must block shipping until inventory connection passes
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Candidate
+
+Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Candidate
+
+Harbor mail low stock honne per manager ko turanth alert milna chaiye
+
+Meet · 1 evidence ref
+Why?
+KNOWLEDGE
+Candidate
+
+The audit log must save the old quantity, new quantity, who submitted, who approved and the reason
+
+Meet · 1 evidence ref
+Why?
+ACTION_ITEM
+Candidate
+
+Block shipping until inventory connection passes
+
+Meet · 1 evidence ref
+Why?
+PROPOSAL
+Proposed
+
+Use Postgres SQL as the primary inventory database for Harbor Inventory Demo
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+Harbor mail low stock honne per manager ko turanth alert milna chaiye
+
+Meet · 1 evidence ref
+Why?
+REQUIREMENT
+Proposed
+
+The audit log must save the old quantity, new quantity, who submitted, who approved and the reason
+
+Meet · 1 evidence ref
+Why?
+CONSTRAINT
+Proposed
+
+Nobody can approve their own correction
+
+Meet · 1 evidence ref
+Why?
+REQUIREMENT
+Proposed
+
+We must block shipping until inventory connection passes
+
+Meet · 1 evidence ref
+Why?
+DECISION
+Proposed
+
+For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database
+
+Meet · 1 evidence ref
+Why?

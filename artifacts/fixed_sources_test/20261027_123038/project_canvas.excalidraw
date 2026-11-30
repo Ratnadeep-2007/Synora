@@ -1,0 +1,2041 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "Synora fixed-source integration test",
+  "elements": [
+    {
+      "id": "group_backdrop_0_frontend",
+      "type": "rectangle",
+      "x": 52,
+      "y": 52,
+      "width": 1266,
+      "height": 162,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#cbd5e1",
+      "backgroundColor": "#f8fafc",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 45,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "architecture_group",
+          "group": "frontend",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_e24b7fef66f9",
+            "ev_b17daffa499d",
+            "ev_5fb21cffca68",
+            "ev_832a79bd2ebe"
+          ],
+          "support_type": "explicit",
+          "node_count": 4,
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "group_label_0_frontend",
+      "type": "text",
+      "x": 66,
+      "y": 60,
+      "width": 1238,
+      "height": 16,
+      "text": "FRONTEND",
+      "originalText": "FRONTEND",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#66736a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "architecture_group_label",
+          "group": "frontend",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "group_backdrop_1_backend",
+      "type": "rectangle",
+      "x": 52,
+      "y": 278,
+      "width": 606,
+      "height": 162,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#bbdbc4",
+      "backgroundColor": "#f0fdf4",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 45,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "architecture_group",
+          "group": "backend",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_e24b7fef66f9",
+            "ev_832a79bd2ebe",
+            "ev_13dde1454406"
+          ],
+          "support_type": "explicit",
+          "node_count": 2,
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "group_label_1_backend",
+      "type": "text",
+      "x": 66,
+      "y": 286,
+      "width": 578,
+      "height": 16,
+      "text": "BACKEND",
+      "originalText": "BACKEND",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#66736a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "architecture_group_label",
+          "group": "backend",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "group_backdrop_2_data",
+      "type": "rectangle",
+      "x": 52,
+      "y": 504,
+      "width": 276,
+      "height": 162,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#bfdbfe",
+      "backgroundColor": "#eff6ff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 45,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "architecture_group",
+          "group": "data",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_e24b7fef66f9"
+          ],
+          "support_type": "explicit",
+          "node_count": 1,
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "group_label_2_data",
+      "type": "text",
+      "x": 66,
+      "y": 512,
+      "width": 248,
+      "height": 16,
+      "text": "DATA",
+      "originalText": "DATA",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#66736a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "architecture_group_label",
+          "group": "data",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "group_backdrop_3_audit",
+      "type": "rectangle",
+      "x": 52,
+      "y": 730,
+      "width": 276,
+      "height": 162,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#fed7aa",
+      "backgroundColor": "#fff7ed",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 45,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "architecture_group",
+          "group": "audit",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_f14c23566d2c",
+            "ev_af56978da65d"
+          ],
+          "support_type": "explicit",
+          "node_count": 1,
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "group_label_3_audit",
+      "type": "text",
+      "x": 66,
+      "y": 738,
+      "width": 248,
+      "height": 16,
+      "text": "AUDIT",
+      "originalText": "AUDIT",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#66736a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "architecture_group_label",
+          "group": "audit",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "node_node_frontend",
+      "type": "rectangle",
+      "x": 80,
+      "y": 80,
+      "width": 220,
+      "height": 92,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#0f766e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "frontend"
+      ],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "label_node_frontend"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_id": "node_frontend",
+          "node_type": "frontend",
+          "group": "frontend",
+          "emphasis": "primary",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_e24b7fef66f9"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "label_node_frontend",
+      "type": "text",
+      "x": 92,
+      "y": 114.0,
+      "width": 196,
+      "height": 24,
+      "text": "React Ticket Page",
+      "originalText": "React Ticket Page",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "node_node_frontend",
+      "lineHeight": 1.25,
+      "baseline": 14,
+      "autoResize": false,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "node_node_retry",
+      "type": "rectangle",
+      "x": 410,
+      "y": 80,
+      "width": 220,
+      "height": 92,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#0f766e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "frontend"
+      ],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "label_node_retry"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_id": "node_retry",
+          "node_type": "ui_component",
+          "group": "frontend",
+          "emphasis": "secondary",
+          "evidence_ids": [
+            "ev_b17daffa499d"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "label_node_retry",
+      "type": "text",
+      "x": 422,
+      "y": 114.0,
+      "width": 196,
+      "height": 24,
+      "text": "Retry Button",
+      "originalText": "Retry Button",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "node_node_retry",
+      "lineHeight": 1.25,
+      "baseline": 14,
+      "autoResize": false,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "node_node_api",
+      "type": "rectangle",
+      "x": 80,
+      "y": 306,
+      "width": 220,
+      "height": 92,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#0f766e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "backend"
+      ],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "label_node_api"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_id": "node_api",
+          "node_type": "backend",
+          "group": "backend",
+          "emphasis": "primary",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_e24b7fef66f9"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "label_node_api",
+      "type": "text",
+      "x": 92,
+      "y": 340.0,
+      "width": 196,
+      "height": 24,
+      "text": "FastAPI Ticket API",
+      "originalText": "FastAPI Ticket API",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "node_node_api",
+      "lineHeight": 1.25,
+      "baseline": 14,
+      "autoResize": false,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "node_node_auth",
+      "type": "rectangle",
+      "x": 410,
+      "y": 306,
+      "width": 220,
+      "height": 92,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#0f766e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "backend"
+      ],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "label_node_auth"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_id": "node_auth",
+          "node_type": "auth",
+          "group": "backend",
+          "emphasis": "secondary",
+          "evidence_ids": [
+            "ev_832a79bd2ebe",
+            "ev_13dde1454406"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "label_node_auth",
+      "type": "text",
+      "x": 422,
+      "y": 333.0,
+      "width": 196,
+      "height": 38,
+      "text": "Workspace Membership\nValidation",
+      "originalText": "Workspace Membership\nValidation",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "node_node_auth",
+      "lineHeight": 1.25,
+      "baseline": 12,
+      "autoResize": false,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "node_node_db",
+      "type": "rectangle",
+      "x": 80,
+      "y": 532,
+      "width": 220,
+      "height": 92,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#0f766e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "data"
+      ],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "label_node_db"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_id": "node_db",
+          "node_type": "database",
+          "group": "data",
+          "emphasis": "primary",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_e24b7fef66f9"
+          ],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "label_node_db",
+      "type": "text",
+      "x": 92,
+      "y": 560.0,
+      "width": 196,
+      "height": 36,
+      "text": "PostgreSQL Ticket Store",
+      "originalText": "PostgreSQL Ticket Store",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "node_node_db",
+      "lineHeight": 1.25,
+      "baseline": 12,
+      "autoResize": false,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "node_node_audit",
+      "type": "rectangle",
+      "x": 80,
+      "y": 758,
+      "width": 220,
+      "height": 92,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#0f766e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "audit"
+      ],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "label_node_audit"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_id": "node_audit",
+          "node_type": "service",
+          "group": "audit",
+          "emphasis": "primary",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_f14c23566d2c",
+            "ev_af56978da65d"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "label_node_audit",
+      "type": "text",
+      "x": 92,
+      "y": 792.0,
+      "width": 196,
+      "height": 24,
+      "text": "Audit Log Service",
+      "originalText": "Audit Log Service",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "node_node_audit",
+      "lineHeight": 1.25,
+      "baseline": 14,
+      "autoResize": false,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "node_node_empty",
+      "type": "rectangle",
+      "x": 740,
+      "y": 80,
+      "width": 220,
+      "height": 92,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#0f766e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "frontend"
+      ],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "label_node_empty"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_id": "node_empty",
+          "node_type": "ui_component",
+          "group": "frontend",
+          "emphasis": "secondary",
+          "evidence_ids": [
+            "ev_5fb21cffca68"
+          ],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "label_node_empty",
+      "type": "text",
+      "x": 752,
+      "y": 114.0,
+      "width": 196,
+      "height": 24,
+      "text": "Empty State UI",
+      "originalText": "Empty State UI",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "node_node_empty",
+      "lineHeight": 1.25,
+      "baseline": 14,
+      "autoResize": false,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "node_node_confirm",
+      "type": "rectangle",
+      "x": 1070,
+      "y": 80,
+      "width": 220,
+      "height": 92,
+      "angle": 0,
+      "strokeStyle": "solid",
+      "strokeColor": "#0f766e",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [
+        "frontend"
+      ],
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "label_node_confirm"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_id": "node_confirm",
+          "node_type": "ui_component",
+          "group": "frontend",
+          "emphasis": "secondary",
+          "evidence_ids": [
+            "ev_832a79bd2ebe"
+          ],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "label_node_confirm",
+      "type": "text",
+      "x": 1082,
+      "y": 107.0,
+      "width": 196,
+      "height": 38,
+      "text": "Delete Confirmation\nDialog",
+      "originalText": "Delete Confirmation\nDialog",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "node_node_confirm",
+      "lineHeight": 1.25,
+      "baseline": 12,
+      "autoResize": false,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "edge_0_node_frontend_node_api",
+      "type": "arrow",
+      "x": 190.0,
+      "y": 172,
+      "width": 1,
+      "height": 134,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          39.0
+        ],
+        [
+          0.0,
+          39.0
+        ],
+        [
+          0.0,
+          134
+        ]
+      ],
+      "strokeColor": "#173f35",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "startBinding": {
+        "elementId": "node_node_frontend",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "node_node_api",
+        "focus": 0,
+        "gap": 6
+      },
+      "endArrowhead": "arrow",
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_source": "node_frontend",
+          "semantic_target": "node_api",
+          "evidence_ids": [
+            "ev_fdd81883ac59"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "edge_label_0_node_frontend_node_api",
+      "type": "text",
+      "x": 142.0,
+      "y": 227.0,
+      "width": 96,
+      "height": 20,
+      "text": "calls",
+      "originalText": "calls",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#425248",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 90,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "relationship_label",
+          "source": "node_frontend",
+          "target": "node_api",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "edge_1_node_api_node_db",
+      "type": "arrow",
+      "x": 190.0,
+      "y": 398,
+      "width": 1,
+      "height": 134,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          53.0
+        ],
+        [
+          0.0,
+          53.0
+        ],
+        [
+          0.0,
+          134
+        ]
+      ],
+      "strokeColor": "#173f35",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "startBinding": {
+        "elementId": "node_node_api",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "node_node_db",
+        "focus": 0,
+        "gap": 6
+      },
+      "endArrowhead": "arrow",
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_source": "node_api",
+          "semantic_target": "node_db",
+          "evidence_ids": [
+            "ev_fdd81883ac59"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "edge_label_1_node_api_node_db",
+      "type": "text",
+      "x": 142.0,
+      "y": 453.0,
+      "width": 96,
+      "height": 20,
+      "text": "reads/writes",
+      "originalText": "reads/writes",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#425248",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 90,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "relationship_label",
+          "source": "node_api",
+          "target": "node_db",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "edge_2_node_api_node_audit",
+      "type": "arrow",
+      "x": 190.0,
+      "y": 398,
+      "width": 1,
+      "height": 360,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          180.0
+        ],
+        [
+          0.0,
+          180.0
+        ],
+        [
+          0.0,
+          360
+        ]
+      ],
+      "strokeColor": "#173f35",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "startBinding": {
+        "elementId": "node_node_api",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "node_node_audit",
+        "focus": 0,
+        "gap": 6
+      },
+      "endArrowhead": "arrow",
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_source": "node_api",
+          "semantic_target": "node_audit",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_f14c23566d2c"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "edge_label_2_node_api_node_audit",
+      "type": "text",
+      "x": 142.0,
+      "y": 566.0,
+      "width": 96,
+      "height": 20,
+      "text": "creates audit entries",
+      "originalText": "creates audit entries",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#425248",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 90,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "relationship_label",
+          "source": "node_api",
+          "target": "node_audit",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "edge_3_node_api_node_auth",
+      "type": "arrow",
+      "x": 300,
+      "y": 352.0,
+      "width": 110,
+      "height": 1,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          110,
+          0.0
+        ]
+      ],
+      "strokeColor": "#173f35",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "startBinding": {
+        "elementId": "node_node_api",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "node_node_auth",
+        "focus": 0,
+        "gap": 6
+      },
+      "endArrowhead": "arrow",
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_source": "node_api",
+          "semantic_target": "node_auth",
+          "evidence_ids": [
+            "ev_832a79bd2ebe"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "edge_label_3_node_api_node_auth",
+      "type": "text",
+      "x": 307.0,
+      "y": 340.0,
+      "width": 96,
+      "height": 20,
+      "text": "validates workspace membership",
+      "originalText": "validates workspace membership",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#425248",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 90,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "relationship_label",
+          "source": "node_api",
+          "target": "node_auth",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "edge_4_node_frontend_node_retry",
+      "type": "arrow",
+      "x": 300,
+      "y": 126.0,
+      "width": 110,
+      "height": 1,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          110,
+          0.0
+        ]
+      ],
+      "strokeColor": "#173f35",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "startBinding": {
+        "elementId": "node_node_frontend",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "node_node_retry",
+        "focus": 0,
+        "gap": 6
+      },
+      "endArrowhead": "arrow",
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_source": "node_frontend",
+          "semantic_target": "node_retry",
+          "evidence_ids": [
+            "ev_b17daffa499d"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "edge_label_4_node_frontend_node_retry",
+      "type": "text",
+      "x": 307.0,
+      "y": 114.0,
+      "width": 96,
+      "height": 20,
+      "text": "shown on API failure",
+      "originalText": "shown on API failure",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#425248",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 90,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "relationship_label",
+          "source": "node_frontend",
+          "target": "node_retry",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "edge_5_node_frontend_node_empty",
+      "type": "arrow",
+      "x": 300,
+      "y": 126.0,
+      "width": 440,
+      "height": 1,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          440,
+          0.0
+        ]
+      ],
+      "strokeColor": "#173f35",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "startBinding": {
+        "elementId": "node_node_frontend",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "node_node_empty",
+        "focus": 0,
+        "gap": 6
+      },
+      "endArrowhead": "arrow",
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_source": "node_frontend",
+          "semantic_target": "node_empty",
+          "evidence_ids": [
+            "ev_5fb21cffca68"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "edge_label_5_node_frontend_node_empty",
+      "type": "text",
+      "x": 472.0,
+      "y": 114.0,
+      "width": 96,
+      "height": 20,
+      "text": "displayed when no tickets",
+      "originalText": "displayed when no tickets",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#425248",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 90,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "relationship_label",
+          "source": "node_frontend",
+          "target": "node_empty",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "edge_6_node_frontend_node_confirm",
+      "type": "arrow",
+      "x": 300,
+      "y": 126.0,
+      "width": 770,
+      "height": 1,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          770,
+          0.0
+        ]
+      ],
+      "strokeColor": "#173f35",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "startBinding": {
+        "elementId": "node_node_frontend",
+        "focus": 0,
+        "gap": 6
+      },
+      "endBinding": {
+        "elementId": "node_node_confirm",
+        "focus": 0,
+        "gap": 6
+      },
+      "endArrowhead": "arrow",
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "semantic_source": "node_frontend",
+          "semantic_target": "node_confirm",
+          "evidence_ids": [
+            "ev_832a79bd2ebe"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "edge_label_6_node_frontend_node_confirm",
+      "type": "text",
+      "x": 637.0,
+      "y": 114.0,
+      "width": 96,
+      "height": 20,
+      "text": "required before delete",
+      "originalText": "required before delete",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "lineHeight": 1.15,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#425248",
+      "backgroundColor": "#ffffff",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 1,
+      "opacity": 90,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "relationship_label",
+          "source": "node_frontend",
+          "target": "node_confirm",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "notes_page_bb5d979fac0c_0",
+      "type": "rectangle",
+      "x": 1410,
+      "y": 80,
+      "width": 560,
+      "height": 594,
+      "angle": 0,
+      "strokeColor": "#8a8a8a",
+      "backgroundColor": "#fffdf7",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "project_notes_page",
+          "semantic_id": "project_notes",
+          "page": 1,
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "lbl_notes_hdr_bb5d979fac0c",
+      "type": "text",
+      "x": 1434,
+      "y": 104,
+      "width": 512,
+      "height": 32,
+      "text": "ClearDesk Architecture Notes",
+      "originalText": "ClearDesk Architecture Notes",
+      "fontSize": 19,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 18,
+      "autoResize": false,
+      "strokeColor": "#202522",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "project_notes_title",
+          "semantic_id": "project_notes",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_section_3add7b961210_header",
+      "type": "text",
+      "x": 1434,
+      "y": 140,
+      "width": 512,
+      "height": 20,
+      "text": "Notes",
+      "originalText": "Notes",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 13,
+      "autoResize": false,
+      "strokeColor": "#1f4d40",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_section_header",
+          "section_id": "notes",
+          "section_order": 0,
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_section_3add7b961210_body",
+      "type": "rectangle",
+      "x": 1422,
+      "y": 136,
+      "width": 536,
+      "height": 84,
+      "angle": 0,
+      "strokeColor": "#e2e6e1",
+      "backgroundColor": "#fbfdfb",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_section_body",
+          "section_id": "notes",
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_block_bb97ff3131a5_text",
+      "type": "text",
+      "x": 1438,
+      "y": 172,
+      "width": 504,
+      "height": 34,
+      "text": "updated_label",
+      "originalText": "updated_label",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.4,
+      "baseline": 12,
+      "autoResize": false,
+      "strokeColor": "#202522",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_block",
+          "block_id": "note_block",
+          "block_type": "paragraph",
+          "section_id": "notes",
+          "block_items": [],
+          "block_text": "updated_label",
+          "block_rows": [],
+          "tone": null,
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_section_151d27c152c2_header",
+      "type": "text",
+      "x": 1434,
+      "y": 216,
+      "width": 512,
+      "height": 20,
+      "text": "Notes",
+      "originalText": "Notes",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 13,
+      "autoResize": false,
+      "strokeColor": "#1f4d40",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_section_header",
+          "section_id": "notes__occurrence_2",
+          "section_order": 0,
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_section_151d27c152c2_body",
+      "type": "rectangle",
+      "x": 1422,
+      "y": 212,
+      "width": 536,
+      "height": 84,
+      "angle": 0,
+      "strokeColor": "#e2e6e1",
+      "backgroundColor": "#fbfdfb",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_section_body",
+          "section_id": "notes__occurrence_2",
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_block_600a7662ae5a_text",
+      "type": "text",
+      "x": 1438,
+      "y": 248,
+      "width": 504,
+      "height": 34,
+      "text": ":null",
+      "originalText": ":null",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.4,
+      "baseline": 12,
+      "autoResize": false,
+      "strokeColor": "#202522",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_block",
+          "block_id": "note_block",
+          "block_type": "paragraph",
+          "section_id": "notes__occurrence_2",
+          "block_items": [],
+          "block_text": ":null",
+          "block_rows": [],
+          "tone": null,
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_section_903277b1eaae_header",
+      "type": "text",
+      "x": 1434,
+      "y": 292,
+      "width": 512,
+      "height": 20,
+      "text": "System Overview",
+      "originalText": "System Overview",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 13,
+      "autoResize": false,
+      "strokeColor": "#1f4d40",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_section_header",
+          "section_id": "sec_overview",
+          "section_order": 1,
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_section_903277b1eaae_body",
+      "type": "rectangle",
+      "x": 1422,
+      "y": 288,
+      "width": 536,
+      "height": 210,
+      "angle": 0,
+      "strokeColor": "#e2e6e1",
+      "backgroundColor": "#fbfdfb",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_section_body",
+          "section_id": "sec_overview",
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_block_fb5af6c0103f_text",
+      "type": "text",
+      "x": 1438,
+      "y": 324,
+      "width": 504,
+      "height": 160,
+      "text": "ClearDesk is a web‑based service portal for managing support\ntickets. The front‑end is a React application that communicates\nwith a FastAPI back‑end over HTTPS. Ticket data is persisted in\nPostgreSQL and every update is recorded in an audit log. The\nportal enforces workspace membership validation on the server\nside and requires explicit confirmation for ticket deletion.\nWhen a workspace has no tickets, an empty state UI is shown. A\nretry button is available on the ticket page when the API call\nfails.",
+      "originalText": "ClearDesk is a web‑based service portal for managing support\ntickets. The front‑end is a React application that communicates\nwith a FastAPI back‑end over HTTPS. Ticket data is persisted in\nPostgreSQL and every update is recorded in an audit log. The\nportal enforces workspace membership validation on the server\nside and requires explicit confirmation for ticket deletion.\nWhen a workspace has no tickets, an empty state UI is shown. A\nretry button is available on the ticket page when the API call\nfails.",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.4,
+      "baseline": 12,
+      "autoResize": false,
+      "strokeColor": "#202522",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_block",
+          "block_id": "blk_overview",
+          "block_type": "paragraph",
+          "section_id": "sec_overview",
+          "block_items": [],
+          "block_text": "ClearDesk is a web‑based service portal for managing support tickets. The front‑end is a React application that communicates with a FastAPI back‑end over HTTPS. Ticket data is persisted in PostgreSQL and every update is recorded in an audit log. The portal enforces workspace membership validation on the server side and requires explicit confirmation for ticket deletion. When a workspace has no tickets, an empty state UI is shown. A retry button is available on the ticket page when the API call fails.",
+          "block_rows": [],
+          "tone": "informative",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_e24b7fef66f9",
+            "ev_832a79bd2ebe"
+          ],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "notes_footer_bb5d979fac0c",
+      "type": "text",
+      "x": 1434,
+      "y": 640,
+      "width": 512,
+      "height": 27,
+      "text": "Maintained automatically from project memory • rechecked every\n30 seconds",
+      "originalText": "Maintained automatically from project memory • rechecked every\n30 seconds",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#777a76",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "project_notes_footer",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "visual_94a578180c0f_mermaid",
+      "type": "text",
+      "x": 80,
+      "y": 950,
+      "width": 900,
+      "height": 480,
+      "text": "ClearDesk Ticket Flow\nReact page calls API, API reads/writes DB, logs audit, validates membership,\nshows empty state, retry button, and delete confirmation.",
+      "originalText": "ClearDesk Ticket Flow\nReact page calls API, API reads/writes DB, logs audit, validates membership,\nshows empty state, retry button, and delete confirmation.",
+      "fontSize": 18,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.35,
+      "autoResize": false,
+      "angle": 0,
+      "groupIds": [],
+      "strokeColor": "#1f3a34",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "mermaid_diagram",
+          "visualization_id": "viz_flow",
+          "mermaid": "graph TD\n  A[React Ticket Page] -->|calls| B[FastAPI Ticket API]\n  B -->|reads/writes| C[PostgreSQL Ticket Store]\n  B -->|creates| D[Audit Log Service]\n  B -->|validates| E[Workspace Membership Validation]\n  A -->|shows| F[Empty State UI]\n  A -->|shows| G[Retry Button]\n  A -->|requires| H[Delete Confirmation Dialog]",
+          "kind": "mermaid",
+          "evidence_ids": [
+            "ev_fdd81883ac59",
+            "ev_e24b7fef66f9",
+            "ev_832a79bd2ebe"
+          ],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_07276309",
+          "record_status": "inferred"
+        }
+      }
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}

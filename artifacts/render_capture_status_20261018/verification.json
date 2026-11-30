@@ -1,0 +1,107 @@
+{
+  "checked_at": "2026-10-18T15:10:22.076Z",
+  "commit": "8305509",
+  "probes": [
+    {
+      "endpoint": "/health/ready",
+      "status": 200,
+      "milliseconds": 1322,
+      "cors": "https://synora-frontend.onrender.com",
+      "selected": null,
+      "selected_matches_active": null
+    },
+    {
+      "endpoint": "/vexa/meetings/active?meeting_id=mtg_1e3590b49b4b",
+      "status": 200,
+      "milliseconds": 3651,
+      "cors": "https://synora-frontend.onrender.com",
+      "checked_at": "2026-10-18T15:10:26.825088+00:00",
+      "selected": {
+        "meeting_id": "mtg_1e3590b49b4b",
+        "status": "completed",
+        "updated_at": "2026-10-18T15:10:16.284350+00:00",
+        "processed": true,
+        "entries_count": 43,
+        "transcription_provider": "whisper_groq_api",
+        "fallback": true,
+        "bot_status": "completed",
+        "error": null
+      },
+      "active_count": 0,
+      "selected_matches_active": null
+    },
+    {
+      "endpoint": "/health/ready",
+      "status": 200,
+      "milliseconds": 839,
+      "cors": "https://synora-frontend.onrender.com",
+      "selected": null,
+      "selected_matches_active": null
+    },
+    {
+      "endpoint": "/vexa/meetings/active?meeting_id=mtg_1e3590b49b4b",
+      "status": 200,
+      "milliseconds": 2815,
+      "cors": "https://synora-frontend.onrender.com",
+      "checked_at": "2026-10-18T15:10:33.730105+00:00",
+      "selected": {
+        "meeting_id": "mtg_1e3590b49b4b",
+        "status": "completed",
+        "updated_at": "2026-10-18T15:10:16.284350+00:00",
+        "processed": true,
+        "entries_count": 43,
+        "transcription_provider": "whisper_groq_api",
+        "fallback": true,
+        "bot_status": "completed",
+        "error": null
+      },
+      "active_count": 0,
+      "selected_matches_active": null
+    },
+    {
+      "endpoint": "/health/ready",
+      "status": 200,
+      "milliseconds": 794,
+      "cors": "https://synora-frontend.onrender.com",
+      "selected": null,
+      "selected_matches_active": null
+    },
+    {
+      "endpoint": "/vexa/meetings/active?meeting_id=mtg_1e3590b49b4b",
+      "status": 200,
+      "milliseconds": 2740,
+      "cors": "https://synora-frontend.onrender.com",
+      "checked_at": "2026-10-18T15:10:40.585099+00:00",
+      "selected": {
+        "meeting_id": "mtg_1e3590b49b4b",
+        "status": "completed",
+        "updated_at": "2026-10-18T15:10:16.284350+00:00",
+        "processed": true,
+        "entries_count": 43,
+        "transcription_provider": "whisper_groq_api",
+        "fallback": true,
+        "bot_status": "completed",
+        "error": null
+      },
+      "active_count": 0,
+      "selected_matches_active": null
+    }
+  ],
+  "browser": {
+    "errors": [],
+    "status_requests": [
+      {
+        "path": "/vexa/meetings/active",
+        "status": 200,
+        "at": "2026-10-18T15:10:53.312Z"
+      },
+      {
+        "path": "/vexa/meetings/active",
+        "status": 200,
+        "at": "2026-10-18T15:11:00.818Z"
+      }
+    ],
+    "live_timestamp_advanced": true,
+    "direct_detail_poll_count": 0
+  }
+}

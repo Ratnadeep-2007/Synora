@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-10-18T16:06:44.566135+00:00",
+  "services": [
+    {
+      "service": "srv-db85cm5g1s2s7393sd20",
+      "status": "live",
+      "commit": "3f11571588df37d64a11693eb8402a9a05075621",
+      "deploy": "dep-dbaeq7m1egvs73dk0qm0"
+    },
+    {
+      "service": "srv-db860bgm7kps73d74ffg",
+      "status": "live",
+      "commit": "8305509acf3fa7fccd3de4c56c8d17326d8b9b13",
+      "deploy": "dep-dbae1lavcj2c73a4fl2g"
+    }
+  ],
+  "model": "openai/gpt-oss-20b"
+}

@@ -1,0 +1,7 @@
+project_name,delivery_reference,line_number,supplier_code,sku,quantity_received,unit,received_at
+Harbor Inventory Demo,HBR-DEMO-DEL-001,1,SUP-DEMO-A,HBR-BOLT-M8,80,pcs,2026-10-19T09:30:00Z
+Harbor Inventory Demo,HBR-DEMO-DEL-001,2,SUP-DEMO-A,HBR-PACK-S,24,pcs,2026-10-19T09:30:00Z
+Harbor Inventory Demo,HBR-DEMO-DEL-002,1,SUP-DEMO-B,HBR-LABEL-01,120,pcs,2026-10-19T10:15:00Z
+Harbor Inventory Demo,HBR-DEMO-DEL-002,2,SUP-DEMO-B,HBR-TAPE-48,12,rolls,2026-10-19T10:15:00Z
+Harbor Inventory Demo,HBR-DEMO-DEL-003,1,SUP-DEMO-C,HBR-BOX-M,40,pcs,2026-10-19T11:00:00Z
+Harbor Inventory Demo,HBR-DEMO-DEL-003,2,SUP-DEMO-C,HBR-WRAP-01,6,rolls,2026-10-19T11:00:00Z

@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-10-18T16:06:05.537Z",
+  "errors": [],
+  "requests": [
+    {
+      "path": "/neondb/auth/sign-in/email",
+      "status": 200
+    },
+    {
+      "path": "/auth/workspace-access",
+      "status": 200
+    },
+    {
+      "path": "/auth/workspace-access",
+      "status": 200
+    },
+    {
+      "path": "/meetings/mtg_1e3590b49b4b",
+      "status": 200
+    },
+    {
+      "path": "/meetings/mtg_1e3590b49b4b/canvas",
+      "status": 200
+    },
+    {
+      "path": "/meetings/mtg_1e3590b49b4b",
+      "status": 200
+    },
+    {
+      "path": "/meetings/mtg_1e3590b49b4b/canvas",
+      "status": 200
+    },
+    {
+      "path": "/meetings/mtg_1e3590b49b4b/canvas",
+      "status": 200
+    },
+    {
+      "path": "/meetings/mtg_1e3590b49b4b",
+      "status": 200
+    }
+  ],
+  "canvas_seen": {
+    "version": 6,
+    "ai_status": "ai",
+    "translation_pending": 0
+  },
+  "canvas_count": 2
+}

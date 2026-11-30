@@ -1,0 +1,1771 @@
+{
+  "meeting_id": "mtg_7076d322f9c5",
+  "synced": false,
+  "reason": "cached",
+  "ai_status": "ai",
+  "evidence_changed": false,
+  "refresh_available": false,
+  "template_upgrade_available": false,
+  "artifact": {
+    "id": "art_aefe5edbc335",
+    "project_id": "meeting_canvas:mtg_7076d322f9c5",
+    "tenant_id": "default_tenant",
+    "name": "Meeting Notes · ClearDesk - Fixed sources architecture meeting",
+    "version": 2,
+    "elements": [
+      {
+        "id": "node_node_ticketapi",
+        "type": "rectangle",
+        "x": 80,
+        "y": 80,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Backend"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_ticketapi"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_ticketapi",
+            "node_type": "service",
+            "group": "Backend",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_00e4f6180961"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_ticketapi",
+        "type": "text",
+        "x": 92,
+        "y": 114.0,
+        "width": 196,
+        "height": 24,
+        "text": "ClearDesk Ticket API",
+        "originalText": "ClearDesk Ticket API",
+        "fontSize": 15,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_ticketapi",
+        "lineHeight": 1.25,
+        "baseline": 14,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "notes_page_d14ce3e114fc_0",
+        "type": "rectangle",
+        "x": 1100,
+        "y": 80,
+        "width": 560,
+        "height": 1474,
+        "angle": 0,
+        "strokeColor": "#8a8a8a",
+        "backgroundColor": "#fffdf7",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_page",
+            "semantic_id": "project_notes",
+            "page": 1
+          }
+        }
+      },
+      {
+        "id": "lbl_notes_hdr_d14ce3e114fc",
+        "type": "text",
+        "x": 1124,
+        "y": 104,
+        "width": 512,
+        "height": 52,
+        "text": "ClearDesk - Fixed sources architecture\nmeeting",
+        "originalText": "ClearDesk - Fixed sources architecture\nmeeting",
+        "fontSize": 19,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 18,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_title",
+            "semantic_id": "project_notes"
+          }
+        }
+      },
+      {
+        "id": "notes_subtitle_d14ce3e114fc",
+        "type": "text",
+        "x": 1124,
+        "y": 160,
+        "width": 512,
+        "height": 24,
+        "text": "Meeting notes · memory proposals require separate approval",
+        "originalText": "Meeting notes · memory proposals require separate approval",
+        "fontSize": 11,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.3,
+        "baseline": 10,
+        "autoResize": false,
+        "strokeColor": "#6c746e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_subtitle"
+          }
+        }
+      },
+      {
+        "id": "note_section_9c6f75ffedc3_header",
+        "type": "text",
+        "x": 1124,
+        "y": 186,
+        "width": 512,
+        "height": 20,
+        "text": "Meeting",
+        "originalText": "Meeting",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_header",
+            "section_order": 0,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_9c6f75ffedc3_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 182,
+        "width": 536,
+        "height": 126,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_header",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_f972fc15d193_text",
+        "type": "text",
+        "x": 1128,
+        "y": 218,
+        "width": 504,
+        "height": 76,
+        "text": "Title: ClearDesk - Fixed sources architecture meeting\nDate / time: 2026-10-27T08:13:02.216393\nSpeakers: SPEAKER_00, SPEAKER_01, SPEAKER_02\nObserved duration: 0 min 0 sec",
+        "originalText": "Title: ClearDesk - Fixed sources architecture meeting\nDate / time: 2026-10-27T08:13:02.216393\nSpeakers: SPEAKER_00, SPEAKER_01, SPEAKER_02\nObserved duration: 0 min 0 sec",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_metadata",
+            "block_type": "key_value",
+            "section_id": "meeting_header",
+            "block_items": [],
+            "block_text": "",
+            "block_rows": [
+              [
+                "Title",
+                "ClearDesk - Fixed sources architecture meeting"
+              ],
+              [
+                "Date / time",
+                "2026-10-27T08:13:02.216393"
+              ],
+              [
+                "Speakers",
+                "SPEAKER_00, SPEAKER_01, SPEAKER_02"
+              ],
+              [
+                "Observed duration",
+                "0 min 0 sec"
+              ]
+            ],
+            "tone": null,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_43edfbf51a52_header",
+        "type": "text",
+        "x": 1124,
+        "y": 332,
+        "width": 512,
+        "height": 20,
+        "text": "Summary",
+        "originalText": "Summary",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_1",
+            "section_order": 1,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_43edfbf51a52_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 328,
+        "width": 536,
+        "height": 84,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_1",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_78543ab8a474_text",
+        "type": "text",
+        "x": 1128,
+        "y": 364,
+        "width": 504,
+        "height": 34,
+        "text": "Structured summary unavailable; review the discussion details.",
+        "originalText": "Structured summary unavailable; review the discussion details.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_empty_1",
+            "block_type": "paragraph",
+            "section_id": "meeting_section_1",
+            "block_items": [],
+            "block_text": "Structured summary unavailable; review the discussion details.",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [],
+            "support_type": "status"
+          }
+        }
+      },
+      {
+        "id": "note_section_37a81ff2f033_header",
+        "type": "text",
+        "x": 1124,
+        "y": 436,
+        "width": 512,
+        "height": 20,
+        "text": "Decisions",
+        "originalText": "Decisions",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_2",
+            "section_order": 2,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_37a81ff2f033_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 432,
+        "width": 536,
+        "height": 126,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#edf8f0",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_2",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_053d2820a6bc_text",
+        "type": "text",
+        "x": 1128,
+        "y": 468,
+        "width": 504,
+        "height": 76,
+        "text": "• ClearDesk - Fixed Sources Test — For ClearDesk, we agreed\nthat the React ticket page calls the FastAPI ticket API over\nHTTPS. FastAPI reads and writes tickets in PostgreSQL. The\nbrowser must not connect to the database directly.",
+        "originalText": "• ClearDesk - Fixed Sources Test — For ClearDesk, we agreed\nthat the React ticket page calls the FastAPI ticket API over\nHTTPS. FastAPI reads and writes tickets in PostgreSQL. The\nbrowser must not connect to the database directly.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_5df783ac93f04786",
+            "block_type": "bullets",
+            "section_id": "meeting_section_2",
+            "block_items": [
+              "ClearDesk - Fixed Sources Test — For ClearDesk, we agreed that the React ticket page calls the FastAPI ticket API over HTTPS. FastAPI reads and writes tickets in PostgreSQL. The browser must not connect to the database directly."
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": "success",
+            "evidence_ids": [
+              "tent_9eb910f0ea05"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_9943208805ad_header",
+        "type": "text",
+        "x": 1124,
+        "y": 582,
+        "width": 512,
+        "height": 20,
+        "text": "Next steps",
+        "originalText": "Next steps",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_3",
+            "section_order": 3,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_9943208805ad_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 578,
+        "width": 536,
+        "height": 180,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fff8e6",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_3",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_9aa25a76f9a7_text",
+        "type": "text",
+        "x": 1128,
+        "y": 614,
+        "width": 504,
+        "height": 59,
+        "text": "☐ ClearDesk - Fixed Sources Test — I, SPEAKER_02, will\nimplement the ClearDesk ticket API and authorization checks by\nNovember 2, 2026. — Due: November 2, 2026",
+        "originalText": "☐ ClearDesk - Fixed Sources Test — I, SPEAKER_02, will\nimplement the ClearDesk ticket API and authorization checks by\nNovember 2, 2026. — Due: November 2, 2026",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_868c8a4ef3f778a9",
+            "block_type": "checklist",
+            "section_id": "meeting_section_3",
+            "block_items": [
+              "ClearDesk - Fixed Sources Test — I, SPEAKER_02, will implement the ClearDesk ticket API and authorization checks by November 2, 2026. — Due: November 2, 2026"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": "warning",
+            "evidence_ids": [
+              "tent_00e4f6180961"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_92d0d73d1131_text",
+        "type": "text",
+        "x": 1128,
+        "y": 685,
+        "width": 504,
+        "height": 59,
+        "text": "☐ ClearDesk - Fixed Sources Test — I, SPEAKER_01, will\nimplement the React ticket list, loading state and retry button\nby November 3, 2026. — Due: November 3, 2026",
+        "originalText": "☐ ClearDesk - Fixed Sources Test — I, SPEAKER_01, will\nimplement the React ticket list, loading state and retry button\nby November 3, 2026. — Due: November 3, 2026",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_f2095d615b9d186d",
+            "block_type": "checklist",
+            "section_id": "meeting_section_3",
+            "block_items": [
+              "ClearDesk - Fixed Sources Test — I, SPEAKER_01, will implement the React ticket list, loading state and retry button by November 3, 2026. — Due: November 3, 2026"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": "warning",
+            "evidence_ids": [
+              "tent_84a29866444c"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_6547821bda58_header",
+        "type": "text",
+        "x": 1124,
+        "y": 782,
+        "width": 512,
+        "height": 20,
+        "text": "Topics discussed",
+        "originalText": "Topics discussed",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_4",
+            "section_order": 4,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_6547821bda58_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 778,
+        "width": 536,
+        "height": 155,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_4",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_6948cac51c48_text",
+        "type": "text",
+        "x": 1128,
+        "y": 812,
+        "width": 504,
+        "height": 34,
+        "text": "ClearDesk - Fixed Sources Test",
+        "originalText": "ClearDesk - Fixed Sources Test",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_topic_4_0",
+            "block_type": "heading",
+            "section_id": "meeting_section_4",
+            "block_items": [],
+            "block_text": "ClearDesk - Fixed Sources Test",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_b48bd6ff72de"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_fbbe78aec3be_text",
+        "type": "text",
+        "x": 1128,
+        "y": 860,
+        "width": 504,
+        "height": 59,
+        "text": "• ClearDesk requires sign-in and a backend workspace membership\ncheck before any ticket update. A route guard in the browser is\nnot sufficient. (01:10)",
+        "originalText": "• ClearDesk requires sign-in and a backend workspace membership\ncheck before any ticket update. A route guard in the browser is\nnot sufficient. (01:10)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_58b08721b4087380",
+            "block_type": "bullets",
+            "section_id": "meeting_section_4",
+            "block_items": [
+              "ClearDesk requires sign-in and a backend workspace membership check before any ticket update. A route guard in the browser is not sufficient. (01:10)"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_b48bd6ff72de"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_b5fdac108423_header",
+        "type": "text",
+        "x": 1124,
+        "y": 957,
+        "width": 512,
+        "height": 20,
+        "text": "Discussed and rejected",
+        "originalText": "Discussed and rejected",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_5",
+            "section_order": 5,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_b5fdac108423_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 953,
+        "width": 536,
+        "height": 109,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_5",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_35045cfa042f_text",
+        "type": "text",
+        "x": 1128,
+        "y": 989,
+        "width": 504,
+        "height": 59,
+        "text": "• ClearDesk - Fixed Sources Test — We reject the spreadsheet\nreplacement for ClearDesk. PostgreSQL remains the approved\nticket store for this release. (02:20)",
+        "originalText": "• ClearDesk - Fixed Sources Test — We reject the spreadsheet\nreplacement for ClearDesk. PostgreSQL remains the approved\nticket store for this release. (02:20)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_cd5c387c51c6717a",
+            "block_type": "bullets",
+            "section_id": "meeting_section_5",
+            "block_items": [
+              "ClearDesk - Fixed Sources Test — We reject the spreadsheet replacement for ClearDesk. PostgreSQL remains the approved ticket store for this release. (02:20)"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_8ac9e6b23f51"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_11f14ab8f7db_header",
+        "type": "text",
+        "x": 1124,
+        "y": 1086,
+        "width": 512,
+        "height": 20,
+        "text": "Open questions",
+        "originalText": "Open questions",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_6",
+            "section_order": 6,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_11f14ab8f7db_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 1082,
+        "width": 536,
+        "height": 126,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#eef3f8",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_6",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_26c1826475c9_text",
+        "type": "text",
+        "x": 1128,
+        "y": 1118,
+        "width": 504,
+        "height": 76,
+        "text": "• ClearDesk - Fixed Sources Test — ClearDesk has one unresolved\nquestion: should ticket updates use polling or server-sent\nevents? Neither option is approved yet. A user may delete a\nticket only after explicit confirmation.",
+        "originalText": "• ClearDesk - Fixed Sources Test — ClearDesk has one unresolved\nquestion: should ticket updates use polling or server-sent\nevents? Neither option is approved yet. A user may delete a\nticket only after explicit confirmation.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_6de68d570e8a4229",
+            "block_type": "bullets",
+            "section_id": "meeting_section_6",
+            "block_items": [
+              "ClearDesk - Fixed Sources Test — ClearDesk has one unresolved question: should ticket updates use polling or server-sent events? Neither option is approved yet. A user may delete a ticket only after explicit confirmation."
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": "info",
+            "evidence_ids": [
+              "tent_dc3ef83af39b"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_2c3c0a3efbde_header",
+        "type": "text",
+        "x": 1124,
+        "y": 1232,
+        "width": 512,
+        "height": 20,
+        "text": "Details",
+        "originalText": "Details",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_7",
+            "section_order": 7,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_2c3c0a3efbde_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 1228,
+        "width": 536,
+        "height": 192,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_7",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_d0c6939e5770_text",
+        "type": "text",
+        "x": 1128,
+        "y": 1262,
+        "width": 504,
+        "height": 34,
+        "text": "Additional discussion · source excerpts",
+        "originalText": "Additional discussion · source excerpts",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_topic_7_0",
+            "block_type": "heading",
+            "section_id": "meeting_section_7",
+            "block_items": [],
+            "block_text": "Additional discussion · source excerpts",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_fa9ca0be5b22",
+              "tent_322d652c9231"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_45a26f30cbb7_text",
+        "type": "text",
+        "x": 1128,
+        "y": 1310,
+        "width": 504,
+        "height": 42,
+        "text": "ClearDesk Service Portal manages support tickets, ticket status\nand the audit history. (00:00)",
+        "originalText": "ClearDesk Service Portal manages support tickets, ticket status\nand the audit history. (00:00)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_3b8d1d7a31273e2a",
+            "block_type": "paragraph",
+            "section_id": "meeting_section_7",
+            "block_items": [],
+            "block_text": "ClearDesk Service Portal manages support tickets, ticket status and the audit history. (00:00)",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_fa9ca0be5b22"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_baabe01b71d1_text",
+        "type": "text",
+        "x": 1128,
+        "y": 1364,
+        "width": 504,
+        "height": 42,
+        "text": "I propose using a spreadsheet instead of PostgreSQL for\nClearDesk ticket storage. (01:45)",
+        "originalText": "I propose using a spreadsheet instead of PostgreSQL for\nClearDesk ticket storage. (01:45)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_27f8e2b85ee04b08",
+            "block_type": "paragraph",
+            "section_id": "meeting_section_7",
+            "block_items": [],
+            "block_text": "I propose using a spreadsheet instead of PostgreSQL for ClearDesk ticket storage. (01:45)",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_322d652c9231"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "notes_page_d14ce3e114fc_1",
+        "type": "rectangle",
+        "x": 2060,
+        "y": 80,
+        "width": 560,
+        "height": 707,
+        "angle": 0,
+        "strokeColor": "#8a8a8a",
+        "backgroundColor": "#f3f4f6",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_page",
+            "semantic_id": "project_notes",
+            "page": 2
+          }
+        }
+      },
+      {
+        "id": "notes_title_d14ce3e114fc_1",
+        "type": "text",
+        "x": 2084,
+        "y": 104,
+        "width": 512,
+        "height": 52,
+        "text": "ClearDesk - Fixed sources architecture\nmeeting · 2",
+        "originalText": "ClearDesk - Fixed sources architecture\nmeeting · 2",
+        "fontSize": 19,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 18,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_title",
+            "semantic_id": "project_notes"
+          }
+        }
+      },
+      {
+        "id": "note_section_3a928f01f7dc_header",
+        "type": "text",
+        "x": 2084,
+        "y": 160,
+        "width": 512,
+        "height": 20,
+        "text": "Transcript appendix · source excerpts",
+        "originalText": "Transcript appendix · source excerpts",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_transcript_appendix",
+            "section_order": 9,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_3a928f01f7dc_body",
+        "type": "rectangle",
+        "x": 2072,
+        "y": 156,
+        "width": 536,
+        "height": 555,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#f3f4f6",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_transcript_appendix",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_1aa563129406_text",
+        "type": "text",
+        "x": 2088,
+        "y": 192,
+        "width": 504,
+        "height": 42,
+        "text": "(00:00) ClearDesk Service Portal manages support tickets,\nticket status and the audit history.",
+        "originalText": "(00:00) ClearDesk Service Portal manages support tickets,\nticket status and the audit history.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_fa9ca0be5b22",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(00:00) ClearDesk Service Portal manages support tickets, ticket status and the audit history.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_fa9ca0be5b22"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_8ff901b9f9ba_text",
+        "type": "text",
+        "x": 2088,
+        "y": 246,
+        "width": 504,
+        "height": 76,
+        "text": "(00:35) For ClearDesk, we agreed that the React ticket page\ncalls the FastAPI ticket API over HTTPS. FastAPI reads and\nwrites tickets in PostgreSQL. The browser must not connect to\nthe database directly.",
+        "originalText": "(00:35) For ClearDesk, we agreed that the React ticket page\ncalls the FastAPI ticket API over HTTPS. FastAPI reads and\nwrites tickets in PostgreSQL. The browser must not connect to\nthe database directly.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_9eb910f0ea05",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(00:35) For ClearDesk, we agreed that the React ticket page calls the FastAPI ticket API over HTTPS. FastAPI reads and writes tickets in PostgreSQL. The browser must not connect to the database directly.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_9eb910f0ea05"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_a7b730d4838f_text",
+        "type": "text",
+        "x": 2088,
+        "y": 334,
+        "width": 504,
+        "height": 59,
+        "text": "(01:10) ClearDesk requires sign-in and a backend workspace\nmembership check before any ticket update. A route guard in the\nbrowser is not sufficient.",
+        "originalText": "(01:10) ClearDesk requires sign-in and a backend workspace\nmembership check before any ticket update. A route guard in the\nbrowser is not sufficient.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_b48bd6ff72de",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(01:10) ClearDesk requires sign-in and a backend workspace membership check before any ticket update. A route guard in the browser is not sufficient.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_b48bd6ff72de"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_964f0c6af936_text",
+        "type": "text",
+        "x": 2088,
+        "y": 405,
+        "width": 504,
+        "height": 42,
+        "text": "(01:45) I propose using a spreadsheet instead of PostgreSQL for\nClearDesk ticket storage.",
+        "originalText": "(01:45) I propose using a spreadsheet instead of PostgreSQL for\nClearDesk ticket storage.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_322d652c9231",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(01:45) I propose using a spreadsheet instead of PostgreSQL for ClearDesk ticket storage.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_322d652c9231"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_f078b2d3ec26_text",
+        "type": "text",
+        "x": 2088,
+        "y": 459,
+        "width": 504,
+        "height": 42,
+        "text": "(02:20) We reject the spreadsheet replacement for ClearDesk.\nPostgreSQL remains the approved ticket store for this release.",
+        "originalText": "(02:20) We reject the spreadsheet replacement for ClearDesk.\nPostgreSQL remains the approved ticket store for this release.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_8ac9e6b23f51",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(02:20) We reject the spreadsheet replacement for ClearDesk. PostgreSQL remains the approved ticket store for this release.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_8ac9e6b23f51"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_1df2ee308d44_text",
+        "type": "text",
+        "x": 2088,
+        "y": 513,
+        "width": 504,
+        "height": 42,
+        "text": "(02:55) I, SPEAKER_02, will implement the ClearDesk ticket API\nand authorization checks by November 2, 2026.",
+        "originalText": "(02:55) I, SPEAKER_02, will implement the ClearDesk ticket API\nand authorization checks by November 2, 2026.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_00e4f6180961",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(02:55) I, SPEAKER_02, will implement the ClearDesk ticket API and authorization checks by November 2, 2026.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_00e4f6180961"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_e62178b1436e_text",
+        "type": "text",
+        "x": 2088,
+        "y": 567,
+        "width": 504,
+        "height": 42,
+        "text": "(03:30) I, SPEAKER_01, will implement the React ticket list,\nloading state and retry button by November 3, 2026.",
+        "originalText": "(03:30) I, SPEAKER_01, will implement the React ticket list,\nloading state and retry button by November 3, 2026.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_84a29866444c",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(03:30) I, SPEAKER_01, will implement the React ticket list, loading state and retry button by November 3, 2026.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_84a29866444c"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_f0076b854e4f_text",
+        "type": "text",
+        "x": 2088,
+        "y": 621,
+        "width": 504,
+        "height": 76,
+        "text": "(04:05) ClearDesk has one unresolved question: should ticket\nupdates use polling or server-sent events? Neither option is\napproved yet. A user may delete a ticket only after explicit\nconfirmation.",
+        "originalText": "(04:05) ClearDesk has one unresolved question: should ticket\nupdates use polling or server-sent events? Neither option is\napproved yet. A user may delete a ticket only after explicit\nconfirmation.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_dc3ef83af39b",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(04:05) ClearDesk has one unresolved question: should ticket updates use polling or server-sent events? Neither option is approved yet. A user may delete a ticket only after explicit confirmation.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_dc3ef83af39b"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "visual_c76059149bdf_mermaid",
+        "type": "text",
+        "x": 80,
+        "y": 272,
+        "width": 900,
+        "height": 480,
+        "text": "ClearDesk Architecture Overview\nReact page calls FastAPI over HTTPS; FastAPI talks to PostgreSQL. Browser cannot\ntalk to DB. Ticket API uses auth. Update mechanism pending choice.",
+        "originalText": "ClearDesk Architecture Overview\nReact page calls FastAPI over HTTPS; FastAPI talks to PostgreSQL. Browser cannot\ntalk to DB. Ticket API uses auth. Update mechanism pending choice.",
+        "fontSize": 18,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.35,
+        "autoResize": false,
+        "angle": 0,
+        "groupIds": [],
+        "strokeColor": "#1f3a34",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "mermaid_diagram",
+            "visualization_id": "viz_arch",
+            "mermaid": "graph TD\n  ReactTicketPage((React Ticket Page))\n  FastAPI((FastAPI Ticket API))\n  PostgreSQL((PostgreSQL Ticket Store))\n  Browser((Browser))\n  Auth((Auth & Workspace Check))\n  TicketAPI((ClearDesk Ticket API))\n  ReactList((React Ticket List))\n  UpdateMech((Ticket Update Mechanism))\n  ReactTicketPage -->|HTTPS| FastAPI\n  FastAPI -->|CRUD| PostgreSQL\n  Browser -.->|No DB access| PostgreSQL\n  TicketAPI -->|Auth| Auth\n  ReactTicketPage --> ReactList\n  UpdateMech --> TicketAPI\n  UpdateMech -->|Polling| FastAPI\n  UpdateMech -->|SSE| FastAPI",
+            "kind": "mermaid",
+            "evidence_ids": [
+              "tent_00e4f6180961"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      }
+    ],
+    "app_state": {
+      "theme": "light",
+      "viewBackgroundColor": "#ffffff",
+      "meeting_canvas": {
+        "meeting_id": "mtg_7076d322f9c5",
+        "notes_structure_version": "meeting-notes-v2",
+        "ai_status": "ai",
+        "plan_fingerprint": "4818e8cde6b96f6c099bb3e4438dc09d7899de2c3c6d727af7e4ad17ee26bd0b",
+        "evidence_ids": [
+          "ev_80cffa3d398e",
+          "ev_0a3c8e6dd604",
+          "ev_8ff8f0d6ec6f",
+          "ev_6e1f9cbc7670",
+          "ev_39d2bd8aa8cb",
+          "ev_817a08e5263d",
+          "ev_db58904dc279",
+          "ev_d91c6195706e"
+        ],
+        "transcript_entry_count": 8,
+        "discussion_snippet_count": 8,
+        "context_scope": "complete_meeting_discussion",
+        "project_filtering": false,
+        "discussion_filter": {
+          "kept": 8,
+          "dropped_noise": 0,
+          "total": 8
+        },
+        "batches": 1,
+        "batches_ai": 1,
+        "notes_language": "en",
+        "translation_pending_count": 0,
+        "non_english_fields_withheld": 0,
+        "verification": {
+          "checked": 22,
+          "verified": 18,
+          "unverified": [
+            {
+              "element_id": "note_block_f972fc15d193_text",
+              "excerpt": "Title: ClearDesk - Fixed sources architecture meeting\nDate / time: 2026-10-27T08:13:02.216393\nSpeakers: SPEAKER_00, SPEA",
+              "score": 0.25
+            },
+            {
+              "element_id": "note_block_78543ab8a474_text",
+              "excerpt": "Structured summary unavailable; review the discussion details.",
+              "score": 0.0
+            },
+            {
+              "element_id": "note_block_6948cac51c48_text",
+              "excerpt": "ClearDesk - Fixed Sources Test",
+              "score": 0.25
+            },
+            {
+              "element_id": "note_block_d0c6939e5770_text",
+              "excerpt": "Additional discussion · source excerpts",
+              "score": 0.0
+            }
+          ],
+          "unverified_total": 4,
+          "version": 2
+        }
+      }
+    },
+    "extracted_nodes": [],
+    "created_at": "2026-10-27T08:13:23.307877",
+    "updated_at": "2026-10-27T08:13:30.458252"
+  }
+}

@@ -1,0 +1,1498 @@
+{
+  "meeting_id": "mtg_1e3590b49b4b",
+  "synced": false,
+  "reason": "cached_stale",
+  "ai_status": "deterministic",
+  "evidence_changed": true,
+  "refresh_available": true,
+  "artifact": {
+    "id": "art_ef0f9b5ce8eb",
+    "project_id": "meeting_canvas:mtg_1e3590b49b4b",
+    "tenant_id": "default_tenant",
+    "name": "Meeting Notes · Google Meet (Vexa capture)",
+    "version": 2,
+    "elements": [
+      {
+        "id": "notes_page_d3750143b886_0",
+        "type": "rectangle",
+        "x": 560,
+        "y": 80,
+        "width": 560,
+        "height": 1804,
+        "angle": 0,
+        "strokeColor": "#8a8a8a",
+        "backgroundColor": "#fffdf7",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_page",
+            "semantic_id": "project_notes",
+            "page": 1
+          }
+        }
+      },
+      {
+        "id": "lbl_notes_hdr_d3750143b886",
+        "type": "text",
+        "x": 584,
+        "y": 104,
+        "width": 512,
+        "height": 32,
+        "text": "Google Meet (Vexa capture)",
+        "originalText": "Google Meet (Vexa capture)",
+        "fontSize": 19,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 18,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_title",
+            "semantic_id": "project_notes"
+          }
+        }
+      },
+      {
+        "id": "notes_subtitle_d3750143b886",
+        "type": "text",
+        "x": 584,
+        "y": 140,
+        "width": 512,
+        "height": 24,
+        "text": "Deterministic fallback — semantic design provider unavailable",
+        "originalText": "Deterministic fallback — semantic design provider unavailable",
+        "fontSize": 11,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.3,
+        "baseline": 10,
+        "autoResize": false,
+        "strokeColor": "#6c746e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_subtitle"
+          }
+        }
+      },
+      {
+        "id": "note_section_605845a68f29_header",
+        "type": "text",
+        "x": 584,
+        "y": 166,
+        "width": 512,
+        "height": 20,
+        "text": "Notes",
+        "originalText": "Notes",
+        "fontSize": 14,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "m0_notes_0",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_605845a68f29_body",
+        "type": "rectangle",
+        "x": 572,
+        "y": 162,
+        "width": 536,
+        "height": 1652,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "m0_notes_0",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_2f9d37b22c8d_text",
+        "type": "text",
+        "x": 588,
+        "y": 198,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: This meeting is about Harbor Inventory Demo",
+        "originalText": "Unknown Speaker: This meeting is about Harbor Inventory Demo",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_0",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_c9607fc55290"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_ef17265c9295_text",
+        "type": "text",
+        "x": 588,
+        "y": 244,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: and Warehouse Inventory Project",
+        "originalText": "Unknown Speaker: and Warehouse Inventory Project",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_1",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_ac609b081f62"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_f7e11f254035_text",
+        "type": "text",
+        "x": 588,
+        "y": 290,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: For Harbor Inventory Demo, we could have\ndecided to use Postgres SQL as the primary inventory database",
+        "originalText": "Unknown Speaker: For Harbor Inventory Demo, we could have\ndecided to use Postgres SQL as the primary inventory database",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_2",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_1bb27e708992"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_d15e5b1fe64d_text",
+        "type": "text",
+        "x": 588,
+        "y": 340,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: Harbor Inventory Demo, Supplier Derivory Csv\nPreview Mee Dikhaayega",
+        "originalText": "Unknown Speaker: Harbor Inventory Demo, Supplier Derivory Csv\nPreview Mee Dikhaayega",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_3",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_55c2ad98cf95"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_a6b7a79fad1b_text",
+        "type": "text",
+        "x": 588,
+        "y": 390,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_4",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_bf7847fcfaae"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_eb2d578596f2_text",
+        "type": "text",
+        "x": 588,
+        "y": 440,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: We must block shipping until inventory\nconnection passes",
+        "originalText": "Unknown Speaker: We must block shipping until inventory\nconnection passes",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_5",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_e57a2da018e8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_e41eb8f40061_text",
+        "type": "text",
+        "x": 588,
+        "y": 490,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: This is the hard rule",
+        "originalText": "Unknown Speaker: This is the hard rule",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_6",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_86ea7ff4c7e2"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_662ec0cdd389_text",
+        "type": "text",
+        "x": 588,
+        "y": 536,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_7",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_9ff6375a1f68"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_5ae825ba5c02_text",
+        "type": "text",
+        "x": 588,
+        "y": 586,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_8",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_71be22b6f95e"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_ff18b013b287_text",
+        "type": "text",
+        "x": 588,
+        "y": 636,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: Nobody can approve their own correction",
+        "originalText": "Unknown Speaker: Nobody can approve their own correction",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_9",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_5f5054fe9cfb"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_511a076f36b1_text",
+        "type": "text",
+        "x": 588,
+        "y": 682,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_10",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_23eaa4d3145e"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_822359fb504e_text",
+        "type": "text",
+        "x": 588,
+        "y": 732,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_11",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_1949d5c14486"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_10365126f035_text",
+        "type": "text",
+        "x": 588,
+        "y": 782,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: The audit log must save the old quantity, new\nquantity, who submitted, who approved and the reason",
+        "originalText": "Unknown Speaker: The audit log must save the old quantity, new\nquantity, who submitted, who approved and the reason",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_12",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_90a519cf650f"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_b6202c58e7c6_text",
+        "type": "text",
+        "x": 588,
+        "y": 832,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: Harbor mail low stock honne per manager ko\nturanth alert milna chaiye",
+        "originalText": "Unknown Speaker: Harbor mail low stock honne per manager ko\nturanth alert milna chaiye",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_13",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_87c245ac28da"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_7ecb88ed0673_text",
+        "type": "text",
+        "x": 588,
+        "y": 882,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: May stock dashboard 30 October 2026 taw bana\nlongka",
+        "originalText": "Unknown Speaker: May stock dashboard 30 October 2026 taw bana\nlongka",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_14",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_d8842ee2ede9"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_09b08544a8ec_text",
+        "type": "text",
+        "x": 588,
+        "y": 932,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: Now a proposal I suggest we replace Postgres\nwith MongoDB to move faster The main issue Postgres",
+        "originalText": "Unknown Speaker: Now a proposal I suggest we replace Postgres\nwith MongoDB to move faster The main issue Postgres",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m0_notes_content_0_15",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_4b91539e758a"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_6586062037d4_text",
+        "type": "text",
+        "x": 588,
+        "y": 982,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_0",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_b1ab275aa26c"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_ca44d4c776df_text",
+        "type": "text",
+        "x": 588,
+        "y": 1032,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: Now switching to different project",
+        "originalText": "Unknown Speaker: Now switching to different project",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_1",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_35ec2a65716f"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_37edaeef3fa1_text",
+        "type": "text",
+        "x": 588,
+        "y": 1078,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_2",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_cb3d1ddc9ce8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_39235a391018_text",
+        "type": "text",
+        "x": 588,
+        "y": 1128,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: For Nimbus cold chain",
+        "originalText": "Unknown Speaker: For Nimbus cold chain",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_3",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_27af2cf69f9a"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_e2f5c24408a2_text",
+        "type": "text",
+        "x": 588,
+        "y": 1174,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: trucks need temporary sensor",
+        "originalText": "Unknown Speaker: trucks need temporary sensor",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_4",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_47e2dad57da8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_f0f1bce5eb6c_text",
+        "type": "text",
+        "x": 588,
+        "y": 1220,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: for refrigerated machines delivery",
+        "originalText": "Unknown Speaker: for refrigerated machines delivery",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_5",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_def8f3d7b8b7"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_a9e75db6154c_text",
+        "type": "text",
+        "x": 588,
+        "y": 1266,
+        "width": 504,
+        "height": 34,
+        "text": "Unknown Speaker: Nimbus cold chain",
+        "originalText": "Unknown Speaker: Nimbus cold chain",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_6",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_addf89570b2a"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_b0cac83e4cbd_text",
+        "type": "text",
+        "x": 588,
+        "y": 1312,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_7",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_5e42060ba18a"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_13741e2f0c04_text",
+        "type": "text",
+        "x": 588,
+        "y": 1362,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_8",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_9714409cd134"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_fa351d6027ef_text",
+        "type": "text",
+        "x": 588,
+        "y": 1412,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_9",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_3cba3d2cf44b"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_3f2fa4f7ad88_text",
+        "type": "text",
+        "x": 588,
+        "y": 1462,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_10",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_41d5fdf07e4d"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_c19adbdfefcc_text",
+        "type": "text",
+        "x": 588,
+        "y": 1512,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_11",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_94c8b47a853b"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_59648f9bd2d7_text",
+        "type": "text",
+        "x": 588,
+        "y": 1562,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_12",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_63b8894932cc"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_2062f1726647_text",
+        "type": "text",
+        "x": 588,
+        "y": 1612,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_13",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_7655ec60cbd3"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_13341d4f1ca7_text",
+        "type": "text",
+        "x": 588,
+        "y": 1662,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: Final Recap for Harbor is Postgres SQL, React,\nPassed API, Shipping, Stay Blocked Until Recallation Passes",
+        "originalText": "Unknown Speaker: Final Recap for Harbor is Postgres SQL, React,\nPassed API, Shipping, Stay Blocked Until Recallation Passes",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_14",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_1b0652e2c5d4"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_472ec553b885_text",
+        "type": "text",
+        "x": 588,
+        "y": 1712,
+        "width": 504,
+        "height": 38,
+        "text": "Unknown Speaker: Final Recap for Harbor is Postgres SQL, React,\nPassed API, Shipping, Stay Blocked Until Recallation Passes",
+        "originalText": "Unknown Speaker: Final Recap for Harbor is Postgres SQL, React,\nPassed API, Shipping, Stay Blocked Until Recallation Passes",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m1_notes_content_0_15",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_f4128961f220"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_17301f422a89_text",
+        "type": "text",
+        "x": 588,
+        "y": 1762,
+        "width": 504,
+        "height": 38,
+        "text": "English translation pending. Original transcript preserved as\nevidence.",
+        "originalText": "English translation pending. Original transcript preserved as\nevidence.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "m2_notes_content_0_0",
+            "block_type": "paragraph",
+            "evidence_ids": [
+              "tent_b9b5f695b4c9"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "notes_footer_d3750143b886",
+        "type": "text",
+        "x": 584,
+        "y": 1850,
+        "width": 512,
+        "height": 16,
+        "text": "Deterministic fallback • rechecked every 30 seconds",
+        "originalText": "Deterministic fallback • rechecked every 30 seconds",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#777a76",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_footer"
+          }
+        }
+      }
+    ],
+    "app_state": {
+      "theme": "light",
+      "viewBackgroundColor": "#ffffff",
+      "meeting_canvas": {
+        "meeting_id": "mtg_1e3590b49b4b",
+        "ai_status": "deterministic",
+        "plan_fingerprint": "4585e216746fcbea78a7a7482eaffff254fc66dc9c899188b8379b31166a23de",
+        "evidence_ids": [
+          "ev_4aa53faec2ae",
+          "ev_5073d993390a",
+          "ev_573898386c72",
+          "ev_c9619932b298",
+          "ev_23a1f82cd731",
+          "ev_598d46ffca76",
+          "ev_7af2caabd5b2",
+          "ev_e64c9b992a40",
+          "ev_0020365432fb",
+          "ev_9bbea9378017",
+          "ev_8b12a04193b7",
+          "ev_57a2dc30e5b8",
+          "ev_5040ec1cf723",
+          "ev_c02809852e23",
+          "ev_312662c86465",
+          "ev_55c90d00f070",
+          "ev_abcef35f2337",
+          "ev_d33d0b6b18c3",
+          "ev_60d40cd6f0f9",
+          "ev_6f6f21e7c5bf",
+          "ev_131f36d722f5",
+          "ev_4d4620f214a3",
+          "ev_c66d43d84003",
+          "ev_6fb403317f74",
+          "ev_9f4dcde1bb3c",
+          "ev_74b6f04e3662",
+          "ev_bb75d097f4c2",
+          "ev_f9e903de7bee",
+          "ev_9e3d2cc36a2c",
+          "ev_626b7b142d9c",
+          "ev_6e042ae7a6c1",
+          "ev_9da5edf3eca3",
+          "ev_2d2f534f8085",
+          "ev_7e9ff572ab59",
+          "ev_ef8a1c7cb28b",
+          "ev_1efb07db927a",
+          "ev_d7d6ad29d8bd",
+          "ev_4982fa89088e",
+          "ev_c1f5d015b85a",
+          "ev_9d913d33f1cb",
+          "ev_bde0af437acb",
+          "ev_60c65edce449"
+        ],
+        "transcript_entry_count": 42,
+        "discussion_snippet_count": 33,
+        "context_scope": "complete_meeting_discussion",
+        "project_filtering": false,
+        "discussion_filter": {
+          "kept": 33,
+          "dropped_noise": 9,
+          "total": 42
+        },
+        "batches": 3,
+        "batches_ai": 0,
+        "notes_language": "en",
+        "translation_pending_count": 15,
+        "non_english_fields_withheld": 0,
+        "verification": {
+          "checked": 33,
+          "verified": 33,
+          "unverified": [],
+          "unverified_total": 0,
+          "version": 2
+        }
+      }
+    },
+    "extracted_nodes": [],
+    "created_at": "2026-10-18T14:58:12.890572+00:00",
+    "updated_at": "2026-10-18T14:59:43.418052+00:00"
+  }
+}

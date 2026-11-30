@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "message": "Successfully ingested 8 utterances across 3 participants.",
+  "meeting_id": "mtg_2c9b37862828",
+  "project_id": "proj_67872d9a",
+  "title": "ClearDesk - Fixed sources architecture meeting",
+  "entries_count": 8,
+  "pipeline_result": null
+}

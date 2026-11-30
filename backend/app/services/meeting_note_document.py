@@ -10,8 +10,24 @@ from app.schemas.visual_plan import NoteBlock, NoteSection, NotesDocument, Visua
 from app.services.translation_service import needs_translation
 
 
-MEETING_NOTES_VERSION = "meeting-notes-v2"
-MEETING_NOTES_PROMPT = """DEFAULT MEETING READING ORDER:
+MEETING_NOTES_VERSION = "meeting-notes-v3"
+MEETING_NOTES_PROMPT = """AGENT-DESIGNED MEETING NOTEBOOK:
+Choose your own section names, order, visual hierarchy and composition from the
+discussion. There is no mandatory template. Prefer an original visual notebook
+image (visualizations.content.svg) when a composed page communicates better than
+separate boxes. Design its internal geometry freely: diagrams, distilled notes,
+comparison cards, owner/deadline labels, timelines or other useful visuals.
+Include a meaningful connected visualization when the discussion describes a
+system or workflow. Keep text legible, avoid giant empty containers, and give
+the first screen a concise overview. Keep the full transcript in its dedicated
+panel; do not dump every utterance into the notebook. Cite supplied evidence IDs
+on every block/visualization. Visually distinguish rejected ideas and unresolved
+questions from approved decisions. Preserve conditions, numbers and negations.
+Use only generic speaker identities; speakers are not automatically task owners.
+Unknown topics deserve notes too. Never invent integrations between projects.
+For each batch use only its supplied evidence; global context explains corrections.
+"""
+FALLBACK_MEETING_NOTES_PROMPT = """DEFAULT MEETING READING ORDER:
 Summary (one or two sentences), Decisions, Next steps, Topics discussed (topic
 subheadings), Discussed and rejected, Open questions, Details and diagrams.
 The application adds meeting metadata and a source appendix once after merging.
@@ -77,6 +93,38 @@ def assemble_meeting_notes(
     sources = {str(s.get("id")): s for s in snippets if s.get("id")
                and s.get("source") != "translation_pending"}
     aliases = state.get("evidence_aliases") or {}
+    if plan is not None and state.get("note_design_mode") == "agent":
+        result = plan.model_copy(deep=True)
+        def refs(values):
+            return list(dict.fromkeys(str(aliases.get(str(i), i)) for i in values
+                                     if str(aliases.get(str(i), i)) in sources))
+        sections = list(result.notes_document.sections if result.notes_document else []) + list(result.notes_sections)
+        for section in sections:
+            for block in section.blocks:
+                block.evidence_ids = refs(block.evidence_ids)
+            section.blocks = [b for b in section.blocks if b.evidence_ids
+                              and not needs_translation(str(b.model_dump()))]
+        sections = [s for s in sections if s.blocks and not needs_translation(s.title)]
+        result.notes_document = NotesDocument(title=result.title or state.get("title") or "Meeting notes", sections=sections)
+        result.notes_sections = []
+        result.notes = []  # Legacy unreferenced strings cannot establish facts.
+        for node in result.nodes:
+            node.evidence_ids = refs(node.evidence_ids)
+        result.nodes = [n for n in result.nodes if n.evidence_ids]
+        node_ids = {n.id for n in result.nodes}
+        for edge in result.relationships:
+            edge.evidence_ids = refs(edge.evidence_ids)
+        result.relationships = [e for e in result.relationships if e.evidence_ids and e.source in node_ids and e.target in node_ids]
+        for visual in result.visualizations:
+            visual.evidence_ids = refs(visual.evidence_ids)
+            for primitive in visual.elements:
+                primitive.evidence_ids = refs(primitive.evidence_ids) or visual.evidence_ids
+            visual.elements = [p for p in visual.elements if p.evidence_ids]
+        result.visualizations = [v for v in result.visualizations if v.evidence_ids]
+        result.prompt_version = MEETING_NOTES_VERSION
+        if sections or result.nodes or result.visualizations:
+            return result
+        # Empty/ungrounded model output retains the honest source fallback.
     grouped: Dict[str, List[NoteBlock]] = {key: [] for key in ORDER}
     seen = set()
     ordered_sources = list(sources.items())

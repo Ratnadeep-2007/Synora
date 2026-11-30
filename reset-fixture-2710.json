@@ -1,0 +1,123 @@
+{
+ "seed": 2710,
+ "project": {
+  "name": "CampusAttend-1027-0301-7US2",
+  "description": "College attendance with face recognition (reset-retest seed 2710)",
+  "workspace_id": "ws_default"
+ },
+ "meeting": {
+  "title": "CampusAttend-1027-0301-7US2 planning - 4 member review",
+  "provider": "google_meet",
+  "entries": [
+   {
+    "speaker": "SPEAKER_00",
+    "text": "Which provider do we use for SMS alerts, and who pays per message?",
+    "start_time": "2026-10-27T03:01:42+00:00",
+    "end_time": "2026-10-27T03:01:58+00:00"
+   },
+   {
+    "speaker": "SPEAKER_01",
+    "text": "Which provider do we use for SMS alerts, and who pays per message?",
+    "start_time": "2026-10-27T03:03:00+00:00",
+    "end_time": "2026-10-27T03:03:13+00:00"
+   },
+   {
+    "speaker": "SPEAKER_02",
+    "text": "The system must handle 500 orders per day.",
+    "start_time": "2026-10-27T03:04:12+00:00",
+    "end_time": "2026-10-27T03:04:27+00:00"
+   },
+   {
+    "speaker": "SPEAKER_00",
+    "text": "Requirement: automated daily report with sales metrics.",
+    "start_time": "2026-10-27T03:05:29+00:00",
+    "end_time": "2026-10-27T03:05:44+00:00"
+   },
+   {
+    "speaker": "SPEAKER_03",
+    "text": "The system must handle 500 orders per day.",
+    "start_time": "2026-10-27T03:06:08+00:00",
+    "end_time": "2026-10-27T03:06:24+00:00"
+   },
+   {
+    "speaker": "SPEAKER_02",
+    "text": "Do we need health-ID integration in phase one or phase two?",
+    "start_time": "2026-10-27T03:06:48+00:00",
+    "end_time": "2026-10-27T03:07:07+00:00"
+   },
+   {
+    "speaker": "SPEAKER_01",
+    "text": "Requirement: automated daily report with sales metrics.",
+    "start_time": "2026-10-27T03:07:59+00:00",
+    "end_time": "2026-10-27T03:08:17+00:00"
+   },
+   {
+    "speaker": "SPEAKER_03",
+    "text": "Decision: privacy-preserving embeddings only for the pilot.",
+    "start_time": "2026-10-27T03:09:14+00:00",
+    "end_time": "2026-10-27T03:09:30+00:00"
+   },
+   {
+    "speaker": "SPEAKER_02",
+    "text": "Decision: HOD daily summary email for the pilot.",
+    "start_time": "2026-10-27T03:09:47+00:00",
+    "end_time": "2026-10-27T03:10:05+00:00"
+   },
+   {
+    "speaker": "SPEAKER_03",
+    "text": "Do we need health-ID integration in phase one or phase two?",
+    "start_time": "2026-10-27T03:10:30+00:00",
+    "end_time": "2026-10-27T03:10:48+00:00"
+   },
+   {
+    "speaker": "SPEAKER_00",
+    "text": "Do we need health-ID integration in phase one or phase two?",
+    "start_time": "2026-10-27T03:11:56+00:00",
+    "end_time": "2026-10-27T03:12:16+00:00"
+   },
+   {
+    "speaker": "SPEAKER_02",
+    "text": "My chai is getting cold, anyway moving on.",
+    "start_time": "2026-10-27T03:12:42+00:00",
+    "end_time": "2026-10-27T03:12:57+00:00"
+   },
+   {
+    "speaker": "SPEAKER_00",
+    "text": "The system must handle 500 orders per day.",
+    "start_time": "2026-10-27T03:13:19+00:00",
+    "end_time": "2026-10-27T03:13:34+00:00"
+   },
+   {
+    "speaker": "SPEAKER_00",
+    "text": "Can everyone hear me? My network dropped yesterday.",
+    "start_time": "2026-10-27T03:14:03+00:00",
+    "end_time": "2026-10-27T03:14:19+00:00"
+   },
+   {
+    "speaker": "SPEAKER_01",
+    "text": "Sorry, was on mute. Going again.",
+    "start_time": "2026-10-27T03:15:46+00:00",
+    "end_time": "2026-10-27T03:16:01+00:00"
+   },
+   {
+    "speaker": "SPEAKER_03",
+    "text": "Sorry, was on mute. Going again.",
+    "start_time": "2026-10-27T03:16:45+00:00",
+    "end_time": "2026-10-27T03:17:04+00:00"
+   },
+   {
+    "speaker": "SPEAKER_01",
+    "text": "Requirement: automated daily report with sales metrics.",
+    "start_time": "2026-10-27T03:18:11+00:00",
+    "end_time": "2026-10-27T03:18:26+00:00"
+   },
+   {
+    "speaker": "SPEAKER_03",
+    "text": "Which provider do we use for SMS alerts, and who pays per message?",
+    "start_time": "2026-10-27T03:19:53+00:00",
+    "end_time": "2026-10-27T03:20:11+00:00"
+   }
+  ],
+  "auto_process": true
+ }
+}

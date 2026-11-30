@@ -1,0 +1,4233 @@
+{
+  "meeting_id": "mtg_a3dbb38ba47b",
+  "synced": false,
+  "reason": "cached",
+  "ai_status": "ai",
+  "evidence_changed": false,
+  "refresh_available": false,
+  "template_upgrade_available": false,
+  "artifact": {
+    "id": "art_f4e2a9dec652",
+    "project_id": "meeting_canvas:mtg_a3dbb38ba47b",
+    "tenant_id": "default_tenant",
+    "name": "Meeting Notes · RoutePilot Portal - architecture and delivery sample",
+    "version": 2,
+    "elements": [
+      {
+        "id": "group_backdrop_0_Architecture",
+        "type": "rectangle",
+        "x": 52,
+        "y": 52,
+        "width": 1266,
+        "height": 324,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#cbd5e1",
+        "backgroundColor": "#f8fafc",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 45,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "architecture_group",
+            "group": "Architecture",
+            "evidence_ids": [
+              "tent_9505eb864caa",
+              "tent_89046e6f9ef2",
+              "tent_baaff6d9818f",
+              "tent_df62b3eec6a8",
+              "tent_1c16f2c3497d"
+            ],
+            "support_type": "explicit",
+            "node_count": 6
+          }
+        }
+      },
+      {
+        "id": "group_label_0_Architecture",
+        "type": "text",
+        "x": 66,
+        "y": 60,
+        "width": 1238,
+        "height": 16,
+        "text": "ARCHITECTURE",
+        "originalText": "ARCHITECTURE",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#66736a",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "architecture_group_label",
+            "group": "Architecture"
+          }
+        }
+      },
+      {
+        "id": "group_backdrop_1_Decisions",
+        "type": "rectangle",
+        "x": 52,
+        "y": 440,
+        "width": 936,
+        "height": 162,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#bbdbc4",
+        "backgroundColor": "#f0fdf4",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 45,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "architecture_group",
+            "group": "Decisions",
+            "evidence_ids": [
+              "tent_9505eb864caa",
+              "tent_d12816c45aa5",
+              "tent_ad239d48db06"
+            ],
+            "support_type": "explicit",
+            "node_count": 3
+          }
+        }
+      },
+      {
+        "id": "group_label_1_Decisions",
+        "type": "text",
+        "x": 66,
+        "y": 448,
+        "width": 908,
+        "height": 16,
+        "text": "DECISIONS",
+        "originalText": "DECISIONS",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#66736a",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "architecture_group_label",
+            "group": "Decisions"
+          }
+        }
+      },
+      {
+        "id": "group_backdrop_2_Action Items",
+        "type": "rectangle",
+        "x": 52,
+        "y": 666,
+        "width": 606,
+        "height": 162,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#bfdbfe",
+        "backgroundColor": "#eff6ff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 45,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "architecture_group",
+            "group": "Action Items",
+            "evidence_ids": [
+              "tent_b9b5e2408b11",
+              "tent_7798fed0a4f8"
+            ],
+            "support_type": "explicit",
+            "node_count": 2
+          }
+        }
+      },
+      {
+        "id": "group_label_2_Action Items",
+        "type": "text",
+        "x": 66,
+        "y": 674,
+        "width": 578,
+        "height": 16,
+        "text": "ACTION ITEMS",
+        "originalText": "ACTION ITEMS",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#66736a",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "architecture_group_label",
+            "group": "Action Items"
+          }
+        }
+      },
+      {
+        "id": "group_backdrop_3_Open Questions",
+        "type": "rectangle",
+        "x": 52,
+        "y": 892,
+        "width": 276,
+        "height": 162,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#fed7aa",
+        "backgroundColor": "#fff7ed",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 45,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "architecture_group",
+            "group": "Open Questions",
+            "evidence_ids": [
+              "tent_972c5d1d92c1"
+            ],
+            "support_type": "explicit",
+            "node_count": 1
+          }
+        }
+      },
+      {
+        "id": "group_label_3_Open Questions",
+        "type": "text",
+        "x": 66,
+        "y": 900,
+        "width": 248,
+        "height": 16,
+        "text": "OPEN QUESTIONS",
+        "originalText": "OPEN QUESTIONS",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#66736a",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "architecture_group_label",
+            "group": "Open Questions"
+          }
+        }
+      },
+      {
+        "id": "node_node_frontend",
+        "type": "rectangle",
+        "x": 80,
+        "y": 80,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Architecture"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_frontend"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_frontend",
+            "node_type": "component",
+            "group": "Architecture",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_9505eb864caa",
+              "tent_89046e6f9ef2"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_frontend",
+        "type": "text",
+        "x": 92,
+        "y": 114.0,
+        "width": 196,
+        "height": 24,
+        "text": "React Frontend",
+        "originalText": "React Frontend",
+        "fontSize": 15,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_frontend",
+        "lineHeight": 1.25,
+        "baseline": 14,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_router",
+        "type": "rectangle",
+        "x": 410,
+        "y": 80,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Architecture"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_router"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_router",
+            "node_type": "library",
+            "group": "Architecture",
+            "emphasis": "secondary",
+            "evidence_ids": [
+              "tent_9505eb864caa"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_router",
+        "type": "text",
+        "x": 422,
+        "y": 107.0,
+        "width": 196,
+        "height": 38,
+        "text": "React Router (nested\nroutes)",
+        "originalText": "React Router (nested\nroutes)",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_router",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_fastapi",
+        "type": "rectangle",
+        "x": 740,
+        "y": 80,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Architecture"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_fastapi"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_fastapi",
+            "node_type": "component",
+            "group": "Architecture",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_baaff6d9818f"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_fastapi",
+        "type": "text",
+        "x": 752,
+        "y": 114.0,
+        "width": 196,
+        "height": 24,
+        "text": "FastAPI Project API",
+        "originalText": "FastAPI Project API",
+        "fontSize": 15,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_fastapi",
+        "lineHeight": 1.25,
+        "baseline": 14,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_postgres",
+        "type": "rectangle",
+        "x": 1070,
+        "y": 80,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Architecture"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_postgres"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_postgres",
+            "node_type": "database",
+            "group": "Architecture",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_baaff6d9818f"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_postgres",
+        "type": "text",
+        "x": 1082,
+        "y": 107.0,
+        "width": 196,
+        "height": 38,
+        "text": "PostgreSQL (source of\ntruth)",
+        "originalText": "PostgreSQL (source of\ntruth)",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_postgres",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_firebase",
+        "type": "rectangle",
+        "x": 80,
+        "y": 242,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Architecture"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_firebase"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_firebase",
+            "node_type": "database",
+            "group": "Architecture",
+            "emphasis": "secondary",
+            "evidence_ids": [
+              "tent_df62b3eec6a8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_firebase",
+        "type": "text",
+        "x": 92,
+        "y": 276.0,
+        "width": 196,
+        "height": 24,
+        "text": "Firebase (rejected)",
+        "originalText": "Firebase (rejected)",
+        "fontSize": 15,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_firebase",
+        "lineHeight": 1.25,
+        "baseline": 14,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "annotation_node_firebase_0",
+        "type": "text",
+        "x": 92,
+        "y": 340,
+        "width": 196,
+        "height": 17,
+        "text": "Rejected",
+        "originalText": "Rejected",
+        "fontSize": 11,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.25,
+        "baseline": 10,
+        "autoResize": false,
+        "strokeColor": "#555555",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "node_annotation",
+            "semantic_id": "node_firebase",
+            "evidence_ids": [
+              "tent_df62b3eec6a8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "node_node_auth",
+        "type": "rectangle",
+        "x": 410,
+        "y": 242,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Architecture"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_auth"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_auth",
+            "node_type": "service",
+            "group": "Architecture",
+            "emphasis": "secondary",
+            "evidence_ids": [
+              "tent_1c16f2c3497d"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_auth",
+        "type": "text",
+        "x": 422,
+        "y": 269.0,
+        "width": 196,
+        "height": 38,
+        "text": "Auth & Workspace\nMembership Check",
+        "originalText": "Auth & Workspace\nMembership Check",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_auth",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_decision_router",
+        "type": "diamond",
+        "x": 80,
+        "y": 468,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#16a34a",
+        "backgroundColor": "#ecfdf5",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Decisions"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_decision_router"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_decision_router",
+            "node_type": "decision",
+            "group": "Decisions",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_9505eb864caa"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_decision_router",
+        "type": "text",
+        "x": 92,
+        "y": 495.0,
+        "width": 196,
+        "height": 38,
+        "text": "Decision: Use React\nRouter nested routes",
+        "originalText": "Decision: Use React\nRouter nested routes",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_decision_router",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_decision_firebase",
+        "type": "diamond",
+        "x": 410,
+        "y": 468,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#16a34a",
+        "backgroundColor": "#ecfdf5",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Decisions"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_decision_firebase"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_decision_firebase",
+            "node_type": "decision",
+            "group": "Decisions",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_d12816c45aa5"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_decision_firebase",
+        "type": "text",
+        "x": 422,
+        "y": 495.0,
+        "width": 196,
+        "height": 38,
+        "text": "Decision: Reject\nFirebase replacement",
+        "originalText": "Decision: Reject\nFirebase replacement",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_decision_firebase",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_decision_recap",
+        "type": "diamond",
+        "x": 740,
+        "y": 468,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#16a34a",
+        "backgroundColor": "#ecfdf5",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Decisions"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_decision_recap"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_decision_recap",
+            "node_type": "decision",
+            "group": "Decisions",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_ad239d48db06"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_decision_recap",
+        "type": "text",
+        "x": 752,
+        "y": 495.0,
+        "width": 196,
+        "height": 38,
+        "text": "Decision: Final\nRoutePilot recap",
+        "originalText": "Decision: Final\nRoutePilot recap",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_decision_recap",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_action_router",
+        "type": "rectangle",
+        "x": 80,
+        "y": 694,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Action Items"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_action_router"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_action_router",
+            "node_type": "action",
+            "group": "Action Items",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_b9b5e2408b11"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_action_router",
+        "type": "text",
+        "x": 92,
+        "y": 721.0,
+        "width": 196,
+        "height": 38,
+        "text": "Action: Implement nested\nroutes & loading states",
+        "originalText": "Action: Implement nested\nroutes & loading states",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_action_router",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_action_api",
+        "type": "rectangle",
+        "x": 410,
+        "y": 694,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Action Items"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_action_api"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_action_api",
+            "node_type": "action",
+            "group": "Action Items",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_7798fed0a4f8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_action_api",
+        "type": "text",
+        "x": 422,
+        "y": 713.5,
+        "width": 196,
+        "height": 53,
+        "text": "Action: Implement\nproject activity API &\nworkspace checks",
+        "originalText": "Action: Implement\nproject activity API &\nworkspace checks",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_action_api",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "node_node_question_refresh",
+        "type": "rectangle",
+        "x": 80,
+        "y": 920,
+        "width": 220,
+        "height": 92,
+        "angle": 0,
+        "strokeStyle": "solid",
+        "strokeColor": "#0f766e",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "roughness": 1,
+        "opacity": 100,
+        "groupIds": [
+          "Open Questions"
+        ],
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [
+          {
+            "type": "text",
+            "id": "label_node_question_refresh"
+          }
+        ],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_id": "node_question_refresh",
+            "node_type": "question",
+            "group": "Open Questions",
+            "emphasis": "primary",
+            "evidence_ids": [
+              "tent_972c5d1d92c1"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "label_node_question_refresh",
+        "type": "text",
+        "x": 92,
+        "y": 947.0,
+        "width": 196,
+        "height": 38,
+        "text": "Open Question: Activity\ndata refresh strategy",
+        "originalText": "Open Question: Activity\ndata refresh strategy",
+        "fontSize": 13,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "containerId": "node_node_question_refresh",
+        "lineHeight": 1.25,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#1e1e1e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false
+      },
+      {
+        "id": "edge_0_node_frontend_node_router",
+        "type": "arrow",
+        "x": 300,
+        "y": 126.0,
+        "width": 110,
+        "height": 1,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            110,
+            0.0
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_frontend",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_router",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_frontend",
+            "semantic_target": "node_router",
+            "evidence_ids": [
+              "tent_9505eb864caa"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_0_node_frontend_node_router",
+        "type": "text",
+        "x": 307.0,
+        "y": 114.0,
+        "width": 96,
+        "height": 20,
+        "text": "uses",
+        "originalText": "uses",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_frontend",
+            "target": "node_router"
+          }
+        }
+      },
+      {
+        "id": "edge_1_node_frontend_node_fastapi",
+        "type": "arrow",
+        "x": 300,
+        "y": 126.0,
+        "width": 440,
+        "height": 1,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            440,
+            0.0
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_frontend",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_fastapi",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_frontend",
+            "semantic_target": "node_fastapi",
+            "evidence_ids": [
+              "tent_baaff6d9818f"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_1_node_frontend_node_fastapi",
+        "type": "text",
+        "x": 472.0,
+        "y": 114.0,
+        "width": 96,
+        "height": 20,
+        "text": "calls over HTTPS",
+        "originalText": "calls over HTTPS",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_frontend",
+            "target": "node_fastapi"
+          }
+        }
+      },
+      {
+        "id": "edge_2_node_fastapi_node_postgres",
+        "type": "arrow",
+        "x": 960,
+        "y": 126.0,
+        "width": 110,
+        "height": 1,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            110,
+            0.0
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_fastapi",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_postgres",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_fastapi",
+            "semantic_target": "node_postgres",
+            "evidence_ids": [
+              "tent_baaff6d9818f"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_2_node_fastapi_node_postgres",
+        "type": "text",
+        "x": 967.0,
+        "y": 114.0,
+        "width": 96,
+        "height": 20,
+        "text": "reads data from",
+        "originalText": "reads data from",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_fastapi",
+            "target": "node_postgres"
+          }
+        }
+      },
+      {
+        "id": "edge_3_node_fastapi_node_auth",
+        "type": "arrow",
+        "x": 850.0,
+        "y": 172,
+        "width": 330.0,
+        "height": 70,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            46.0
+          ],
+          [
+            -330.0,
+            46.0
+          ],
+          [
+            -330.0,
+            70
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_fastapi",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_auth",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_fastapi",
+            "semantic_target": "node_auth",
+            "evidence_ids": [
+              "tent_1c16f2c3497d"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_3_node_fastapi_node_auth",
+        "type": "text",
+        "x": 648.0,
+        "y": 206.0,
+        "width": 96,
+        "height": 20,
+        "text": "performs auth & membership checks",
+        "originalText": "performs auth & membership checks",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_fastapi",
+            "target": "node_auth"
+          }
+        }
+      },
+      {
+        "id": "edge_4_node_frontend_node_auth",
+        "type": "arrow",
+        "x": 190.0,
+        "y": 172,
+        "width": 330.0,
+        "height": 70,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            46.0
+          ],
+          [
+            330.0,
+            46.0
+          ],
+          [
+            330.0,
+            70
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "dashed",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_frontend",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_auth",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_frontend",
+            "semantic_target": "node_auth",
+            "evidence_ids": [
+              "tent_1c16f2c3497d"
+            ],
+            "support_type": "inferred"
+          }
+        }
+      },
+      {
+        "id": "edge_label_4_node_frontend_node_auth",
+        "type": "text",
+        "x": 296.0,
+        "y": 206.0,
+        "width": 96,
+        "height": 20,
+        "text": "relies on for route guards",
+        "originalText": "relies on for route guards",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_frontend",
+            "target": "node_auth"
+          }
+        }
+      },
+      {
+        "id": "edge_5_node_decision_router_node_router",
+        "type": "arrow",
+        "x": 190.0,
+        "y": 468,
+        "width": 330.0,
+        "height": 296,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -176.0
+          ],
+          [
+            330.0,
+            -176.0
+          ],
+          [
+            330.0,
+            -296
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_decision_router",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_router",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_decision_router",
+            "semantic_target": "node_router",
+            "evidence_ids": [
+              "tent_9505eb864caa"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_5_node_decision_router_node_router",
+        "type": "text",
+        "x": 279.0,
+        "y": 280.0,
+        "width": 96,
+        "height": 20,
+        "text": "approves use of",
+        "originalText": "approves use of",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_decision_router",
+            "target": "node_router"
+          }
+        }
+      },
+      {
+        "id": "edge_6_node_decision_firebase_node_firebase",
+        "type": "arrow",
+        "x": 520.0,
+        "y": 468,
+        "width": 330.0,
+        "height": 134,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -81.0
+          ],
+          [
+            -330.0,
+            -81.0
+          ],
+          [
+            -330.0,
+            -134
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_decision_firebase",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_firebase",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_decision_firebase",
+            "semantic_target": "node_firebase",
+            "evidence_ids": [
+              "tent_d12816c45aa5"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_6_node_decision_firebase_node_firebase",
+        "type": "text",
+        "x": 321.0,
+        "y": 375.0,
+        "width": 96,
+        "height": 20,
+        "text": "rejects use of",
+        "originalText": "rejects use of",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_decision_firebase",
+            "target": "node_firebase"
+          }
+        }
+      },
+      {
+        "id": "edge_7_node_decision_recap_node_router",
+        "type": "arrow",
+        "x": 850.0,
+        "y": 468,
+        "width": 330.0,
+        "height": 296,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -148.0
+          ],
+          [
+            -330.0,
+            -148.0
+          ],
+          [
+            -330.0,
+            -296
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_decision_recap",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_router",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_decision_recap",
+            "semantic_target": "node_router",
+            "evidence_ids": [
+              "tent_ad239d48db06"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_7_node_decision_recap_node_router",
+        "type": "text",
+        "x": 802.0,
+        "y": 308.0,
+        "width": 96,
+        "height": 20,
+        "text": "summarizes usage of",
+        "originalText": "summarizes usage of",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_decision_recap",
+            "target": "node_router"
+          }
+        }
+      },
+      {
+        "id": "edge_8_node_decision_recap_node_fastapi",
+        "type": "arrow",
+        "x": 850.0,
+        "y": 468,
+        "width": 1,
+        "height": 296,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -134.0
+          ],
+          [
+            0.0,
+            -134.0
+          ],
+          [
+            0.0,
+            -296
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_decision_recap",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_fastapi",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_decision_recap",
+            "semantic_target": "node_fastapi",
+            "evidence_ids": [
+              "tent_ad239d48db06"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_8_node_decision_recap_node_fastapi",
+        "type": "text",
+        "x": 802.0,
+        "y": 308.0,
+        "width": 96,
+        "height": 20,
+        "text": "summarizes usage of",
+        "originalText": "summarizes usage of",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_decision_recap",
+            "target": "node_fastapi"
+          }
+        }
+      },
+      {
+        "id": "edge_9_node_decision_recap_node_postgres",
+        "type": "arrow",
+        "x": 850.0,
+        "y": 468,
+        "width": 330.0,
+        "height": 296,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -120.0
+          ],
+          [
+            330.0,
+            -120.0
+          ],
+          [
+            330.0,
+            -296
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_decision_recap",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_postgres",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_decision_recap",
+            "semantic_target": "node_postgres",
+            "evidence_ids": [
+              "tent_ad239d48db06"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_9_node_decision_recap_node_postgres",
+        "type": "text",
+        "x": 995.0,
+        "y": 336.0,
+        "width": 96,
+        "height": 20,
+        "text": "summarizes usage of",
+        "originalText": "summarizes usage of",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_decision_recap",
+            "target": "node_postgres"
+          }
+        }
+      },
+      {
+        "id": "edge_10_node_action_router_node_router",
+        "type": "arrow",
+        "x": 190.0,
+        "y": 694,
+        "width": 330.0,
+        "height": 522,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -289.0
+          ],
+          [
+            330.0,
+            -289.0
+          ],
+          [
+            330.0,
+            -522
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_action_router",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_router",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_action_router",
+            "semantic_target": "node_router",
+            "evidence_ids": [
+              "tent_b9b5e2408b11"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_10_node_action_router_node_router",
+        "type": "text",
+        "x": 279.0,
+        "y": 393.0,
+        "width": 96,
+        "height": 20,
+        "text": "implements",
+        "originalText": "implements",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_action_router",
+            "target": "node_router"
+          }
+        }
+      },
+      {
+        "id": "edge_11_node_action_api_node_fastapi",
+        "type": "arrow",
+        "x": 520.0,
+        "y": 694,
+        "width": 330.0,
+        "height": 522,
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            -275.0
+          ],
+          [
+            330.0,
+            -275.0
+          ],
+          [
+            330.0,
+            -522
+          ]
+        ],
+        "strokeColor": "#173f35",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 2,
+        "strokeStyle": "solid",
+        "roughness": 1,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "startBinding": {
+          "elementId": "node_node_action_api",
+          "focus": 0,
+          "gap": 6
+        },
+        "endBinding": {
+          "elementId": "node_node_fastapi",
+          "focus": 0,
+          "gap": 6
+        },
+        "endArrowhead": "arrow",
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "semantic_source": "node_action_api",
+            "semantic_target": "node_fastapi",
+            "evidence_ids": [
+              "tent_7798fed0a4f8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "edge_label_11_node_action_api_node_fastapi",
+        "type": "text",
+        "x": 623.0,
+        "y": 407.0,
+        "width": 96,
+        "height": 20,
+        "text": "implements",
+        "originalText": "implements",
+        "fontSize": 9,
+        "fontFamily": 1,
+        "textAlign": "center",
+        "verticalAlign": "middle",
+        "lineHeight": 1.15,
+        "baseline": 9,
+        "autoResize": false,
+        "strokeColor": "#425248",
+        "backgroundColor": "#ffffff",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 1,
+        "opacity": 90,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "relationship_label",
+            "source": "node_action_api",
+            "target": "node_fastapi"
+          }
+        }
+      },
+      {
+        "id": "notes_page_dcb3a8bc4309_0",
+        "type": "rectangle",
+        "x": 1410,
+        "y": 80,
+        "width": 560,
+        "height": 1913,
+        "angle": 0,
+        "strokeColor": "#8a8a8a",
+        "backgroundColor": "#fffdf7",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_page",
+            "semantic_id": "project_notes",
+            "page": 1
+          }
+        }
+      },
+      {
+        "id": "lbl_notes_hdr_dcb3a8bc4309",
+        "type": "text",
+        "x": 1434,
+        "y": 104,
+        "width": 512,
+        "height": 52,
+        "text": "RoutePilot Portal - architecture and\ndelivery sample",
+        "originalText": "RoutePilot Portal - architecture and\ndelivery sample",
+        "fontSize": 19,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 18,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_title",
+            "semantic_id": "project_notes"
+          }
+        }
+      },
+      {
+        "id": "notes_subtitle_dcb3a8bc4309",
+        "type": "text",
+        "x": 1434,
+        "y": 160,
+        "width": 512,
+        "height": 24,
+        "text": "Meeting notes · memory proposals require separate approval",
+        "originalText": "Meeting notes · memory proposals require separate approval",
+        "fontSize": 11,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.3,
+        "baseline": 10,
+        "autoResize": false,
+        "strokeColor": "#6c746e",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_subtitle"
+          }
+        }
+      },
+      {
+        "id": "note_section_9c6f75ffedc3_header",
+        "type": "text",
+        "x": 1434,
+        "y": 186,
+        "width": 512,
+        "height": 20,
+        "text": "Meeting",
+        "originalText": "Meeting",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_header",
+            "section_order": 0,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_9c6f75ffedc3_body",
+        "type": "rectangle",
+        "x": 1422,
+        "y": 182,
+        "width": 536,
+        "height": 126,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_header",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_f972fc15d193_text",
+        "type": "text",
+        "x": 1438,
+        "y": 218,
+        "width": 504,
+        "height": 76,
+        "text": "Title: RoutePilot Portal - architecture and delivery sample\nDate / time: 2026-10-27T03:29:09.960827\nSpeakers: SPEAKER_00, SPEAKER_01, SPEAKER_02\nObserved duration: 0 min 0 sec",
+        "originalText": "Title: RoutePilot Portal - architecture and delivery sample\nDate / time: 2026-10-27T03:29:09.960827\nSpeakers: SPEAKER_00, SPEAKER_01, SPEAKER_02\nObserved duration: 0 min 0 sec",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_metadata",
+            "block_type": "key_value",
+            "section_id": "meeting_header",
+            "block_items": [],
+            "block_text": "",
+            "block_rows": [
+              [
+                "Title",
+                "RoutePilot Portal - architecture and delivery sample"
+              ],
+              [
+                "Date / time",
+                "2026-10-27T03:29:09.960827"
+              ],
+              [
+                "Speakers",
+                "SPEAKER_00, SPEAKER_01, SPEAKER_02"
+              ],
+              [
+                "Observed duration",
+                "0 min 0 sec"
+              ]
+            ],
+            "tone": null,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_43edfbf51a52_header",
+        "type": "text",
+        "x": 1434,
+        "y": 332,
+        "width": 512,
+        "height": 20,
+        "text": "Summary",
+        "originalText": "Summary",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_1",
+            "section_order": 1,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_43edfbf51a52_body",
+        "type": "rectangle",
+        "x": 1422,
+        "y": 328,
+        "width": 536,
+        "height": 142,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_1",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_a9050897eb15_box",
+        "type": "rectangle",
+        "x": 1428,
+        "y": 360,
+        "width": 524,
+        "height": 98,
+        "angle": 0,
+        "strokeColor": "#66736a",
+        "backgroundColor": "#f5f8f4",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block_callout",
+            "block_id": "meeting_claim_6a22522a2333b8b7",
+            "evidence_ids": [
+              "tent_9505eb864caa",
+              "tent_baaff6d9818f",
+              "tent_1c16f2c3497d",
+              "tent_df62b3eec6a8",
+              "tent_7798fed0a4f8",
+              "tent_972c5d1d92c1"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_a9050897eb15_text",
+        "type": "text",
+        "x": 1438,
+        "y": 364,
+        "width": 504,
+        "height": 92,
+        "text": "RoutePilot Portal will use React Router nested routes, a\nFastAPI backend with PostgreSQL, and requires sign‑in and\nworkspace checks. Firebase replacement was rejected. Two\nimplementation owners have deadlines of Oct 29 and Oct 30,\n2026. Activity data refresh strategy remains undecided.",
+        "originalText": "RoutePilot Portal will use React Router nested routes, a\nFastAPI backend with PostgreSQL, and requires sign‑in and\nworkspace checks. Firebase replacement was rejected. Two\nimplementation owners have deadlines of Oct 29 and Oct 30,\n2026. Activity data refresh strategy remains undecided.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_6a22522a2333b8b7",
+            "block_type": "callout",
+            "section_id": "meeting_section_1",
+            "block_items": [],
+            "block_text": "RoutePilot Portal will use React Router nested routes, a FastAPI backend with PostgreSQL, and requires sign‑in and workspace checks. Firebase replacement was rejected. Two implementation owners have deadlines of Oct 29 and Oct 30, 2026. Activity data refresh strategy remains undecided.",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_9505eb864caa",
+              "tent_baaff6d9818f",
+              "tent_1c16f2c3497d",
+              "tent_df62b3eec6a8",
+              "tent_7798fed0a4f8",
+              "tent_972c5d1d92c1"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_37a81ff2f033_header",
+        "type": "text",
+        "x": 1434,
+        "y": 494,
+        "width": 512,
+        "height": 20,
+        "text": "Decisions",
+        "originalText": "Decisions",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_2",
+            "section_order": 2,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_37a81ff2f033_body",
+        "type": "rectangle",
+        "x": 1422,
+        "y": 490,
+        "width": 536,
+        "height": 142,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#edf8f0",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_2",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_70758a526db2_text",
+        "type": "text",
+        "x": 1438,
+        "y": 526,
+        "width": 504,
+        "height": 92,
+        "text": "• RoutePilot Portal - Sample 2026-10-27 — For RoutePilot\nPortal, we agreed to use React Router with nested routes:\n/projects, /projects/:projectId, and\n/projects/:projectId/activity. The activity page is nested\nunder the project layout.",
+        "originalText": "• RoutePilot Portal - Sample 2026-10-27 — For RoutePilot\nPortal, we agreed to use React Router with nested routes:\n/projects, /projects/:projectId, and\n/projects/:projectId/activity. The activity page is nested\nunder the project layout.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_ecd7ecc3f3badb0a",
+            "block_type": "bullets",
+            "section_id": "meeting_section_2",
+            "block_items": [
+              "RoutePilot Portal - Sample 2026-10-27 — For RoutePilot Portal, we agreed to use React Router with nested routes: /projects, /projects/:projectId, and /projects/:projectId/activity. The activity page is nested under the project layout."
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": "success",
+            "evidence_ids": [
+              "tent_9505eb864caa"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_9943208805ad_header",
+        "type": "text",
+        "x": 1434,
+        "y": 656,
+        "width": 512,
+        "height": 20,
+        "text": "Next steps",
+        "originalText": "Next steps",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_3",
+            "section_order": 3,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_9943208805ad_body",
+        "type": "rectangle",
+        "x": 1422,
+        "y": 652,
+        "width": 536,
+        "height": 180,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fff8e6",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_3",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_34487a1a8686_text",
+        "type": "text",
+        "x": 1438,
+        "y": 688,
+        "width": 504,
+        "height": 59,
+        "text": "☐ RoutePilot Portal - Sample 2026-10-27 — I, SPEAKER_01, will\nimplement the RoutePilot nested routes and loading states by\nOctober 29, 2026. — Due: October 29, 2026",
+        "originalText": "☐ RoutePilot Portal - Sample 2026-10-27 — I, SPEAKER_01, will\nimplement the RoutePilot nested routes and loading states by\nOctober 29, 2026. — Due: October 29, 2026",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_977a2a846b955abe",
+            "block_type": "checklist",
+            "section_id": "meeting_section_3",
+            "block_items": [
+              "RoutePilot Portal - Sample 2026-10-27 — I, SPEAKER_01, will implement the RoutePilot nested routes and loading states by October 29, 2026. — Due: October 29, 2026"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": "warning",
+            "evidence_ids": [
+              "tent_b9b5e2408b11"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_08f0a6168c93_text",
+        "type": "text",
+        "x": 1438,
+        "y": 759,
+        "width": 504,
+        "height": 59,
+        "text": "☐ RoutePilot Portal - Sample 2026-10-27 — I, SPEAKER_02, will\nimplement the RoutePilot project activity API and workspace\nmembership checks by October 30, 2026. — Due: October 30, 2026",
+        "originalText": "☐ RoutePilot Portal - Sample 2026-10-27 — I, SPEAKER_02, will\nimplement the RoutePilot project activity API and workspace\nmembership checks by October 30, 2026. — Due: October 30, 2026",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_1c976163c1807479",
+            "block_type": "checklist",
+            "section_id": "meeting_section_3",
+            "block_items": [
+              "RoutePilot Portal - Sample 2026-10-27 — I, SPEAKER_02, will implement the RoutePilot project activity API and workspace membership checks by October 30, 2026. — Due: October 30, 2026"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": "warning",
+            "evidence_ids": [
+              "tent_7798fed0a4f8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_6547821bda58_header",
+        "type": "text",
+        "x": 1434,
+        "y": 856,
+        "width": 512,
+        "height": 20,
+        "text": "Topics discussed",
+        "originalText": "Topics discussed",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_4",
+            "section_order": 4,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_6547821bda58_body",
+        "type": "rectangle",
+        "x": 1422,
+        "y": 852,
+        "width": 536,
+        "height": 331,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_4",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_6948cac51c48_text",
+        "type": "text",
+        "x": 1438,
+        "y": 886,
+        "width": 504,
+        "height": 34,
+        "text": "RoutePilot Portal - Sample 2026-10-27",
+        "originalText": "RoutePilot Portal - Sample 2026-10-27",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_topic_4_0",
+            "block_type": "heading",
+            "section_id": "meeting_section_4",
+            "block_items": [],
+            "block_text": "RoutePilot Portal - Sample 2026-10-27",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_baaff6d9818f",
+              "tent_1c16f2c3497d",
+              "tent_89046e6f9ef2"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_4d356a6fc540_text",
+        "type": "text",
+        "x": 1438,
+        "y": 934,
+        "width": 504,
+        "height": 76,
+        "text": "• The RoutePilot React frontend will call the FastAPI project\nAPI over HTTPS. FastAPI will read projects and activity events\nfrom PostgreSQL. The browser must never connect directly to\nPostgreSQL. (00:50)",
+        "originalText": "• The RoutePilot React frontend will call the FastAPI project\nAPI over HTTPS. FastAPI will read projects and activity events\nfrom PostgreSQL. The browser must never connect directly to\nPostgreSQL. (00:50)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_77a67f5fc671ffab",
+            "block_type": "bullets",
+            "section_id": "meeting_section_4",
+            "block_items": [
+              "The RoutePilot React frontend will call the FastAPI project API over HTTPS. FastAPI will read projects and activity events from PostgreSQL. The browser must never connect directly to PostgreSQL. (00:50)"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_baaff6d9818f"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_37a6362dd39a_text",
+        "type": "text",
+        "x": 1438,
+        "y": 1022,
+        "width": 504,
+        "height": 76,
+        "text": "• RoutePilot project details and project activity require\nsign‑in. The API must also check workspace membership before\nreturning project data; a frontend route guard alone is\ninsufficient. (01:15)",
+        "originalText": "• RoutePilot project details and project activity require\nsign‑in. The API must also check workspace membership before\nreturning project data; a frontend route guard alone is\ninsufficient. (01:15)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_c27129379ce34af3",
+            "block_type": "bullets",
+            "section_id": "meeting_section_4",
+            "block_items": [
+              "RoutePilot project details and project activity require sign‑in. The API must also check workspace membership before returning project data; a frontend route guard alone is insufficient. (01:15)"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_1c16f2c3497d"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_20d35dc5d549_text",
+        "type": "text",
+        "x": 1438,
+        "y": 1110,
+        "width": 504,
+        "height": 59,
+        "text": "• For RoutePilot, we must keep a loading skeleton while each\nroute loads, a retry button for API failures, an empty activity\nstate, and a not‑found page for unknown project IDs. (01:40)",
+        "originalText": "• For RoutePilot, we must keep a loading skeleton while each\nroute loads, a retry button for API failures, an empty activity\nstate, and a not‑found page for unknown project IDs. (01:40)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_e5bbfbe329f04a70",
+            "block_type": "bullets",
+            "section_id": "meeting_section_4",
+            "block_items": [
+              "For RoutePilot, we must keep a loading skeleton while each route loads, a retry button for API failures, an empty activity state, and a not‑found page for unknown project IDs. (01:40)"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_89046e6f9ef2"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_b5fdac108423_header",
+        "type": "text",
+        "x": 1434,
+        "y": 1207,
+        "width": 512,
+        "height": 20,
+        "text": "Discussed and rejected",
+        "originalText": "Discussed and rejected",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_5",
+            "section_order": 5,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_b5fdac108423_body",
+        "type": "rectangle",
+        "x": 1422,
+        "y": 1203,
+        "width": 536,
+        "height": 247,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_5",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_fcf1eaacb2fc_text",
+        "type": "text",
+        "x": 1438,
+        "y": 1239,
+        "width": 504,
+        "height": 76,
+        "text": "• RoutePilot Portal - Sample 2026-10-27 — We reject the\nFirebase replacement proposal for this release of RoutePilot.\nPostgreSQL remains the source of truth. No Firebase migration\nis approved. (02:30)",
+        "originalText": "• RoutePilot Portal - Sample 2026-10-27 — We reject the\nFirebase replacement proposal for this release of RoutePilot.\nPostgreSQL remains the source of truth. No Firebase migration\nis approved. (02:30)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_0462688da033d1b9",
+            "block_type": "bullets",
+            "section_id": "meeting_section_5",
+            "block_items": [
+              "RoutePilot Portal - Sample 2026-10-27 — We reject the Firebase replacement proposal for this release of RoutePilot. PostgreSQL remains the source of truth. No Firebase migration is approved. (02:30)"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_d12816c45aa5"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_519d12998372_text",
+        "type": "text",
+        "x": 1438,
+        "y": 1327,
+        "width": 504,
+        "height": 109,
+        "text": "• RoutePilot Portal - Sample 2026-10-27 — Final RoutePilot\nrecap: nested React routes call FastAPI, which uses PostgreSQL.\nSign‑in and backend workspace checks are required. Firebase was\nrejected. The refresh transport is still open, and the two\nimplementation owners have the October 29 and October 30\ndeadlines already stated. (04:35)",
+        "originalText": "• RoutePilot Portal - Sample 2026-10-27 — Final RoutePilot\nrecap: nested React routes call FastAPI, which uses PostgreSQL.\nSign‑in and backend workspace checks are required. Firebase was\nrejected. The refresh transport is still open, and the two\nimplementation owners have the October 29 and October 30\ndeadlines already stated. (04:35)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_94dcde84a23c659a",
+            "block_type": "bullets",
+            "section_id": "meeting_section_5",
+            "block_items": [
+              "RoutePilot Portal - Sample 2026-10-27 — Final RoutePilot recap: nested React routes call FastAPI, which uses PostgreSQL. Sign‑in and backend workspace checks are required. Firebase was rejected. The refresh transport is still open, and the two implementation owners have the October 29 and October 30 deadlines already stated. (04:35)"
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_ad239d48db06"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_11f14ab8f7db_header",
+        "type": "text",
+        "x": 1434,
+        "y": 1474,
+        "width": 512,
+        "height": 20,
+        "text": "Open questions",
+        "originalText": "Open questions",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_6",
+            "section_order": 6,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_11f14ab8f7db_body",
+        "type": "rectangle",
+        "x": 1422,
+        "y": 1470,
+        "width": 536,
+        "height": 126,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#eef3f8",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_6",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_0199013a4178_text",
+        "type": "text",
+        "x": 1438,
+        "y": 1506,
+        "width": 504,
+        "height": 76,
+        "text": "• RoutePilot Portal - Sample 2026-10-27 — One open question for\nRoutePilot: should activity data refresh by polling every\nthirty seconds or by server‑sent events? We have not decided;\ndo not treat either approach as approved.",
+        "originalText": "• RoutePilot Portal - Sample 2026-10-27 — One open question for\nRoutePilot: should activity data refresh by polling every\nthirty seconds or by server‑sent events? We have not decided;\ndo not treat either approach as approved.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_5b1c8c83fd7cb954",
+            "block_type": "bullets",
+            "section_id": "meeting_section_6",
+            "block_items": [
+              "RoutePilot Portal - Sample 2026-10-27 — One open question for RoutePilot: should activity data refresh by polling every thirty seconds or by server‑sent events? We have not decided; do not treat either approach as approved."
+            ],
+            "block_text": "",
+            "block_rows": [],
+            "tone": "info",
+            "evidence_ids": [
+              "tent_972c5d1d92c1"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_2c3c0a3efbde_header",
+        "type": "text",
+        "x": 1434,
+        "y": 1620,
+        "width": 512,
+        "height": 20,
+        "text": "Details",
+        "originalText": "Details",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_section_7",
+            "section_order": 7,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_2c3c0a3efbde_body",
+        "type": "rectangle",
+        "x": 1422,
+        "y": 1616,
+        "width": 536,
+        "height": 243,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_section_7",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_d0c6939e5770_text",
+        "type": "text",
+        "x": 1438,
+        "y": 1650,
+        "width": 504,
+        "height": 34,
+        "text": "Additional discussion · source excerpts",
+        "originalText": "Additional discussion · source excerpts",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_topic_7_0",
+            "block_type": "heading",
+            "section_id": "meeting_section_7",
+            "block_items": [],
+            "block_text": "Additional discussion · source excerpts",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_a42a248bfe6d",
+              "tent_084759cdc1e2"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_2aa57c1ec731_text",
+        "type": "text",
+        "x": 1438,
+        "y": 1698,
+        "width": 504,
+        "height": 59,
+        "text": "RoutePilot Portal is our new customer portal. Its first release\ncovers a project list, a project details page, and a project\nactivity timeline. (00:00)",
+        "originalText": "RoutePilot Portal is our new customer portal. Its first release\ncovers a project list, a project details page, and a project\nactivity timeline. (00:00)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_99fece2f97ff505d",
+            "block_type": "paragraph",
+            "section_id": "meeting_section_7",
+            "block_items": [],
+            "block_text": "RoutePilot Portal is our new customer portal. Its first release covers a project list, a project details page, and a project activity timeline. (00:00)",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_a42a248bfe6d"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_8252d614303a_text",
+        "type": "text",
+        "x": 1438,
+        "y": 1769,
+        "width": 504,
+        "height": 76,
+        "text": "For RoutePilot, a user may delete a project only after explicit\nconfirmation. Without confirmation, there must be no delete API\ncall. This is a conditional rule, not a blanket ban on\ndeletion. (04:10)",
+        "originalText": "For RoutePilot, a user may delete a project only after explicit\nconfirmation. Without confirmation, there must be no delete API\ncall. This is a conditional rule, not a blanket ban on\ndeletion. (04:10)",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_claim_228f5cd4c9eb2175",
+            "block_type": "paragraph",
+            "section_id": "meeting_section_7",
+            "block_items": [],
+            "block_text": "For RoutePilot, a user may delete a project only after explicit confirmation. Without confirmation, there must be no delete API call. This is a conditional rule, not a blanket ban on deletion. (04:10)",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_084759cdc1e2"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "notes_page_dcb3a8bc4309_1",
+        "type": "rectangle",
+        "x": 2370,
+        "y": 80,
+        "width": 560,
+        "height": 1110,
+        "angle": 0,
+        "strokeColor": "#8a8a8a",
+        "backgroundColor": "#f3f4f6",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_page",
+            "semantic_id": "project_notes",
+            "page": 2
+          }
+        }
+      },
+      {
+        "id": "notes_title_dcb3a8bc4309_1",
+        "type": "text",
+        "x": 2394,
+        "y": 104,
+        "width": 512,
+        "height": 52,
+        "text": "RoutePilot Portal - architecture and\ndelivery sample · 2",
+        "originalText": "RoutePilot Portal - architecture and\ndelivery sample · 2",
+        "fontSize": 19,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 18,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_title",
+            "semantic_id": "project_notes"
+          }
+        }
+      },
+      {
+        "id": "note_section_3a928f01f7dc_header",
+        "type": "text",
+        "x": 2394,
+        "y": 160,
+        "width": 512,
+        "height": 20,
+        "text": "Transcript appendix · source excerpts",
+        "originalText": "Transcript appendix · source excerpts",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "meeting_transcript_appendix",
+            "section_order": 9,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_3a928f01f7dc_body",
+        "type": "rectangle",
+        "x": 2382,
+        "y": 156,
+        "width": 536,
+        "height": 958,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#f3f4f6",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "meeting_transcript_appendix",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_3e3e2b34635b_text",
+        "type": "text",
+        "x": 2398,
+        "y": 192,
+        "width": 504,
+        "height": 59,
+        "text": "(00:00) RoutePilot Portal is our new customer portal. Its first\nrelease covers a project list, a project details page, and a\nproject activity timeline.",
+        "originalText": "(00:00) RoutePilot Portal is our new customer portal. Its first\nrelease covers a project list, a project details page, and a\nproject activity timeline.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_a42a248bfe6d",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(00:00) RoutePilot Portal is our new customer portal. Its first release covers a project list, a project details page, and a project activity timeline.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_a42a248bfe6d"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_9d2816f73b9b_text",
+        "type": "text",
+        "x": 2398,
+        "y": 263,
+        "width": 504,
+        "height": 76,
+        "text": "(00:25) For RoutePilot Portal, we agreed to use React Router\nwith nested routes: /projects, /projects/:projectId, and\n/projects/:projectId/activity. The activity page is nested\nunder the project layout.",
+        "originalText": "(00:25) For RoutePilot Portal, we agreed to use React Router\nwith nested routes: /projects, /projects/:projectId, and\n/projects/:projectId/activity. The activity page is nested\nunder the project layout.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_9505eb864caa",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(00:25) For RoutePilot Portal, we agreed to use React Router with nested routes: /projects, /projects/:projectId, and /projects/:projectId/activity. The activity page is nested under the project layout.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_9505eb864caa"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_cfc54d1f6274_text",
+        "type": "text",
+        "x": 2398,
+        "y": 351,
+        "width": 504,
+        "height": 76,
+        "text": "(00:50) The RoutePilot React frontend will call the FastAPI\nproject API over HTTPS. FastAPI will read projects and activity\nevents from PostgreSQL. The browser must never connect directly\nto PostgreSQL.",
+        "originalText": "(00:50) The RoutePilot React frontend will call the FastAPI\nproject API over HTTPS. FastAPI will read projects and activity\nevents from PostgreSQL. The browser must never connect directly\nto PostgreSQL.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_baaff6d9818f",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(00:50) The RoutePilot React frontend will call the FastAPI project API over HTTPS. FastAPI will read projects and activity events from PostgreSQL. The browser must never connect directly to PostgreSQL.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_baaff6d9818f"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_e7487044dc17_text",
+        "type": "text",
+        "x": 2398,
+        "y": 439,
+        "width": 504,
+        "height": 76,
+        "text": "(01:15) RoutePilot project details and project activity require\nsign-in. The API must also check workspace membership before\nreturning project data; a frontend route guard alone is\ninsufficient.",
+        "originalText": "(01:15) RoutePilot project details and project activity require\nsign-in. The API must also check workspace membership before\nreturning project data; a frontend route guard alone is\ninsufficient.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_1c16f2c3497d",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(01:15) RoutePilot project details and project activity require sign-in. The API must also check workspace membership before returning project data; a frontend route guard alone is insufficient.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_1c16f2c3497d"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_beed1728ead0_text",
+        "type": "text",
+        "x": 2398,
+        "y": 527,
+        "width": 504,
+        "height": 59,
+        "text": "(01:40) For RoutePilot, we must keep a loading skeleton while\neach route loads, a retry button for API failures, an empty\nactivity state, and a not-found page for unknown project IDs.",
+        "originalText": "(01:40) For RoutePilot, we must keep a loading skeleton while\neach route loads, a retry button for API failures, an empty\nactivity state, and a not-found page for unknown project IDs.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_89046e6f9ef2",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(01:40) For RoutePilot, we must keep a loading skeleton while each route loads, a retry button for API failures, an empty activity state, and a not-found page for unknown project IDs.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_89046e6f9ef2"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_4a700783fd2c_text",
+        "type": "text",
+        "x": 2398,
+        "y": 598,
+        "width": 504,
+        "height": 42,
+        "text": "(02:05) I propose replacing PostgreSQL with Firebase for\nRoutePilot because it might shorten the prototype.",
+        "originalText": "(02:05) I propose replacing PostgreSQL with Firebase for\nRoutePilot because it might shorten the prototype.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_df62b3eec6a8",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(02:05) I propose replacing PostgreSQL with Firebase for RoutePilot because it might shorten the prototype.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_df62b3eec6a8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_bbce0223c556_text",
+        "type": "text",
+        "x": 2398,
+        "y": 652,
+        "width": 504,
+        "height": 59,
+        "text": "(02:30) We reject the Firebase replacement proposal for this\nrelease of RoutePilot. PostgreSQL remains the source of truth.\nNo Firebase migration is approved.",
+        "originalText": "(02:30) We reject the Firebase replacement proposal for this\nrelease of RoutePilot. PostgreSQL remains the source of truth.\nNo Firebase migration is approved.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_d12816c45aa5",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(02:30) We reject the Firebase replacement proposal for this release of RoutePilot. PostgreSQL remains the source of truth. No Firebase migration is approved.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_d12816c45aa5"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_93c80293f0f5_text",
+        "type": "text",
+        "x": 2398,
+        "y": 723,
+        "width": 504,
+        "height": 42,
+        "text": "(02:55) I, SPEAKER_01, will implement the RoutePilot nested\nroutes and loading states by October 29, 2026.",
+        "originalText": "(02:55) I, SPEAKER_01, will implement the RoutePilot nested\nroutes and loading states by October 29, 2026.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_b9b5e2408b11",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(02:55) I, SPEAKER_01, will implement the RoutePilot nested routes and loading states by October 29, 2026.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_b9b5e2408b11"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_21d22c29c421_text",
+        "type": "text",
+        "x": 2398,
+        "y": 777,
+        "width": 504,
+        "height": 59,
+        "text": "(03:20) I, SPEAKER_02, will implement the RoutePilot project\nactivity API and workspace membership checks by October 30,\n2026.",
+        "originalText": "(03:20) I, SPEAKER_02, will implement the RoutePilot project\nactivity API and workspace membership checks by October 30,\n2026.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_7798fed0a4f8",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(03:20) I, SPEAKER_02, will implement the RoutePilot project activity API and workspace membership checks by October 30, 2026.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_7798fed0a4f8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_59ea2220e0b5_text",
+        "type": "text",
+        "x": 2398,
+        "y": 848,
+        "width": 504,
+        "height": 76,
+        "text": "(03:45) One open question for RoutePilot: should activity data\nrefresh by polling every thirty seconds or by server-sent\nevents? We have not decided; do not treat either approach as\napproved.",
+        "originalText": "(03:45) One open question for RoutePilot: should activity data\nrefresh by polling every thirty seconds or by server-sent\nevents? We have not decided; do not treat either approach as\napproved.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_972c5d1d92c1",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(03:45) One open question for RoutePilot: should activity data refresh by polling every thirty seconds or by server-sent events? We have not decided; do not treat either approach as approved.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_972c5d1d92c1"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_dcba1811739a_text",
+        "type": "text",
+        "x": 2398,
+        "y": 936,
+        "width": 504,
+        "height": 76,
+        "text": "(04:10) For RoutePilot, a user may delete a project only after\nexplicit confirmation. Without confirmation, there must be no\ndelete API call. This is a conditional rule, not a blanket ban\non deletion.",
+        "originalText": "(04:10) For RoutePilot, a user may delete a project only after\nexplicit confirmation. Without confirmation, there must be no\ndelete API call. This is a conditional rule, not a blanket ban\non deletion.",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_084759cdc1e2",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(04:10) For RoutePilot, a user may delete a project only after explicit confirmation. Without confirmation, there must be no delete API call. This is a conditional rule, not a blanket ban on deletion.",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_084759cdc1e2"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_715460f59bdc_text",
+        "type": "text",
+        "x": 2398,
+        "y": 1024,
+        "width": 504,
+        "height": 76,
+        "text": "(04:35) Final RoutePilot recap: nested React routes call\nFastAPI, which uses PostgreSQL. Sign-in and backend workspace\nchecks are required. Firebase was rejected. The refresh\ntransport is still open, and t...",
+        "originalText": "(04:35) Final RoutePilot recap: nested React routes call\nFastAPI, which uses PostgreSQL. Sign-in and backend workspace\nchecks are required. Firebase was rejected. The refresh\ntransport is still open, and t...",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "meeting_source_tent_ad239d48db06",
+            "block_type": "paragraph",
+            "section_id": "meeting_transcript_appendix",
+            "block_items": [],
+            "block_text": "(04:35) Final RoutePilot recap: nested React routes call FastAPI, which uses PostgreSQL. Sign-in and backend workspace checks are required. Firebase was rejected. The refresh transport is still open, and t...",
+            "block_rows": [],
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_ad239d48db06"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "visual_408e2d2d015c_mermaid",
+        "type": "text",
+        "x": 80,
+        "y": 1112,
+        "width": 900,
+        "height": 480,
+        "text": "RoutePilot Architecture Flow\nReact frontend calls FastAPI over HTTPS; FastAPI reads PostgreSQL and performs\nauth checks. Decisions and actions are linked to components. Activity data\nrefresh strategy is open.",
+        "originalText": "RoutePilot Architecture Flow\nReact frontend calls FastAPI over HTTPS; FastAPI reads PostgreSQL and performs\nauth checks. Decisions and actions are linked to components. Activity data\nrefresh strategy is open.",
+        "fontSize": 18,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.35,
+        "autoResize": false,
+        "angle": 0,
+        "groupIds": [],
+        "strokeColor": "#1f3a34",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "mermaid_diagram",
+            "visualization_id": "viz_arch_flow",
+            "mermaid": "graph TD\n  FE[React Frontend] -->|calls over HTTPS| API[FastAPI Project API]\n  API -->|reads data from| DB[PostgreSQL]\n  API -->|auth & workspace checks| Auth[Auth Service]\n  FE -->|uses| Router[React Router (nested routes)]\n  FE -->|depends on| Auth\n  subgraph Decisions\n    DR[Decision: Use React Router nested routes]\n    DF[Decision: Reject Firebase replacement]\n    DR --> Router\n    DF --> Firebase[Firebase (rejected)]\n  end\n  subgraph Actions\n    AR[Action: Implement nested routes & loading states]\n    AA[Action: Implement project activity API & workspace checks]\n    AR --> Router\n    AA --> API\n  end\n  subgraph Open Questions\n    Q[Open Question: Activity data refresh strategy]\n  end",
+            "kind": "mermaid",
+            "evidence_ids": [
+              "tent_9505eb864caa",
+              "tent_baaff6d9818f",
+              "tent_1c16f2c3497d",
+              "tent_df62b3eec6a8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      }
+    ],
+    "app_state": {
+      "theme": "light",
+      "viewBackgroundColor": "#ffffff",
+      "meeting_canvas": {
+        "meeting_id": "mtg_a3dbb38ba47b",
+        "notes_structure_version": "meeting-notes-v2",
+        "ai_status": "ai",
+        "plan_fingerprint": "6c8440c0d644d84e9710ce2ba7737ad9adbbcda5a07b316611afd33263707d29",
+        "evidence_ids": [
+          "ev_1c03e00966b8",
+          "ev_7b8ecb9525ff",
+          "ev_f8243957ab07",
+          "ev_473e13bda511",
+          "ev_04655f122d49",
+          "ev_a46c86b89875",
+          "ev_75cd1f8d72e5",
+          "ev_3a5a45009e03",
+          "ev_72755e4cc3d6",
+          "ev_7b339472e0c6",
+          "ev_f0aa65bf6e0c",
+          "ev_f5fd2fb8fa17"
+        ],
+        "transcript_entry_count": 12,
+        "discussion_snippet_count": 12,
+        "context_scope": "complete_meeting_discussion",
+        "project_filtering": false,
+        "discussion_filter": {
+          "kept": 12,
+          "dropped_noise": 0,
+          "total": 12
+        },
+        "batches": 1,
+        "batches_ai": 1,
+        "notes_language": "en",
+        "translation_pending_count": 0,
+        "non_english_fields_withheld": 0,
+        "verification": {
+          "checked": 41,
+          "verified": 38,
+          "unverified": [
+            {
+              "element_id": "edge_label_4_node_frontend_node_auth",
+              "excerpt": "relies on for route guards",
+              "score": 0.33
+            },
+            {
+              "element_id": "note_block_f972fc15d193_text",
+              "excerpt": "Title: RoutePilot Portal - architecture and delivery sample\nDate / time: 2026-10-27T03:29:09.960827\nSpeakers: SPEAKER_00",
+              "score": 0.31
+            },
+            {
+              "element_id": "note_block_d0c6939e5770_text",
+              "excerpt": "Additional discussion · source excerpts",
+              "score": 0.25
+            }
+          ],
+          "unverified_total": 3,
+          "version": 2
+        }
+      }
+    },
+    "extracted_nodes": [],
+    "created_at": "2026-10-27T03:29:14.790609",
+    "updated_at": "2026-10-27T03:29:17.515683"
+  }
+}

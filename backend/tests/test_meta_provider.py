@@ -96,7 +96,8 @@ def test_free_prompt_has_no_boilerplate_ban():
     )
     assert "DESIGN FREEDOM" in prompt
     assert "no fixed taxonomy for visual form" in prompt
-    assert "NEVER provide x, y, position" in prompt
+    assert "Top-level canvas placement is compiler-owned" in prompt
+    assert "design all geometry, typography and composition freely" in prompt
 
 
 def test_grounded_prompt_unchanged(monkeypatch):

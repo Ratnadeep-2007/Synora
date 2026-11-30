@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import logging
 import re
+import xml.etree.ElementTree as ET
 from typing import Any, Dict, List, Set
 
 logger = logging.getLogger(__name__)
@@ -30,7 +31,7 @@ MAX_REPORTED = 20
 #: Bump when verification logic changes; stored canvases carrying an older
 #: (or missing) version get their verification recomputed on read without
 #: a full recompile.
-VERIFICATION_VERSION = 2
+VERIFICATION_VERSION = 3
 
 #: System chrome that is compiler-written, not a factual claim. Titles and
 #: section headers name projects and documents; project codenames rarely
@@ -95,8 +96,25 @@ def verify_scene(
     checked = 0
     verified = 0
     unverified: List[Dict[str, Any]] = []
+    verification_elements = []
     for element in scene:
+        visual = (element.get("customData") or {}).get("visual") or {}
+        if element.get("type") == "image" and visual.get("type") == "agent_visual_notebook":
+            from app.services.agent_visual_service import vector_asset
+            source = visual.get("svg_source") or ""
+            try:
+                vector_asset(source)
+                root = ET.fromstring(source)
+                verification_elements.extend({"id": element.get("id"), "type": "text", "text": "".join(node.itertext())}
+                    for node in root.iter() if node.tag.split("}")[-1] == "text")
+            except (ValueError, ET.ParseError):
+                verification_elements.append({"id": element.get("id"), "type": "text", "text": "Invalid unreadable vector artwork"})
+        else:
+            verification_elements.append(element)
+    for element in verification_elements:
         if _is_skipped(element):
+            continue
+        if re.fullmatch(r"(?:Evidence|Source):\s*(?:(?:ev|tent)_[A-Za-z0-9]+[,\s]*)+", str(element.get("text") or ""), re.I):
             continue
         words = significant_words(str(element.get("text") or ""))
         if len(words) < MIN_CHECK_WORDS:

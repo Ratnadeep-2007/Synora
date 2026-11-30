@@ -1,0 +1,32 @@
+{
+  "project_id": "proj_2feb46e3",
+  "current_version": 2,
+  "title": "Project",
+  "vision": "Build an evidence-backed software product.",
+  "requirements": [],
+  "architecture": [],
+  "agent_workflow": [
+    "BA",
+    "Project",
+    "Functional",
+    "Tech",
+    "Frappe"
+  ],
+  "decisions": [],
+  "constraints": [],
+  "assumptions": [],
+  "open_questions": [
+    {
+      "source": "google_meet",
+      "source_candidate_id": "cand_7e8bd85d869c",
+      "evidence_ids": [
+        "ev_7b339472e0c6"
+      ],
+      "created_at": "2026-10-27T03:29:12.296152",
+      "id": "q_mem_88c25d845e",
+      "title": "Activity data refresh question",
+      "content": "One open question for RoutePilot: should activity data refresh by polling every thirty seconds or by server‑sent events? We have not decided; do not treat either approach as approved."
+    }
+  ],
+  "updated_at": "2026-10-27T03:29:12.565799"
+}

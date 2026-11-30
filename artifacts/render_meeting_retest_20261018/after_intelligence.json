@@ -1,0 +1,294 @@
+{
+  "version": "v2",
+  "meeting_id": "mtg_1e3590b49b4b",
+  "provider": "google",
+  "summary": "7 decisions · 1 requirements · 0 action items · 0 open questions across 1 project",
+  "participant_count": 1,
+  "participants": [
+    "Unknown Speaker"
+  ],
+  "transcript_entry_count": 43,
+  "routing_window_count": 4,
+  "segment_count": 4,
+  "segments": [
+    {
+      "segment_id": "mtg_1e3590b49b4b:seg0",
+      "start_time": "2026-10-18T14:50:17.557202+00:00",
+      "end_time": "2026-10-18T14:51:25.737202+00:00",
+      "entry_count": 12,
+      "speakers": [
+        "Unknown Speaker"
+      ],
+      "topics": [
+        "Decision: Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+        "Decision: Supplier Derivory CSV preview will be shown",
+        "Decision: Block shipping until inventory connection passes",
+        "Constraint: Hard rule that shipping cannot proceed without warehouse manager approval"
+      ],
+      "preview": "Unknown Speaker: This meeting is about Harbor Inventory Demo Unknown Speaker: and Warehouse Inventory Project Unknown Speaker: For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+      "candidate_ids": [
+        "cand_31e259e3f2c1",
+        "cand_cabd90a8a8a9",
+        "cand_f402bda1ec6b",
+        "cand_f7be70abef1e",
+        "cand_bbdc04a7fbaa",
+        "cand_15d8af8c90a1",
+        "cand_77cd3386aed6"
+      ]
+    },
+    {
+      "segment_id": "mtg_1e3590b49b4b:seg1",
+      "start_time": "2026-10-18T14:51:25.737202+00:00",
+      "end_time": "2026-10-18T14:52:32.047202+00:00",
+      "entry_count": 12,
+      "speakers": [
+        "Unknown Speaker"
+      ],
+      "topics": [
+        "Requirement: Audit log must record old quantity, new quantity, submitter, approver, and reason",
+        "Decision: Harbor mail should alert the manager immediately when low stock occurs",
+        "Proposal: Replace Postgres with MongoDB to move faster",
+        "Decision: Confirm Postgres SQL will remain"
+      ],
+      "preview": "Unknown Speaker: The audit log must save the old quantity, new quantity, who submitted, who approved and the reason Unknown Speaker: Harbor mail should alert the manager immediately when low stock occurs Unknown Speaker: May stock dashboard 30 October 2026 taw bana longka",
+      "candidate_ids": [
+        "cand_94f1d2c7fc72",
+        "cand_14c46d759a1f",
+        "cand_0492fe015bf6",
+        "cand_2c1acbbd812e"
+      ]
+    },
+    {
+      "segment_id": "mtg_1e3590b49b4b:seg2",
+      "start_time": "2026-10-18T14:52:32.047202+00:00",
+      "end_time": "2026-10-18T14:53:17.607202+00:00",
+      "entry_count": 12,
+      "speakers": [
+        "Unknown Speaker"
+      ],
+      "topics": [],
+      "preview": "Unknown Speaker: Now switching to different project Unknown Speaker: This is not a Harbor issue Unknown Speaker: For Nimbus cold chain",
+      "candidate_ids": []
+    },
+    {
+      "segment_id": "mtg_1e3590b49b4b:seg3",
+      "start_time": "2026-10-18T14:53:17.607202+00:00",
+      "end_time": "2026-10-18T14:53:40.747202+00:00",
+      "entry_count": 7,
+      "speakers": [
+        "Unknown Speaker"
+      ],
+      "topics": [
+        "Decision: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes"
+      ],
+      "preview": "Unknown Speaker: We will automate it Unknown Speaker: The biggest blocker in the Harbor inventory demo is getting a stop Unknown Speaker: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "candidate_ids": [
+        "cand_1f4e3a0bd92d"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "cand_31e259e3f2c1",
+      "title": "Decision: Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+      "content": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+      "project_id": "proj_e42a80c4",
+      "classification": "Decision",
+      "category": "decision_candidate",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_573898386c72"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    },
+    {
+      "id": "cand_cabd90a8a8a9",
+      "title": "Decision: Supplier Derivory CSV preview will be shown",
+      "content": "Harbor Inventory Demo, Supplier Derivory CSV preview will be shown",
+      "project_id": "proj_e42a80c4",
+      "classification": "Decision",
+      "category": "decision_candidate",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_c9619932b298"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    },
+    {
+      "id": "cand_f402bda1ec6b",
+      "title": "Decision: Block shipping until inventory connection passes",
+      "content": "We must block shipping until inventory connection passes",
+      "project_id": "proj_e42a80c4",
+      "classification": "Decision",
+      "category": "decision_candidate",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_598d46ffca76"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    },
+    {
+      "id": "cand_77cd3386aed6",
+      "title": "Decision: Use a frappe agent for handling corrections",
+      "content": "We will use a frappe agent here, you know, helping agents",
+      "project_id": "proj_e42a80c4",
+      "classification": "Decision",
+      "category": "decision_candidate",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_57a2dc30e5b8"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    },
+    {
+      "id": "cand_14c46d759a1f",
+      "title": "Decision: Harbor mail should alert the manager immediately when low stock occurs",
+      "content": "Harbor mail should alert the manager immediately when low stock occurs",
+      "project_id": "proj_e42a80c4",
+      "classification": "Decision",
+      "category": "decision_candidate",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_c02809852e23"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    },
+    {
+      "id": "cand_2c1acbbd812e",
+      "title": "Decision: Confirm Postgres SQL will remain",
+      "content": "Confirm Postgres SQL will remain",
+      "project_id": "proj_e42a80c4",
+      "classification": "Decision",
+      "category": "decision_candidate",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_6f6f21e7c5bf"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    },
+    {
+      "id": "cand_1f4e3a0bd92d",
+      "title": "Decision: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "project_id": "proj_e42a80c4",
+      "classification": "Decision",
+      "category": "decision_candidate",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_c1f5d015b85a",
+        "ev_9d913d33f1cb"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    }
+  ],
+  "requirements": [
+    {
+      "id": "cand_94f1d2c7fc72",
+      "title": "Requirement: Audit log must record old quantity, new quantity, submitter, approver, and reason",
+      "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+      "project_id": "proj_e42a80c4",
+      "classification": "Requirement",
+      "category": "requirement_candidate",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_5040ec1cf723"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    }
+  ],
+  "action_items": [],
+  "open_questions": [],
+  "constraints": [
+    {
+      "id": "cand_f7be70abef1e",
+      "title": "Constraint: Hard rule that shipping cannot proceed without warehouse manager approval",
+      "content": "This is the hard rule\nWithout the warehouse manager's approval",
+      "project_id": "proj_e42a80c4",
+      "classification": "Proposal",
+      "category": "constraint",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_7af2caabd5b2",
+        "ev_e64c9b992a40"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    },
+    {
+      "id": "cand_bbdc04a7fbaa",
+      "title": "Constraint: No manual stock correction allowed",
+      "content": "There will be no manual stock correction",
+      "project_id": "proj_e42a80c4",
+      "classification": "Proposal",
+      "category": "constraint",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_0020365432fb"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    },
+    {
+      "id": "cand_15d8af8c90a1",
+      "title": "Constraint: No one can approve their own correction",
+      "content": "Nobody can approve their own correction\nThe person who submits the correction cannot approve it themselves",
+      "project_id": "proj_e42a80c4",
+      "classification": "Proposal",
+      "category": "constraint",
+      "confidence": 0.9,
+      "evidence_ids": [
+        "ev_9bbea9378017",
+        "ev_8b12a04193b7"
+      ],
+      "owner_hints": [
+        "Unknown Speaker"
+      ],
+      "due_hint": null
+    }
+  ],
+  "assumptions": [],
+  "memory_delta": [
+    {
+      "project_id": "proj_e42a80c4",
+      "version_before": 3,
+      "version_after": 3,
+      "applied": 0,
+      "skipped": 3
+    }
+  ],
+  "source_sync": {
+    "retrieval_mode": "completed_meeting_once",
+    "intelligence_input": "full_persisted_transcript",
+    "google_api_calls_after_persistence": 0,
+    "transcript_entry_count": 43
+  },
+  "generated_at": "2026-10-18T16:04:50.087019+00:00"
+}

@@ -1,0 +1,861 @@
+[
+  {
+    "id": "cand_83de61a9f98d",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "conflict_signal",
+    "classification": "Proposal",
+    "title": "Hard rule regarding shipping blocking",
+    "content": "Hard rule regarding shipping blocking",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_7af2caabd5b2"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_f64c40c43514",
+    "created_at": "2026-10-18T16:05:22.592654Z",
+    "updated_at": "2026-10-18T16:05:22.592658Z"
+  },
+  {
+    "id": "cand_1f4e3a0bd92d",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+    "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_c1f5d015b85a",
+      "ev_9d913d33f1cb"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_979e8d2713bc",
+    "created_at": "2026-10-18T16:04:11.210768Z",
+    "updated_at": "2026-10-18T16:04:33.552515Z"
+  },
+  {
+    "id": "cand_2c1acbbd812e",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Confirm Postgres SQL will remain",
+    "content": "Confirm Postgres SQL will remain",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_6f6f21e7c5bf"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_979e8d2713bc",
+    "created_at": "2026-10-18T16:04:11.210761Z",
+    "updated_at": "2026-10-18T16:04:30.962664Z"
+  },
+  {
+    "id": "cand_0492fe015bf6",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "proposal",
+    "classification": "Proposal",
+    "title": "Proposal: Replace Postgres with MongoDB to move faster",
+    "content": "Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_55c90d00f070"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_979e8d2713bc",
+    "created_at": "2026-10-18T16:04:11.210754Z",
+    "updated_at": "2026-10-18T16:04:28.371967Z"
+  },
+  {
+    "id": "cand_14c46d759a1f",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Harbor mail should alert the manager immediately when low stock occurs",
+    "content": "Harbor mail should alert the manager immediately when low stock occurs",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_c02809852e23"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_979e8d2713bc",
+    "created_at": "2026-10-18T16:04:11.210747Z",
+    "updated_at": "2026-10-18T16:04:25.761451Z"
+  },
+  {
+    "id": "cand_15d8af8c90a1",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "constraint",
+    "classification": "Proposal",
+    "title": "Constraint: No one can approve their own correction",
+    "content": "Nobody can approve their own correction\nThe person who submits the correction cannot approve it themselves",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_9bbea9378017",
+      "ev_8b12a04193b7"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_979e8d2713bc",
+    "created_at": "2026-10-18T16:04:11.210739Z",
+    "updated_at": "2026-10-18T16:04:37.902389Z"
+  },
+  {
+    "id": "cand_cabd90a8a8a9",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Supplier Derivory CSV preview will be shown",
+    "content": "Harbor Inventory Demo, Supplier Derivory CSV preview will be shown",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_c9619932b298"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_979e8d2713bc",
+    "created_at": "2026-10-18T16:04:11.210725Z",
+    "updated_at": "2026-10-18T16:04:20.453094Z"
+  },
+  {
+    "id": "cand_7e00a8399764",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Final technology stack for Harbor Inventory Demo",
+    "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_9d913d33f1cb"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_9719d6541066",
+    "created_at": "2026-10-18T15:54:39.094504Z",
+    "updated_at": "2026-10-18T15:55:01.195067Z"
+  },
+  {
+    "id": "cand_c7dc402eb8fe",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Harbor mail should alert manager immediately when low stock occurs",
+    "content": "Harbor mail should alert the manager immediately when low stock occurs",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_c02809852e23"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_9719d6541066",
+    "created_at": "2026-10-18T15:54:39.094498Z",
+    "updated_at": "2026-10-18T15:54:58.516571Z"
+  },
+  {
+    "id": "cand_94f1d2c7fc72",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Requirement: Audit log must record old quantity, new quantity, submitter, approver, and reason",
+    "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_5040ec1cf723"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_9719d6541066",
+    "created_at": "2026-10-18T15:54:39.094494Z",
+    "updated_at": "2026-10-18T15:54:55.930984Z"
+  },
+  {
+    "id": "cand_77cd3386aed6",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Use a frappe agent for handling corrections",
+    "content": "We will use a frappe agent here, you know, helping agents",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_57a2dc30e5b8"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_9719d6541066",
+    "created_at": "2026-10-18T15:54:39.094490Z",
+    "updated_at": "2026-10-18T15:54:53.012438Z"
+  },
+  {
+    "id": "cand_ab45befc115e",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "constraint",
+    "classification": "Proposal",
+    "title": "Constraint: Correction cannot be approved by the submitter",
+    "content": "Nobody can approve their own correction\nThe person who submits the correction cannot approve it themselves",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_9bbea9378017",
+      "ev_8b12a04193b7"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_9719d6541066",
+    "created_at": "2026-10-18T15:54:39.094485Z",
+    "updated_at": "2026-10-18T15:55:05.235182Z"
+  },
+  {
+    "id": "cand_bbdc04a7fbaa",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "constraint",
+    "classification": "Proposal",
+    "title": "Constraint: No manual stock correction allowed",
+    "content": "There will be no manual stock correction",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_0020365432fb"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_9719d6541066",
+    "created_at": "2026-10-18T15:54:39.094479Z",
+    "updated_at": "2026-10-18T15:55:05.235188Z"
+  },
+  {
+    "id": "cand_f7be70abef1e",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "constraint",
+    "classification": "Proposal",
+    "title": "Constraint: Hard rule that shipping cannot proceed without warehouse manager approval",
+    "content": "This is the hard rule\nWithout the warehouse manager's approval",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_7af2caabd5b2",
+      "ev_e64c9b992a40"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_9719d6541066",
+    "created_at": "2026-10-18T15:54:39.094443Z",
+    "updated_at": "2026-10-18T15:55:05.235189Z"
+  },
+  {
+    "id": "cand_f402bda1ec6b",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Block shipping until inventory connection passes",
+    "content": "We must block shipping until inventory connection passes",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_598d46ffca76"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_9719d6541066",
+    "created_at": "2026-10-18T15:54:39.094429Z",
+    "updated_at": "2026-10-18T15:54:49.439608Z"
+  },
+  {
+    "id": "cand_d3875f8bbd2a",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Topic includes refrigerated machines delivery.",
+    "content": "Topic includes refrigerated machines delivery.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_9e3d2cc36a2c"
+    ],
+    "status": "superseded",
+    "agent_run_id": "run_a84792962a1e",
+    "created_at": "2026-10-18T15:48:37.309968Z",
+    "updated_at": "2026-10-18T15:54:20.997905Z"
+  },
+  {
+    "id": "cand_894382e4075c",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Discussion is not about harbor.",
+    "content": "Discussion is not about harbor.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_74b6f04e3662"
+    ],
+    "status": "superseded",
+    "agent_run_id": "run_a84792962a1e",
+    "created_at": "2026-10-18T15:48:37.309959Z",
+    "updated_at": "2026-10-18T15:54:20.997903Z"
+  },
+  {
+    "id": "cand_f2a15d63fed2",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Transcription is required.",
+    "content": "Transcription is required.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_60d40cd6f0f9"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_a84792962a1e",
+    "created_at": "2026-10-18T15:48:37.309953Z",
+    "updated_at": "2026-10-18T15:48:37.309954Z"
+  },
+  {
+    "id": "cand_43308976a0d9",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "proposal",
+    "classification": "Proposal",
+    "title": "Create a stock dashboard by 30 October 2026.",
+    "content": "Create a stock dashboard by 30 October 2026.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_312662c86465"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_a84792962a1e",
+    "created_at": "2026-10-18T15:48:37.309943Z",
+    "updated_at": "2026-10-18T15:48:47.020478Z"
+  },
+  {
+    "id": "cand_3743bf18afbe",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Use of frappe agent to assist agents.",
+    "content": "Use of frappe agent to assist agents.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_57a2dc30e5b8"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_a84792962a1e",
+    "created_at": "2026-10-18T15:48:37.309898Z",
+    "updated_at": "2026-10-18T15:48:37.309899Z"
+  },
+  {
+    "id": "cand_7c8484bf6a5c",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Stock will change after a certain event.",
+    "content": "Stock will change after a certain event.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_23a1f82cd731"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_a84792962a1e",
+    "created_at": "2026-10-18T15:48:37.309891Z",
+    "updated_at": "2026-10-18T15:48:37.309892Z"
+  },
+  {
+    "id": "cand_d5bcf14d4a9f",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Harbor Inventory Demo includes Supplier Derivory CSV preview.",
+    "content": "Harbor Inventory Demo includes Supplier Derivory CSV preview.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_c9619932b298"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_a84792962a1e",
+    "created_at": "2026-10-18T15:48:37.309882Z",
+    "updated_at": "2026-10-18T15:48:37.309883Z"
+  },
+  {
+    "id": "cand_d4541434e621",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Meeting discussed Harbor Inventory Demo and Warehouse Inventory Project.",
+    "content": "Meeting discussed Harbor Inventory Demo and Warehouse Inventory Project.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_4aa53faec2ae",
+      "ev_5073d993390a"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_a84792962a1e",
+    "created_at": "2026-10-18T15:48:37.309864Z",
+    "updated_at": "2026-10-18T15:48:37.309871Z"
+  },
+  {
+    "id": "cand_c0008875ad61",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "action_item",
+    "classification": "ActionItem",
+    "title": "We will automate it",
+    "content": "We will automate it",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_d7d6ad29d8bd"
+    ],
+    "status": "superseded",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411771Z",
+    "updated_at": "2026-10-18T15:54:20.997904Z"
+  },
+  {
+    "id": "cand_266592317f00",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "assumption",
+    "classification": "Assumption",
+    "title": "Nimbus will become a successful project",
+    "content": "Nimbus will become a successful project",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_1efb07db927a"
+    ],
+    "status": "superseded",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411764Z",
+    "updated_at": "2026-10-18T15:54:20.997902Z"
+  },
+  {
+    "id": "cand_032262be7ad9",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "question",
+    "classification": "Question",
+    "title": "Nimbus cold chain is not yet approved",
+    "content": "But it is not yet approved",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_ef8a1c7cb28b"
+    ],
+    "status": "superseded",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411756Z",
+    "updated_at": "2026-10-18T15:54:20.997897Z"
+  },
+  {
+    "id": "cand_80edbc46e974",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "assumption",
+    "classification": "Assumption",
+    "title": "Budget of 50,000 rupees for Nimbus cold chain",
+    "content": "There is a budget of 50,000 rupees for Nimbus",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_7e9ff572ab59"
+    ],
+    "status": "superseded",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411747Z",
+    "updated_at": "2026-10-18T15:54:20.997903Z"
+  },
+  {
+    "id": "cand_1c25cdb6e4d7",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "question",
+    "classification": "Question",
+    "title": "Confirm Postgres SQL will remain",
+    "content": "Confirm Postgres SQL will remain",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_6f6f21e7c5bf"
+    ],
+    "status": "approved",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411740Z",
+    "updated_at": "2026-10-18T15:45:08.885202Z"
+  },
+  {
+    "id": "cand_28511f0ea888",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Harbor mail should alert manager immediately when low stock occurs",
+    "content": "Harbor mail should alert the manager immediately when low stock occurs",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_c02809852e23"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411733Z",
+    "updated_at": "2026-10-18T15:45:04.205028Z"
+  },
+  {
+    "id": "cand_b4a427f00155",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Audit log must save old quantity, new quantity, submitter, approver, and reason",
+    "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_5040ec1cf723"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411725Z",
+    "updated_at": "2026-10-18T15:45:01.629918Z"
+  },
+  {
+    "id": "cand_9bfce91a5657",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "constraint",
+    "classification": "Proposal",
+    "title": "Hard rule: No manual stock correction without warehouse manager approval",
+    "content": "This is the hard rule\nWithout the warehouse manager's approval\nThere will be no manual stock correction\nNobody can approve their own correction\nThe person who submits the correction cannot approve it themselves",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_7af2caabd5b2",
+      "ev_e64c9b992a40",
+      "ev_0020365432fb",
+      "ev_9bbea9378017",
+      "ev_8b12a04193b7"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411718Z",
+    "updated_at": "2026-10-18T15:45:08.885206Z"
+  },
+  {
+    "id": "cand_496af3a88489",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Block shipping until inventory connection passes",
+    "content": "We must block shipping until inventory connection passes",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_598d46ffca76"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411709Z",
+    "updated_at": "2026-10-18T15:44:58.731152Z"
+  },
+  {
+    "id": "cand_41f4a21d9fff",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+    "content": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_573898386c72"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_dee69d28c625",
+    "created_at": "2026-10-18T15:44:44.411692Z",
+    "updated_at": "2026-10-18T15:44:56.158432Z"
+  },
+  {
+    "id": "cand_bfe4766a29bf",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+    "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_9d913d33f1cb"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_8d04d1a8c1cf",
+    "created_at": "2026-10-18T15:36:13.986542Z",
+    "updated_at": "2026-10-18T15:36:13.986542Z"
+  },
+  {
+    "id": "cand_1685814c141a",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+    "content": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_c02809852e23"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_8d04d1a8c1cf",
+    "created_at": "2026-10-18T15:36:13.986538Z",
+    "updated_at": "2026-10-18T15:36:13.986538Z"
+  },
+  {
+    "id": "cand_adc564df220c",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+    "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_5040ec1cf723"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_8d04d1a8c1cf",
+    "created_at": "2026-10-18T15:36:13.986533Z",
+    "updated_at": "2026-10-18T15:36:13.986533Z"
+  },
+  {
+    "id": "cand_4437cc7cad6c",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "action_item",
+    "classification": "ActionItem",
+    "title": "Block shipping until inventory connection passes",
+    "content": "Block shipping until inventory connection passes",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_598d46ffca76"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_8d04d1a8c1cf",
+    "created_at": "2026-10-18T15:36:13.986528Z",
+    "updated_at": "2026-10-18T15:36:13.986529Z"
+  },
+  {
+    "id": "cand_39e8899b8922",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "proposal",
+    "classification": "Proposal",
+    "title": "Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+    "content": "Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_573898386c72"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_8d04d1a8c1cf",
+    "created_at": "2026-10-18T15:36:13.986518Z",
+    "updated_at": "2026-10-18T15:36:19.877869Z"
+  },
+  {
+    "id": "cand_1626aa7b989b",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Final technology stack for Harbor",
+    "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_9d913d33f1cb"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_e2775915929e",
+    "created_at": "2026-10-18T15:33:37.414351Z",
+    "updated_at": "2026-10-18T15:33:56.363235Z"
+  },
+  {
+    "id": "cand_bb774709a980",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Harbor mail low stock alert to manager immediately",
+    "content": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_c02809852e23"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_e2775915929e",
+    "created_at": "2026-10-18T15:33:37.414345Z",
+    "updated_at": "2026-10-18T15:33:53.741749Z"
+  },
+  {
+    "id": "cand_5a115c9c0fc6",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Requirement: Audit log must save old quantity, new quantity, submitter, approver, and reason",
+    "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_5040ec1cf723"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_e2775915929e",
+    "created_at": "2026-10-18T15:33:37.414339Z",
+    "updated_at": "2026-10-18T15:33:51.110890Z"
+  },
+  {
+    "id": "cand_1dcab26dc7cd",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "constraint",
+    "classification": "Proposal",
+    "title": "Constraint: Hard rule that nobody can approve their own correction",
+    "content": "Nobody can approve their own correction",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_9bbea9378017"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_e2775915929e",
+    "created_at": "2026-10-18T15:33:37.414332Z",
+    "updated_at": "2026-10-18T15:33:59.625082Z"
+  },
+  {
+    "id": "cand_642116065790",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Requirement: Block shipping until inventory connection passes",
+    "content": "We must block shipping until inventory connection passes",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_598d46ffca76"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_e2775915929e",
+    "created_at": "2026-10-18T15:33:37.414326Z",
+    "updated_at": "2026-10-18T15:33:48.143788Z"
+  },
+  {
+    "id": "cand_31e259e3f2c1",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": "mtg_1e3590b49b4b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Decision: Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+    "content": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_573898386c72"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_e2775915929e",
+    "created_at": "2026-10-18T15:33:37.414311Z",
+    "updated_at": "2026-10-18T15:33:45.496235Z"
+  },
+  {
+    "id": "cand_5659e7daa6c3",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": null,
+    "category": "action_item",
+    "classification": "ActionItem",
+    "title": "User review required for the Harbor Inventory Demo sample context.",
+    "content": "User review required for the Harbor Inventory Demo sample context.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_1dfae468c2d7"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_dfb727411b73",
+    "created_at": "2026-10-18T14:27:15.842128Z",
+    "updated_at": "2026-10-18T14:27:15.842129Z"
+  },
+  {
+    "id": "cand_74b50889a7bc",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": null,
+    "category": "conflict_signal",
+    "classification": "Proposal",
+    "title": "Partial‑file versus whole‑file rejection remains undecided.",
+    "content": "Partial‑file versus whole‑file rejection remains undecided.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_1dfae468c2d7"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_dfb727411b73",
+    "created_at": "2026-10-18T14:27:15.842124Z",
+    "updated_at": "2026-10-18T14:27:15.842125Z"
+  },
+  {
+    "id": "cand_8c71ca036d41",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": null,
+    "category": "informational",
+    "classification": "Proposal",
+    "title": "Technology discussion retained PostgreSQL and rejected a MongoDB migration; this is discussion context awaiting user confirmation, not a verified decision.",
+    "content": "Technology discussion retained PostgreSQL and rejected a MongoDB migration; this is discussion context awaiting user confirmation, not a verified decision.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_1dfae468c2d7"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_dfb727411b73",
+    "created_at": "2026-10-18T14:27:15.842120Z",
+    "updated_at": "2026-10-18T14:27:15.842121Z"
+  },
+  {
+    "id": "cand_1a4d77022bfa",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": null,
+    "category": "question",
+    "classification": "Question",
+    "title": "Supplier numbering, low‑stock thresholds, and initial warehouse count remain open.",
+    "content": "Supplier numbering, low‑stock thresholds, and initial warehouse count remain open.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_1dfae468c2d7"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_dfb727411b73",
+    "created_at": "2026-10-18T14:27:15.842117Z",
+    "updated_at": "2026-10-18T14:27:15.842117Z"
+  },
+  {
+    "id": "cand_fe0becde2d2e",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": null,
+    "category": "question",
+    "classification": "Question",
+    "title": "Should valid CSV rows be accepted if another row fails?",
+    "content": "Should valid CSV rows be accepted if another row fails?",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_1dfae468c2d7"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_dfb727411b73",
+    "created_at": "2026-10-18T14:27:15.842113Z",
+    "updated_at": "2026-10-18T14:27:15.842113Z"
+  },
+  {
+    "id": "cand_ab39c3f70e37",
+    "project_id": "proj_e42a80c4",
+    "meeting_id": null,
+    "category": "question",
+    "classification": "Question",
+    "title": "How long should audit history be retained?",
+    "content": "How long should audit history be retained?",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_1dfae468c2d7"
+    ],
+    "status": "candidate",
+    "agent_run_id": "run_dfb727411b73",
+    "created_at": "2026-10-18T14:27:15.842109Z",
+    "updated_at": "2026-10-18T14:27:15.842109Z"
+  }
+]

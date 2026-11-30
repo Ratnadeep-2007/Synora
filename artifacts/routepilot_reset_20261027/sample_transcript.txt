@@ -1,0 +1,25 @@
+SYNTHETIC PIPELINE SAMPLE - three generic speakers, approximately five minutes.
+
+[00:00] SPEAKER_00: RoutePilot Portal is our new customer portal. Its first release covers a project list, a project details page, and a project activity timeline.
+
+[00:25] SPEAKER_01: For RoutePilot Portal, we agreed to use React Router with nested routes: /projects, /projects/:projectId, and /projects/:projectId/activity. The activity page is nested under the project layout.
+
+[00:50] SPEAKER_02: The RoutePilot React frontend will call the FastAPI project API over HTTPS. FastAPI will read projects and activity events from PostgreSQL. The browser must never connect directly to PostgreSQL.
+
+[01:15] SPEAKER_00: RoutePilot project details and project activity require sign-in. The API must also check workspace membership before returning project data; a frontend route guard alone is insufficient.
+
+[01:40] SPEAKER_01: For RoutePilot, we must keep a loading skeleton while each route loads, a retry button for API failures, an empty activity state, and a not-found page for unknown project IDs.
+
+[02:05] SPEAKER_02: I propose replacing PostgreSQL with Firebase for RoutePilot because it might shorten the prototype.
+
+[02:30] SPEAKER_00: We reject the Firebase replacement proposal for this release of RoutePilot. PostgreSQL remains the source of truth. No Firebase migration is approved.
+
+[02:55] SPEAKER_01: I, SPEAKER_01, will implement the RoutePilot nested routes and loading states by October 29, 2026.
+
+[03:20] SPEAKER_02: I, SPEAKER_02, will implement the RoutePilot project activity API and workspace membership checks by October 30, 2026.
+
+[03:45] SPEAKER_00: One open question for RoutePilot: should activity data refresh by polling every thirty seconds or by server-sent events? We have not decided; do not treat either approach as approved.
+
+[04:10] SPEAKER_01: For RoutePilot, a user may delete a project only after explicit confirmation. Without confirmation, there must be no delete API call. This is a conditional rule, not a blanket ban on deletion.
+
+[04:35] SPEAKER_00: Final RoutePilot recap: nested React routes call FastAPI, which uses PostgreSQL. Sign-in and backend workspace checks are required. Firebase was rejected. The refresh transport is still open, and the two implementation owners have the October 29 and October 30 deadlines already stated.

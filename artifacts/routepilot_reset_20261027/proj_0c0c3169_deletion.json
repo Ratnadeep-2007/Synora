@@ -1,0 +1,40 @@
+{
+  "http": 200,
+  "response": {
+    "success": true,
+    "project_id": "proj_0c0c3169",
+    "project_name": "ShopSphere",
+    "message": "Project 'ShopSphere' and its project-owned data were permanently deleted.",
+    "deleted_records": {
+      "conflicts": 0,
+      "state_changes": 1,
+      "memory_claim_revisions": 0,
+      "evidence": 3,
+      "candidate_knowledge": 3,
+      "project_agents": 1,
+      "agent_runs": 2,
+      "visual_revisions": 3,
+      "project_state_versions": 2,
+      "excalidraw_proposals": 0,
+      "agent_executions": 0,
+      "visual_workspaces": 1,
+      "visual_patches": 2,
+      "topic_windows": 0,
+      "task_jobs": 0,
+      "source_events": 3,
+      "source_artifacts": 0,
+      "project_states": 1,
+      "project_semantic_profiles": 1,
+      "project_domain_profiles": 0,
+      "proactive_hints": 0,
+      "proactive_events": 0,
+      "memory_indexes": 0,
+      "meet_subscriptions": 0,
+      "meet_event_records": 0,
+      "excalidraw_artifacts": 1,
+      "context_resolutions": 2
+    },
+    "deleted_meetings": 0,
+    "preserved_shared_meetings": 1
+  }
+}

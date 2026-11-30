@@ -5,7 +5,7 @@ import json
 import pytest
 from sqlalchemy.orm import Session
 
-from app.schemas.visual_plan import VisualNode, VisualPlan, VisualRelationship
+from app.schemas.visual_plan import VisualNode, VisualPlan, VisualRelationship, VisualVisualization
 from app.services.excalidraw_compiler import ExcalidrawCompileError, ExcalidrawCompiler
 from app.services.excalidraw_service import ExcalidrawService
 from app.services.project_state_service import ProjectStateService
@@ -232,3 +232,39 @@ def test_generate_diagram_from_text_automated(db_session: Session):
     assert len(elements) > 0
     node_labels = json.loads(art.extracted_nodes_json)
     assert any("Backend" in l or "Postgres" in l or "Redis" in l or "Frontend" in l or "Service" in l or "Database" in l for l in node_labels)
+
+
+# Mermaid diagram descriptors -------------------------------------------------
+def test_compiler_emits_mermaid_descriptor_with_fallback():
+    plan = VisualPlan(
+        title="Flow",
+        nodes=[VisualNode(id="a", label="Client", node_type="client", evidence_ids=["ev_1"])],
+        visualizations=[
+            VisualVisualization(
+                id="flow1",
+                kind="mermaid",
+                title="Request flow",
+                content={
+                    "mermaid": "flowchart LR\n  A[Client] --> B[API]",
+                    "fallback_text": "Client sends requests to the API.",
+                },
+                evidence_ids=["ev_1"],
+            )
+        ],
+    )
+    scene = ExcalidrawCompiler().compile(plan)
+    descriptors = [
+        el for el in scene
+        if (el.get("customData") or {}).get("visual", {}).get("type") == "mermaid_diagram"
+    ]
+    assert len(descriptors) == 1
+    descriptor = descriptors[0]
+    assert descriptor["customData"]["visual"]["mermaid"].startswith("flowchart")
+    assert "Client sends requests" in descriptor["text"]
+    assert "Request flow" in descriptor["text"]
+    assert descriptor["width"] >= 800  # widened visual zone for diagrams
+    assert descriptor["id"].startswith("visual_")
+    assert descriptor["autoResize"] is False
+    # Deterministic: recompiling yields identical element ids.
+    again = ExcalidrawCompiler().compile(plan)
+    assert [e["id"] for e in again] == [e["id"] for e in scene]

@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "message": "Successfully ingested 12 utterances across 3 participants.",
+  "meeting_id": "mtg_a3dbb38ba47b",
+  "project_id": "proj_2feb46e3",
+  "title": "RoutePilot Portal - architecture and delivery sample",
+  "entries_count": 12,
+  "pipeline_result": null
+}

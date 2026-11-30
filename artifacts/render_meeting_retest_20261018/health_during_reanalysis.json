@@ -1,0 +1,14 @@
+[
+  {
+    "path": "/health",
+    "http": 200,
+    "seconds": 0.86,
+    "cors": "https://synora-frontend.onrender.com"
+  },
+  {
+    "path": "/health/ready",
+    "http": 200,
+    "seconds": 0.84,
+    "cors": "https://synora-frontend.onrender.com"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "proj_b7aaffe4",
+    "workspace_id": "ws_default",
+    "name": "react_routing",
+    "description": "the routing component of react",
+    "project_agent_id": "pagent_803d97ae710c",
+    "current_state_version": 1,
+    "created_at": "2026-10-09T04:47:41.869040",
+    "updated_at": "2026-10-09T04:47:41.869040"
+  },
+  {
+    "id": "proj_c5a8a2f4",
+    "workspace_id": "ws_default",
+    "name": "MediQueue",
+    "description": "Hospital outpatient queue management system",
+    "project_agent_id": "pagent_ecbb264582e1",
+    "current_state_version": 1,
+    "created_at": "2026-10-08T02:49:07.864074",
+    "updated_at": "2026-10-08T02:49:07.864074"
+  },
+  {
+    "id": "proj_48174596",
+    "workspace_id": "ws_default",
+    "name": "WorkSimplified",
+    "description": "something known as worksimplified which simimply manages all your fragmented, unstructured project realted data and tells you weather this project will work or not at early stage before you start its actual implementation ",
+    "project_agent_id": "pagent_68f31794aa0f",
+    "current_state_version": 1,
+    "created_at": "2026-10-06T18:24:00.314393",
+    "updated_at": "2026-10-06T18:24:00.314393"
+  },
+  {
+    "id": "proj_0c0c3169",
+    "workspace_id": "ws_default",
+    "name": "ShopSphere",
+    "description": "ShopSphere is an online shopping platform where customers can browse products, add items to a cart, place orders, and track deliveries.\n\nShopSphere currently has a basic web interface and a PostgreSQL database.\nThe team wants to improve the backend architecture before the first production release.\nDuring the architecture meeting, the team will discuss authentication, product data, order processing, session storage, and deployment.\nOnly decisions explicitly discussed in the meeting should be treated as confirmed architecture.",
+    "project_agent_id": "pagent_fb97729493f2",
+    "current_state_version": 1,
+    "created_at": "2026-10-04T15:01:55.952584",
+    "updated_at": "2026-10-04T15:01:55.952584"
+  },
+  {
+    "id": "proj_98a4671f",
+    "workspace_id": "ws_default",
+    "name": "FreshCart - Grocery Subscription & Delivery Platform",
+    "description": "Weekly recurring grocery orders for apartment communities",
+    "project_agent_id": "pagent_881bfbb19388",
+    "current_state_version": 1,
+    "created_at": "2026-10-04T06:24:07.317149",
+    "updated_at": "2026-10-04T06:24:07.317149"
+  },
+  {
+    "id": "proj_ee2ccb17",
+    "workspace_id": "ws_default",
+    "name": "Dinein",
+    "description": "DineIn is a digital restaurant and caf\u00e9 management and customer-engagement platform designed to make the dine-in experience faster, more convenient, and more connected. The platform can allow customers to discover the menu, scan a table QR, place orders digitally, receive order/status updates, access offers and loyalty benefits, and connect with restaurant services without depending entirely on traditional waiter-based ordering. On the business side, it is intended to help restaurants manage orders, customer interactions, promotions, and loyalty in one system, while also connecting external food platforms through relevant links or integrations.\n\nRestaurants and caf\u00e9s still depend heavily on manual processes for several parts of the dine-in journey, including menu browsing, order taking, customer communication, offers, and repeat-customer engagement. This can lead to delays, unnecessary operational workload, and a disconnected customer experience. DineIn is being developed to address this gap by creating a unified digital layer between restaurants and their customers. The initial concept focuses on simplifying dine-in ordering and customer interaction through technologies such as QR-based access, digital menus, order management, loyalty features, and integrated communication channels. The broader goal is to build a practical platform that improves the customer experience while giving restaurants better tools to manage and retain their customers.\n",
+    "project_agent_id": "pagent_7b1721d958d7",
+    "current_state_version": 1,
+    "created_at": "2026-10-01T04:52:20.922713",
+    "updated_at": "2026-10-01T04:52:20.922713"
+  }
+]

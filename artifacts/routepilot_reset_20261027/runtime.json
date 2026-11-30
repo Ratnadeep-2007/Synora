@@ -1,0 +1,12 @@
+[
+  {
+    "port": 8000,
+    "pid": 4648,
+    "cwd": "E:\\webstack\\trikaal\\Synora\\backend"
+  },
+  {
+    "port": 3002,
+    "pid": 27180,
+    "cwd": "E:\\webstack\\trikaal\\Synora\\frontend"
+  }
+]

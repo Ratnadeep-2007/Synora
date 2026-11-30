@@ -49,6 +49,8 @@ type NoteElement = {
       block_text?: string;
       block_rows?: string[][];
       tone?: string;
+      summary?: string;
+      has_connections?: boolean;
     };
   };
 };
@@ -91,6 +93,16 @@ function notebookSections(elements: NoteElement[]): NoteSection[] {
     }
   }
   let legacySection: NoteSection | undefined;
+  for (const element of elements) {
+    const visual = element.customData?.visual;
+    if (!element.isDeleted && element.type === "image" && visual?.type === "agent_visual_notebook" && visual.summary?.trim()) {
+      sections.push({
+        id: element.id,
+        title: "Visual notebook summary",
+        notes: [{ id: element.id, text: visual.summary, sourceIds: visual.evidence_ids || [], kind: "paragraph" }],
+      });
+    }
+  }
   for (const element of ordered) {
     const visual = element.customData?.visual;
     if (visual?.type === "note_section_header") {
@@ -192,7 +204,10 @@ export function MeetingDetailView({
     0,
   );
   const hasDiagram = elements.some(
-    (element) => !element.isDeleted && ["arrow", "line"].includes(element.type),
+    (element) => !element.isDeleted && (
+      ["arrow", "line"].includes(element.type) ||
+      (element.type === "image" && element.customData?.visual?.type === "agent_visual_notebook" && element.customData.visual.has_connections !== false)
+    ),
   );
   const entryIds = new Set(entries.map((entry) => entry.id));
   const activeCandidates = candidates.filter(

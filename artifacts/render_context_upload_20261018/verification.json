@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-10-18T13:58:13.753Z",
+  "commit": "0b46411",
+  "requests_failed": [],
+  "http_errors": [],
+  "javascript_errors": [],
+  "/health/ready": {
+    "status": 200,
+    "cors": "https://synora-frontend.onrender.com",
+    "data": {
+      "status": "ready"
+    }
+  },
+  "/projects": {
+    "status": 200,
+    "cors": "https://synora-frontend.onrender.com"
+  },
+  "/vexa/readiness": {
+    "status": 200,
+    "cors": "https://synora-frontend.onrender.com",
+    "data": {
+      "checked_at": "2026-10-18T13:58:22.544359+00:00",
+      "can_start": false,
+      "capture": {
+        "status": "unavailable",
+        "message": "Cannot reach the capture service. Start the local agent, keep the computer awake, and check its connection."
+      },
+      "transcription": {
+        "status": "configured",
+        "providers": [
+          "Sarvam",
+          "Hosted Whisper"
+        ],
+        "message": "Configured: Sarvam, Hosted Whisper. Credits, model availability, and speaker recognition have not been checked."
+      }
+    }
+  },
+  "browser_login": true,
+  "single_upload_input": true,
+  "multiple_files": true,
+  "empty_submit_disabled": true,
+  "browse_and_drop_queued": true,
+  "selected_submit_enabled": true,
+  "paste_text_available": true,
+  "mobile_no_horizontal_overflow": true,
+  "note": "File selection and synthetic drag/drop stayed in browser memory. No upload, deletion, meeting capture, or AI generation was submitted."
+}

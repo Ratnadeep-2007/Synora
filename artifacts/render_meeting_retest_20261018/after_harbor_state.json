@@ -1,0 +1,32 @@
+{
+  "project_id": "proj_e42a80c4",
+  "current_version": 3,
+  "title": "Project",
+  "vision": "Build an evidence-backed software product.",
+  "requirements": [],
+  "architecture": [],
+  "agent_workflow": [
+    "BA",
+    "Project",
+    "Functional",
+    "Tech",
+    "Frappe"
+  ],
+  "decisions": [],
+  "constraints": [],
+  "assumptions": [],
+  "open_questions": [
+    {
+      "source": "google_meet",
+      "source_candidate_id": "cand_1c25cdb6e4d7",
+      "evidence_ids": [
+        "ev_6f6f21e7c5bf"
+      ],
+      "created_at": "2026-10-18T15:44:44.411740+00:00",
+      "id": "q_mem_7a67b5e6fd",
+      "title": "Confirm Postgres SQL will remain",
+      "content": "Confirm Postgres SQL will remain"
+    }
+  ],
+  "updated_at": "2026-10-18T15:54:20.009633Z"
+}

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "cand_cbd720d0861a",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "proposal",
+    "classification": "Proposal",
+    "title": "RoutePilot Portal first release scope",
+    "content": "RoutePilot Portal is our new customer portal. Its first release covers a project list, a project details page, and a project activity timeline.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_1c03e00966b8"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.461998"
+  },
+  {
+    "id": "cand_47cf1fe9958e",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "React Router nested routes decision",
+    "content": "For RoutePilot Portal, we agreed to use React Router with nested routes: /projects, /projects/:projectId, and /projects/:projectId/activity. The activity page is nested under the project layout.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_7b8ecb9525ff"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.476715"
+  },
+  {
+    "id": "cand_7d14ef321cc6",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Frontend API communication requirement",
+    "content": "The RoutePilot React frontend will call the FastAPI project API over HTTPS. FastAPI will read projects and activity events from PostgreSQL. The browser must never connect directly to PostgreSQL.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_f8243957ab07"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.489165"
+  },
+  {
+    "id": "cand_64dc6c8f4035",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Sign‑in and workspace membership requirement",
+    "content": "RoutePilot project details and project activity require sign‑in. The API must also check workspace membership before returning project data; a frontend route guard alone is insufficient.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_473e13bda511"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.499554"
+  },
+  {
+    "id": "cand_2433916abe16",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "requirement_candidate",
+    "classification": "Requirement",
+    "title": "Loading skeleton and error handling requirement",
+    "content": "For RoutePilot, we must keep a loading skeleton while each route loads, a retry button for API failures, an empty activity state, and a not‑found page for unknown project IDs.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_04655f122d49"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.510316"
+  },
+  {
+    "id": "cand_8ad19a7fa816",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "proposal",
+    "classification": "Proposal",
+    "title": "Firebase replacement proposal",
+    "content": "I propose replacing PostgreSQL with Firebase for RoutePilot because it might shorten the prototype.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_a46c86b89875"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.519886"
+  },
+  {
+    "id": "cand_3748553220e9",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "Firebase replacement rejection decision",
+    "content": "We reject the Firebase replacement proposal for this release of RoutePilot. PostgreSQL remains the source of truth. No Firebase migration is approved.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_75cd1f8d72e5"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.529099"
+  },
+  {
+    "id": "cand_3b8a570518d1",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "action_item",
+    "classification": "ActionItem",
+    "title": "Nested routes implementation action item",
+    "content": "I, SPEAKER_01, will implement the RoutePilot nested routes and loading states by October 29, 2026.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_3a5a45009e03"
+    ],
+    "status": "approved",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.567800"
+  },
+  {
+    "id": "cand_7f70c1e7d740",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "action_item",
+    "classification": "ActionItem",
+    "title": "Project activity API implementation action item",
+    "content": "I, SPEAKER_02, will implement the RoutePilot project activity API and workspace membership checks by October 30, 2026.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_72755e4cc3d6"
+    ],
+    "status": "approved",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.567800"
+  },
+  {
+    "id": "cand_7e8bd85d869c",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "question",
+    "classification": "Question",
+    "title": "Activity data refresh question",
+    "content": "One open question for RoutePilot: should activity data refresh by polling every thirty seconds or by server‑sent events? We have not decided; do not treat either approach as approved.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_7b339472e0c6"
+    ],
+    "status": "approved",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.567800"
+  },
+  {
+    "id": "cand_084cacabd61d",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "constraint",
+    "classification": "Proposal",
+    "title": "Project delete confirmation rule",
+    "content": "For RoutePilot, a user may delete a project only after explicit confirmation. Without confirmation, there must be no delete API call. This is a conditional rule, not a blanket ban on deletion.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_f0aa65bf6e0c"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.567800"
+  },
+  {
+    "id": "cand_2154310758de",
+    "project_id": "proj_2feb46e3",
+    "meeting_id": "mtg_a3dbb38ba47b",
+    "category": "decision_candidate",
+    "classification": "Decision",
+    "title": "RoutePilot recap statement",
+    "content": "Final RoutePilot recap: nested React routes call FastAPI, which uses PostgreSQL. Sign‑in and backend workspace checks are required. Firebase was rejected. The refresh transport is still open, and the two implementation owners have the October 29 and October 30 deadlines already stated.",
+    "confidence": 0.9,
+    "evidence_ids": [
+      "ev_f5fd2fb8fa17"
+    ],
+    "status": "proposed",
+    "agent_run_id": "run_f933e5c95769",
+    "created_at": "2026-10-27T03:29:12.296152",
+    "updated_at": "2026-10-27T03:29:12.549800"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Sign-in opens the Synora workspace",
+    "Session restored after reload",
+    "Atlas loads the Excalidraw UI",
+    "Cloud workspace name is displayed",
+    "Sign-out returns to sign-in"
+  ],
+  "failed_requests": []
+}

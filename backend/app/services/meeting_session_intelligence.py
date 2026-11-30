@@ -898,6 +898,7 @@ class MeetingSessionIntelligenceService:
             "transcript_entry_count": len(entries),
             "discussion_snippet_count": len(evidence_snippets),
             "context_scope": "complete_meeting_discussion",
+            "note_design_mode": "agent",
             "meeting_intelligence": self.build_session_intelligence(meeting_id, db),
             "project_names": {p.id: p.name for p in db.query(Project).filter(Project.id.in_({e.project_id for e in evidence_records})).all()},
             "evidence_aliases": {e.id: e.transcript_entry_id or e.id for e in evidence_records},

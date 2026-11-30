@@ -1,0 +1,23 @@
+{
+  "status": "translated",
+  "details": {
+    "provider": "groq/openai/gpt-oss-20b",
+    "translated_count": 3,
+    "pending_count": 0,
+    "successful_ids": [
+      0,
+      1,
+      2
+    ]
+  },
+  "sources": [
+    "Confirm Postgres SQL ही रहेगा.",
+    "Kripia, In Notes को Harbor में मत लिखना",
+    "Nimbus के लिए 50,000 रुपे का बचेट प्रक्सव है"
+  ],
+  "translations": [
+    "Confirm that Postgres SQL will remain.",
+    "Kripia, do not write In Notes in Harbor.",
+    "Nimbus has a budget of 50,000 rupees."
+  ]
+}

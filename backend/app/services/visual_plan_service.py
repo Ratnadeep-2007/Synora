@@ -10,6 +10,7 @@ logger = logging.getLogger(__name__)
 
 AI_STATUS_AI = "ai"
 AI_STATUS_DETERMINISTIC = "deterministic"
+VISUAL_PLAN_VERSION = "visual-plan-v3.1"
 
 # Rotates the starting Groq account per design call. Quotas are per
 # organization with a small per-minute burst budget, so always starting
@@ -267,6 +268,17 @@ class VisualPlanService:
 
         free_mode = bool(free or settings.visual_design_free)
         meeting_mode = state_summary.get("context_scope") == "complete_meeting_discussion"
+        if free_mode or meeting_mode:
+            # A large architecture-first schema biases the model toward stacks
+            # of nodes before it ever designs the page. Let the artwork carry
+            # the composition; structured notes remain optional and editable.
+            schema = ('{"title": str, "canvas_strategy": "mixed|diagram|text", '
+                      '"visualizations": [{"id": str, "kind": str, "title": str, '
+                      '"purpose": str, "content": {"svg": str, "fallback_text": str}, '
+                      '"evidence_ids": [str], "support_type": "explicit|inferred"}], '
+                      '"notes_document": {"title": str, "sections": [{"id": str, '
+                      '"title": str, "order": int, "blocks": [{"id": str, '
+                      '"block_type": str, "text": str, "evidence_ids": [str]}]}]}}')
         prompt_state = state_summary
         if meeting_mode:
             # Global candidate hints biased every batch toward the known
@@ -286,7 +298,7 @@ class VisualPlanService:
             "",
             "CONTENT AND REPRESENTATION ARE OPEN-ENDED.",
             "OUTPUT LANGUAGE: English only for all headings, notes, labels, tables, questions and actions. Translate Hindi and Marathi meaning into English. Preserve numbers, negation and uncertainty; do not transliterate sentences or invent missing translations. Translation-pending markers are processing status, never project facts.",
-            ("Use the default meeting reading order in REQUESTED FOCUS; diagram form remains free."
+            ("Design the meeting notebook freely from this discussion; there is no required section order."
              if meeting_mode else "There is NO required note-taking structure, no mandatory sections, no fixed note categories, no fixed diagram type, and no minimum number of diagrams."),
             "Choose the representation that best communicates the information: prose, headings, bullets, tables, callouts, sketches, timelines, flows, hierarchies, matrices, or a custom composition.",
             "Do not force unrelated information into categories merely because a schema offers them.",
@@ -297,8 +309,14 @@ class VisualPlanService:
             "Use diagrams or visual compositions when they add meaning; omit them when text is clearer.",
             "You may invent any semantic visualization form. There is no fixed visualization vocabulary.",
             "You may choose semantic primitive types, labels, dimensions, grouping, connectors, typography, shapes, emphasis, and visual semantics.",
-            "NEVER provide x, y, position, canvas coordinates, or absolute placement. The renderer/compiler handles geometry and collision avoidance.",
-            "Never emit raw Excalidraw JSON.",
+            "Top-level canvas placement is compiler-owned. Inside content.svg you design all geometry, typography and composition freely.",
+            "ORIGINAL VISUAL NOTEBOOK: You can create an original vector image with kind='visual_notebook', content={svg:'<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 800\">...</svg>', fallback_text:'source-linked readable summary'}. Cite evidence_ids on the visualization. Use SVG text, shapes, paths, arrows, groups and local markers. No scripts, CSS/style attributes, HTML, external resources or links. Use explicit font-size and coordinates; labels should be at least 18px. Pick dimensions to fit the actual content; avoid empty space. All text must be English. The image may combine concise notes, a graph, decisions and tasks in a layout YOU choose. Do not duplicate its content in a second giant notebook. Include source IDs beside factual claims inside the image, not just a global citation list.",
+            "For a discussion with architecture or workflow evidence, create an SVG visual notebook as the primary composed image. You choose its visual form and arrangement. Prefer one compact readable board over many disconnected stacks. Do not also repeat the same graph in nodes/relationships or Mermaid. You may add a few separately editable, evidence-linked notes for details not already in the image. Preserve explicit task owners, full deadlines, conditions, rejected alternatives and unresolved choices in the design. Never invent chart values.",
+            "DIAGRAM RENDERER: For flows, architecture, sequences, entity relationships and timelines, you may use a visualization with kind='mermaid' and content={mermaid: '<valid Mermaid syntax>', fallback_text: '<readable summary of the same facts>'}.",
+            "Mermaid is an alternative when a separately editable diagram is more useful than the composed image. Choose its type and direction freely; do not duplicate an SVG graph.",
+            "Use short readable labels; split dense diagrams into smaller visualizations. Cite evidence_ids on each visualization and mark inferred relationships honestly.",
+            "Do not duplicate a Mermaid visualization in nodes/relationships or primitive drawings. Do not use Mermaid directives, HTML, links, click handlers, or invented chart values.",
+            "If Mermaid is unsuitable, use the existing semantic nodes, relationships and primitives. Never emit raw Excalidraw JSON.",
             "",
             "CURRENT CANVAS.",
             ("Existing canvas text is appearance context only. Rebuild meeting facts from this batch's evidence, not old generated summaries."
@@ -309,7 +327,7 @@ class VisualPlanService:
             prompt_lines += [
                 "",
                 "DESIGN FREEDOM: use your strongest judgment. There is no requirement to create a diagram or visualization, and no fixed taxonomy for visual form.",
-                "The only layout restriction is that you must not choose coordinates; all placement is handled after you return the semantic plan.",
+                "Only outer workspace placement is compiler-owned; design internal SVG geometry freely.",
             ]
         else:
             prompt_lines += [
@@ -357,6 +375,12 @@ class VisualPlanService:
         if focus_prompt:
             prompt_lines += ["", f"--- REQUESTED FOCUS --- {focus_prompt}"]
 
+        prompt_lines += ["", "--- COMPOSITION REQUEST ---",
+            "When a useful graph or workflow is supported, deliver your own composed SVG image in visualizations[].content.svg. Choose the design yourself. Keep the SVG compact (roughly 2500 tokens), use multiline labels via tspan, and fit text within shapes. Use explicit colors and Arial font-family. Include concise source-linked notes in that image. For this image approach leave duplicate nodes, relationships and notes_document sections empty. Raw source transcripts remain available separately. If the evidence does not support a visual, concise sourced prose is appropriate."]
+        prompt_lines.append("DESIGN PREFLIGHT: combine distilled notes WITH the graph, not merely component names. Cover the overall outcome, explicit owners/full deadlines, rejected proposals, conditions and unresolved choices wherever the evidence supplies them; do not discard these to save space. You choose their arrangement. Draw arrows only for supported relationships, never between unrelated requirements just to connect boxes. Backend checks and UI states are policy annotations unless evidence defines actual separate services. Place edge labels in connector gaps, never over nodes. Leave at least 16px text padding, wrap long labels with tspan, set text stroke='none', use dark text, and check every text line fits its card. Fill the page usefully; avoid both vast blank margins and overcrowded text.")
+        if evidence_snippets:
+            prompt_lines.append("VALID EVIDENCE IDS (copy exactly, including the prefix; never rename them): " + ", ".join(_evidence_id_of(s) for s in evidence_snippets if _evidence_id_of(s)))
+
         return "\n".join(prompt_lines)
 
     def _parse(self, content: str, model: str) -> Optional[VisualPlan]:
@@ -364,7 +388,7 @@ class VisualPlanService:
             data = json.loads(content)
             plan = VisualPlan.model_validate(data)
             plan.model = model
-            plan.prompt_version = "visual-plan-v2"
+            plan.prompt_version = VISUAL_PLAN_VERSION
             return plan
         except Exception as exc:
             logger.warning("visual_plan_parse_failed: %s", exc)
@@ -523,7 +547,7 @@ class VisualPlanService:
         system_instruction = (
             f"You are the Synora visual architecture planner for project '{project_title}'. "
             "You produce structured, production-grade VisualPlans and high-efficiency architectural notes. "
-            "Model concrete domain components (clients, services, datastores, external APIs) and actionable architectural notes. "
+            "Choose the best composition yourself, including an original SVG image mixing notes and diagrams when appropriate. Do not force architecture nodes or predefined note sections. "
             "Never emit platform meta-scaffolding (do NOT include 'Synora Agent', 'Project State', 'Living Workspace', 'Evidence'). "
             "Return ONLY strict JSON matching the requested schema. You never return Excalidraw JSON."
         )

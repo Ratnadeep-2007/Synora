@@ -1,0 +1,29 @@
+{
+  "ok": true,
+  "meeting_id": "mtg_1e3590b49b4b",
+  "meeting_code": "cqr-foqh-ion",
+  "status": "completed",
+  "updated_at": "2026-10-18T16:05:20.576467+00:00",
+  "processed": true,
+  "entries_count": 43,
+  "resolved_projects": [
+    "proj_e42a80c4"
+  ],
+  "recording_id": "250675296384",
+  "transcription_provider": "whisper_groq_api",
+  "transcription_model": "whisper-large-v3-turbo",
+  "transcription_job_id": "groq:whisper-large-v3-turbo",
+  "transcription_fallback_used": true,
+  "transcription_fallback_reason": "speech-to-text/job/v1 returned HTTP 402: {\"error\":{\"message\":\"No credits available.\",\"code\":\"insufficient_quota_error\",\"request_id\":\"20261018_3082c540-f4f9-434d-8ee3-350c065c539a\"}}",
+  "sarvam_job_id": null,
+  "whisper_job_id": null,
+  "translation_status": "translated",
+  "translation_pending_count": 0,
+  "notes_language": "en",
+  "translation_provider": "groq/openai/gpt-oss-20b",
+  "analysis_step": "completed",
+  "bot_status": "completed",
+  "bot_status_updated_at": "2026-10-18T15:08:59.911261+00:00",
+  "bot_container_id": "mtg-52-e9a51471",
+  "error": null
+}

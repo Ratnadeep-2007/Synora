@@ -1,0 +1,1295 @@
+{
+  "entries": [
+    {
+      "id": "tent_0509beb54b9b",
+      "text": "Stock Changes के लिए",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 117.590004, \"segment_end_seconds\": 120.310005, \"text_en\": \"For stock changes\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_13cac2af8597",
+      "text": "MongoDB का",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 128.91, \"segment_end_seconds\": 130.15, \"text_en\": \"MongoDB's\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_1949d5c14486",
+      "text": "हम लोग frappe agent यूज़ करेंगे यहाँ पर, you know, helping agents",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 58.1, \"segment_end_seconds\": 68.18, \"text_en\": \"We will use a frappe agent here, you know, helping agents\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_1b0652e2c5d4",
+      "text": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 188.85, \"segment_end_seconds\": 198.85, \"text_en\": \"Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_1bb27e708992",
+      "text": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 8.38, \"segment_end_seconds\": 16.199999, \"text_en\": \"For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_23eaa4d3145e",
+      "text": "जो correction submit करेगा, वो खुद उससे approve नहीं कर सकता है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 51.6, \"segment_end_seconds\": 58.1, \"text_en\": \"The person who submits the correction cannot approve it themselves\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_27af2cf69f9a",
+      "text": "For Nimbus cold chain",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 142.49, \"segment_end_seconds\": 145.29001, \"text_en\": \"For Nimbus cold chain\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_28c7ae96011a",
+      "text": "इस Release के लिए",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 127.43, \"segment_end_seconds\": 128.91, \"text_en\": \"For this release\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_35ec2a65716f",
+      "text": "Now switching to different project",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 134.49, \"segment_end_seconds\": 139.67, \"text_en\": \"Now switching to different project\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_3cba3d2cf44b",
+      "text": "Nimbus के लिए 50,000 रुपे का बचेट प्रक्सव है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 165.07, \"segment_end_seconds\": 172.61, \"text_en\": \"There is a budget of 50,000 rupees for Nimbus\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_41d5fdf07e4d",
+      "text": "लेकिन वो अभी अपरूट नहीं है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 172.61, \"segment_end_seconds\": 176.19, \"text_en\": \"But it is not yet approved\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_47e2dad57da8",
+      "text": "trucks need temporary sensor",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 145.29001, \"segment_end_seconds\": 148.43001, \"text_en\": \"trucks need temporary sensor\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_4b91539e758a",
+      "text": "Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 95.22, \"segment_end_seconds\": 114.810005, \"text_en\": \"Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_550b5c6d600e",
+      "text": "Transcription ज़रूरी है.",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 120.310005, \"segment_end_seconds\": 122.850006, \"text_en\": \"Transcription is required\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_55c2ad98cf95",
+      "text": "Harbor Inventory Demo, Supplier Derivory Csv Preview Mee Dikhaayega",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 16.199999, \"segment_end_seconds\": 25.359999, \"text_en\": \"Harbor Inventory Demo, Supplier Derivory CSV preview will be shown\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_5e42060ba18a",
+      "text": "अभी scenario में बना है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 155.89, \"segment_end_seconds\": 158.63, \"text_en\": \"It is currently built in the scenario\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_5f5054fe9cfb",
+      "text": "Nobody can approve their own correction",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 47.179996, \"segment_end_seconds\": 51.6, \"text_en\": \"Nobody can approve their own correction\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_63b8894932cc",
+      "text": "उसमें हम automation कर लेंगे",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 180.05, \"segment_end_seconds\": 182.43, \"text_en\": \"We will automate it\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_71be22b6f95e",
+      "text": "कोई भी manual stock correction नहीं होगा",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 44.039997, \"segment_end_seconds\": 47.179996, \"text_en\": \"There will be no manual stock correction\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_7655ec60cbd3",
+      "text": "Harbor inventory demo में stop मिलना सबसे बड़ा ब्लोकर",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 182.43, \"segment_end_seconds\": 188.85, \"text_en\": \"The biggest blocker in the Harbor inventory demo is getting a stop\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_7ead4cf00bb4",
+      "text": "क्योंकि",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 116.950005, \"segment_end_seconds\": 117.590004, \"text_en\": \"Because\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_86ea7ff4c7e2",
+      "text": "This is the hard rule",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 34.0, \"segment_end_seconds\": 36.14, \"text_en\": \"This is the hard rule\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_87c245ac28da",
+      "text": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 83.44, \"segment_end_seconds\": 90.08, \"text_en\": \"Harbor mail should alert the manager immediately when low stock occurs\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_90a519cf650f",
+      "text": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 68.18, \"segment_end_seconds\": 83.44, \"text_en\": \"The audit log must save the old quantity, new quantity, who submitted, who approved and the reason\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_94c8b47a853b",
+      "text": "Nimbus successful project होने वाला है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 176.19, \"segment_end_seconds\": 180.05, \"text_en\": \"Nimbus will become a successful project\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_9714409cd134",
+      "text": "Kripia, In Notes को Harbor में मत लिखना",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 160.11, \"segment_end_seconds\": 165.07, \"text_en\": \"Kripia, do not write In Notes in Harbor\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_9ff6375a1f68",
+      "text": "Warehouse manager की मजोरी के बिना",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 36.14, \"segment_end_seconds\": 44.039997, \"text_en\": \"Without the warehouse manager's approval\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_a1fd6733dda6",
+      "text": "धन्यवाद",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 202.04999, \"segment_end_seconds\": 203.19, \"text_en\": \"Thank you\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_ac609b081f62",
+      "text": "and Warehouse Inventory Project",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 5.92, \"segment_end_seconds\": 8.38, \"text_en\": \"and Warehouse Inventory Project\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_addf89570b2a",
+      "text": "Nimbus cold chain",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 153.69, \"segment_end_seconds\": 155.89, \"text_en\": \"Nimbus cold chain\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_b1ab275aa26c",
+      "text": "Confirm Postgres SQL ही रहेगा.",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 123.810005, \"segment_end_seconds\": 126.19, \"text_en\": \"Confirm Postgres SQL will remain\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_b9b5f695b4c9",
+      "text": "आज की मिटिंग यही कतम होती है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 199.45, \"segment_end_seconds\": 202.04999, \"text_en\": \"This is the end of today's meeting\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_bc50dbbd3063",
+      "text": "बना ही नहीं है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 158.63, \"segment_end_seconds\": 160.11, \"text_en\": \"It has not been built\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_bf7847fcfaae",
+      "text": "उसके बाद ही stock बदलेगा",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 25.359999, \"segment_end_seconds\": 29.439999, \"text_en\": \"Only after that will the stock change\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_c911115c8f56",
+      "text": "reject किया जाता है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 132.13, \"segment_end_seconds\": 134.49, \"text_en\": \"is rejected\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_c9607fc55290",
+      "text": "This meeting is about Harbor Inventory Demo",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 0.0, \"segment_end_seconds\": 5.92, \"text_en\": \"This meeting is about Harbor Inventory Demo\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_cae87f129841",
+      "text": "धन्यवाद",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 202.04999, \"segment_end_seconds\": 203.19, \"text_en\": \"Thank you\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_cb3d1ddc9ce8",
+      "text": "यह harbor की बात नहीं है",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 139.67, \"segment_end_seconds\": 142.49, \"text_en\": \"This is not a Harbor issue\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_d8842ee2ede9",
+      "text": "May stock dashboard 30 October 2026 taw bana longka",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 90.08, \"segment_end_seconds\": 95.22, \"text_en\": \"May stock dashboard 30 October 2026 taw bana longka\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_def8f3d7b8b7",
+      "text": "for refrigerated machines delivery",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 148.43001, \"segment_end_seconds\": 153.69, \"text_en\": \"for refrigerated machines delivery\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_e57a2da018e8",
+      "text": "We must block shipping until inventory connection passes",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 29.439999, \"segment_end_seconds\": 34.0, \"text_en\": \"We must block shipping until inventory connection passes\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_e6932f928100",
+      "text": "परस्तव",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 130.15, \"segment_end_seconds\": 132.13, \"text_en\": \"Parastav\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "tent_f4128961f220",
+      "text": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "language_code": "english",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"segment_start_seconds\": 188.85, \"segment_end_seconds\": 198.85, \"text_en\": \"Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev_0020365432fb",
+      "content": "कोई भी manual stock correction नहीं होगा",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_71be22b6f95e",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"There will be no manual stock correction\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_131f36d722f5",
+      "content": "इस Release के लिए",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_28c7ae96011a",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"For this release\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_1efb07db927a",
+      "content": "Nimbus successful project होने वाला है",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_94c8b47a853b",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Nimbus will become a successful project\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_23a1f82cd731",
+      "content": "उसके बाद ही stock बदलेगा",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_bf7847fcfaae",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Only after that will the stock change\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_2d2f534f8085",
+      "content": "Kripia, In Notes को Harbor में मत लिखना",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_9714409cd134",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Kripia, do not write In Notes in Harbor\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_312662c86465",
+      "content": "May stock dashboard 30 October 2026 taw bana longka",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_d8842ee2ede9",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"May stock dashboard 30 October 2026 taw bana longka\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_4982fa89088e",
+      "content": "Harbor inventory demo में stop मिलना सबसे बड़ा ब्लोकर",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_7655ec60cbd3",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"The biggest blocker in the Harbor inventory demo is getting a stop\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_4aa53faec2ae",
+      "content": "This meeting is about Harbor Inventory Demo",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_c9607fc55290",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"This meeting is about Harbor Inventory Demo\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_4d4620f214a3",
+      "content": "MongoDB का",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_13cac2af8597",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"MongoDB's\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_5040ec1cf723",
+      "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_90a519cf650f",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"The audit log must save the old quantity, new quantity, who submitted, who approved and the reason\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_5073d993390a",
+      "content": "and Warehouse Inventory Project",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_ac609b081f62",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"and Warehouse Inventory Project\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_55c90d00f070",
+      "content": "ट्राइक कर चुके हैं",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_4b91539e758a",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_573898386c72",
+      "content": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_1bb27e708992",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_57a2dc30e5b8",
+      "content": "हम लोग frappe agent यूज़ करेंगे यहाँ पर, you know, helping agents",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_1949d5c14486",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"We will use a frappe agent here, you know, helping agents\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_598d46ffca76",
+      "content": "We must block shipping until inventory connection passes",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_e57a2da018e8",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"We must block shipping until inventory connection passes\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_60c65edce449",
+      "content": "धन्यवाद",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_a1fd6733dda6",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Thank you\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_60d40cd6f0f9",
+      "content": "Transcription ज़रूरी है.",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_550b5c6d600e",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Transcription is required\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_626b7b142d9c",
+      "content": "Nimbus cold chain",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_addf89570b2a",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Nimbus cold chain\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_6e042ae7a6c1",
+      "content": "अभी scenario में बना है",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_5e42060ba18a",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"It is currently built in the scenario\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_6f6f21e7c5bf",
+      "content": "Confirm Postgres SQL ही रहेगा.",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_b1ab275aa26c",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Confirm Postgres SQL will remain\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_6fb403317f74",
+      "content": "reject किया जाता है",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_c911115c8f56",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"is rejected\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_74b6f04e3662",
+      "content": "यह harbor की बात नहीं है",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_cb3d1ddc9ce8",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"This is not a Harbor issue\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_7af2caabd5b2",
+      "content": "This is the hard rule",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_86ea7ff4c7e2",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"This is the hard rule\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_7e9ff572ab59",
+      "content": "Nimbus के लिए 50,000 रुपे का बचेट प्रक्सव है",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_3cba3d2cf44b",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"There is a budget of 50,000 rupees for Nimbus\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_8b12a04193b7",
+      "content": "जो correction submit करेगा, वो खुद उससे approve नहीं कर सकता है",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_23eaa4d3145e",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"The person who submits the correction cannot approve it themselves\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_9bbea9378017",
+      "content": "Nobody can approve their own correction",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_5f5054fe9cfb",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Nobody can approve their own correction\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_9d913d33f1cb",
+      "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_f4128961f220",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_9da5edf3eca3",
+      "content": "बना ही नहीं है",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_bc50dbbd3063",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"It has not been built\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_9e3d2cc36a2c",
+      "content": "for refrigerated machines delivery",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_def8f3d7b8b7",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"for refrigerated machines delivery\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_9f4dcde1bb3c",
+      "content": "Now switching to different project",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_35ec2a65716f",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Now switching to different project\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_a2d3ba4cb4dc",
+      "content": "धन्यवाद",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_cae87f129841",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Thank you\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_abcef35f2337",
+      "content": "क्योंकि",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_7ead4cf00bb4",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Because\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_bb75d097f4c2",
+      "content": "For Nimbus cold chain",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_27af2cf69f9a",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"For Nimbus cold chain\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_bde0af437acb",
+      "content": "आज की मिटिंग यही कतम होती है",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_b9b5f695b4c9",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"This is the end of today's meeting\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_c02809852e23",
+      "content": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_87c245ac28da",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Harbor mail should alert the manager immediately when low stock occurs\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_c1f5d015b85a",
+      "content": "Harbor inventory demo में stop मिलना सबसे बड़ा ब्लोकर",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_1b0652e2c5d4",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_c66d43d84003",
+      "content": "परस्तव",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_e6932f928100",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Parastav\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_c9619932b298",
+      "content": "Harbor Inventory Demo, Supplier Derivory Csv Preview Mee Dikhaayega",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_55c2ad98cf95",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Harbor Inventory Demo, Supplier Derivory CSV preview will be shown\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_d33d0b6b18c3",
+      "content": "Stock Changes के लिए",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_0509beb54b9b",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"For stock changes\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_d7d6ad29d8bd",
+      "content": "उसमें हम automation कर लेंगे",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_63b8894932cc",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"We will automate it\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_e64c9b992a40",
+      "content": "Warehouse manager की मजोरी के बिना",
+      "project_id": "proj_e42a80c4",
+      "transcript_entry_id": "tent_9ff6375a1f68",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"Without the warehouse manager's approval\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_ef8a1c7cb28b",
+      "content": "लेकिन वो अभी अपरूट नहीं है",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_41d5fdf07e4d",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"But it is not yet approved\", \"translation_required\": true, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    },
+    {
+      "id": "ev_f9e903de7bee",
+      "content": "trucks need temporary sensor",
+      "project_id": "proj_unknown_context",
+      "transcript_entry_id": "tent_47e2dad57da8",
+      "metadata_json": "{\"capture_provider\": \"vexa\", \"transcription_provider\": \"whisper_groq_api\", \"transcription_model\": \"whisper-large-v3-turbo\", \"speaker_id\": \"Unknown Speaker\", \"text_en\": \"trucks need temporary sensor\", \"translation_required\": false, \"translation_status\": \"translated\", \"translation_source\": \"hi-IN\", \"translation_provider\": \"groq/openai/gpt-oss-20b\", \"notes_language\": \"en\"}"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand_31e259e3f2c1",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+      "content": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+      "evidence_ids_json": "[\"ev_573898386c72\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_642116065790",
+      "project_id": "proj_e42a80c4",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Requirement: Block shipping until inventory connection passes",
+      "content": "We must block shipping until inventory connection passes",
+      "evidence_ids_json": "[\"ev_598d46ffca76\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_1dcab26dc7cd",
+      "project_id": "proj_e42a80c4",
+      "category": "constraint",
+      "classification": "Proposal",
+      "title": "Constraint: Hard rule that nobody can approve their own correction",
+      "content": "Nobody can approve their own correction",
+      "evidence_ids_json": "[\"ev_9bbea9378017\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_5a115c9c0fc6",
+      "project_id": "proj_e42a80c4",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Requirement: Audit log must save old quantity, new quantity, submitter, approver, and reason",
+      "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+      "evidence_ids_json": "[\"ev_5040ec1cf723\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_bb774709a980",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Harbor mail low stock alert to manager immediately",
+      "content": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+      "evidence_ids_json": "[\"ev_c02809852e23\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_1626aa7b989b",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Final technology stack for Harbor",
+      "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "evidence_ids_json": "[\"ev_9d913d33f1cb\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_39e8899b8922",
+      "project_id": "proj_e42a80c4",
+      "category": "proposal",
+      "classification": "Proposal",
+      "title": "Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+      "content": "Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+      "evidence_ids_json": "[\"ev_573898386c72\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_4437cc7cad6c",
+      "project_id": "proj_e42a80c4",
+      "category": "action_item",
+      "classification": "ActionItem",
+      "title": "Block shipping until inventory connection passes",
+      "content": "Block shipping until inventory connection passes",
+      "evidence_ids_json": "[\"ev_598d46ffca76\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_adc564df220c",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+      "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+      "evidence_ids_json": "[\"ev_5040ec1cf723\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_1685814c141a",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+      "content": "Harbor mail low stock honne per manager ko turanth alert milna chaiye",
+      "evidence_ids_json": "[\"ev_c02809852e23\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_bfe4766a29bf",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "evidence_ids_json": "[\"ev_9d913d33f1cb\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_41f4a21d9fff",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Use Postgres SQL as the primary inventory database for Harbor Inventory Demo",
+      "content": "For Harbor Inventory Demo, we could have decided to use Postgres SQL as the primary inventory database",
+      "evidence_ids_json": "[\"ev_573898386c72\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_496af3a88489",
+      "project_id": "proj_e42a80c4",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Block shipping until inventory connection passes",
+      "content": "We must block shipping until inventory connection passes",
+      "evidence_ids_json": "[\"ev_598d46ffca76\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_9bfce91a5657",
+      "project_id": "proj_e42a80c4",
+      "category": "constraint",
+      "classification": "Proposal",
+      "title": "Hard rule: No manual stock correction without warehouse manager approval",
+      "content": "This is the hard rule\nWithout the warehouse manager's approval\nThere will be no manual stock correction\nNobody can approve their own correction\nThe person who submits the correction cannot approve it themselves",
+      "evidence_ids_json": "[\"ev_7af2caabd5b2\", \"ev_e64c9b992a40\", \"ev_0020365432fb\", \"ev_9bbea9378017\", \"ev_8b12a04193b7\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_b4a427f00155",
+      "project_id": "proj_e42a80c4",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Audit log must save old quantity, new quantity, submitter, approver, and reason",
+      "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+      "evidence_ids_json": "[\"ev_5040ec1cf723\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_28511f0ea888",
+      "project_id": "proj_e42a80c4",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Harbor mail should alert manager immediately when low stock occurs",
+      "content": "Harbor mail should alert the manager immediately when low stock occurs",
+      "evidence_ids_json": "[\"ev_c02809852e23\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_1c25cdb6e4d7",
+      "project_id": "proj_e42a80c4",
+      "category": "question",
+      "classification": "Question",
+      "title": "Confirm Postgres SQL will remain",
+      "content": "Confirm Postgres SQL will remain",
+      "evidence_ids_json": "[\"ev_6f6f21e7c5bf\"]",
+      "status": "approved"
+    },
+    {
+      "id": "cand_80edbc46e974",
+      "project_id": "proj_e42a80c4",
+      "category": "assumption",
+      "classification": "Assumption",
+      "title": "Budget of 50,000 rupees for Nimbus cold chain",
+      "content": "There is a budget of 50,000 rupees for Nimbus",
+      "evidence_ids_json": "[\"ev_7e9ff572ab59\"]",
+      "status": "superseded"
+    },
+    {
+      "id": "cand_032262be7ad9",
+      "project_id": "proj_e42a80c4",
+      "category": "question",
+      "classification": "Question",
+      "title": "Nimbus cold chain is not yet approved",
+      "content": "But it is not yet approved",
+      "evidence_ids_json": "[\"ev_ef8a1c7cb28b\"]",
+      "status": "superseded"
+    },
+    {
+      "id": "cand_266592317f00",
+      "project_id": "proj_e42a80c4",
+      "category": "assumption",
+      "classification": "Assumption",
+      "title": "Nimbus will become a successful project",
+      "content": "Nimbus will become a successful project",
+      "evidence_ids_json": "[\"ev_1efb07db927a\"]",
+      "status": "superseded"
+    },
+    {
+      "id": "cand_c0008875ad61",
+      "project_id": "proj_e42a80c4",
+      "category": "action_item",
+      "classification": "ActionItem",
+      "title": "We will automate it",
+      "content": "We will automate it",
+      "evidence_ids_json": "[\"ev_d7d6ad29d8bd\"]",
+      "status": "superseded"
+    },
+    {
+      "id": "cand_d4541434e621",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Meeting discussed Harbor Inventory Demo and Warehouse Inventory Project.",
+      "content": "Meeting discussed Harbor Inventory Demo and Warehouse Inventory Project.",
+      "evidence_ids_json": "[\"ev_4aa53faec2ae\", \"ev_5073d993390a\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_d5bcf14d4a9f",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Harbor Inventory Demo includes Supplier Derivory CSV preview.",
+      "content": "Harbor Inventory Demo includes Supplier Derivory CSV preview.",
+      "evidence_ids_json": "[\"ev_c9619932b298\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_7c8484bf6a5c",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Stock will change after a certain event.",
+      "content": "Stock will change after a certain event.",
+      "evidence_ids_json": "[\"ev_23a1f82cd731\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_3743bf18afbe",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Use of frappe agent to assist agents.",
+      "content": "Use of frappe agent to assist agents.",
+      "evidence_ids_json": "[\"ev_57a2dc30e5b8\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_43308976a0d9",
+      "project_id": "proj_e42a80c4",
+      "category": "proposal",
+      "classification": "Proposal",
+      "title": "Create a stock dashboard by 30 October 2026.",
+      "content": "Create a stock dashboard by 30 October 2026.",
+      "evidence_ids_json": "[\"ev_312662c86465\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_f2a15d63fed2",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Transcription is required.",
+      "content": "Transcription is required.",
+      "evidence_ids_json": "[\"ev_60d40cd6f0f9\"]",
+      "status": "candidate"
+    },
+    {
+      "id": "cand_894382e4075c",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Discussion is not about harbor.",
+      "content": "Discussion is not about harbor.",
+      "evidence_ids_json": "[\"ev_74b6f04e3662\"]",
+      "status": "superseded"
+    },
+    {
+      "id": "cand_d3875f8bbd2a",
+      "project_id": "proj_e42a80c4",
+      "category": "informational",
+      "classification": "Proposal",
+      "title": "Topic includes refrigerated machines delivery.",
+      "content": "Topic includes refrigerated machines delivery.",
+      "evidence_ids_json": "[\"ev_9e3d2cc36a2c\"]",
+      "status": "superseded"
+    },
+    {
+      "id": "cand_f402bda1ec6b",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Block shipping until inventory connection passes",
+      "content": "We must block shipping until inventory connection passes",
+      "evidence_ids_json": "[\"ev_598d46ffca76\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_f7be70abef1e",
+      "project_id": "proj_e42a80c4",
+      "category": "constraint",
+      "classification": "Proposal",
+      "title": "Constraint: Hard rule that shipping cannot proceed without warehouse manager approval",
+      "content": "This is the hard rule\nWithout the warehouse manager's approval",
+      "evidence_ids_json": "[\"ev_7af2caabd5b2\", \"ev_e64c9b992a40\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_bbdc04a7fbaa",
+      "project_id": "proj_e42a80c4",
+      "category": "constraint",
+      "classification": "Proposal",
+      "title": "Constraint: No manual stock correction allowed",
+      "content": "There will be no manual stock correction",
+      "evidence_ids_json": "[\"ev_0020365432fb\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_ab45befc115e",
+      "project_id": "proj_e42a80c4",
+      "category": "constraint",
+      "classification": "Proposal",
+      "title": "Constraint: Correction cannot be approved by the submitter",
+      "content": "Nobody can approve their own correction\nThe person who submits the correction cannot approve it themselves",
+      "evidence_ids_json": "[\"ev_9bbea9378017\", \"ev_8b12a04193b7\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_77cd3386aed6",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Use a frappe agent for handling corrections",
+      "content": "We will use a frappe agent here, you know, helping agents",
+      "evidence_ids_json": "[\"ev_57a2dc30e5b8\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_94f1d2c7fc72",
+      "project_id": "proj_e42a80c4",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Requirement: Audit log must record old quantity, new quantity, submitter, approver, and reason",
+      "content": "The audit log must save the old quantity, new quantity, who submitted, who approved and the reason",
+      "evidence_ids_json": "[\"ev_5040ec1cf723\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_c7dc402eb8fe",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Harbor mail should alert manager immediately when low stock occurs",
+      "content": "Harbor mail should alert the manager immediately when low stock occurs",
+      "evidence_ids_json": "[\"ev_c02809852e23\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_7e00a8399764",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Final technology stack for Harbor Inventory Demo",
+      "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "evidence_ids_json": "[\"ev_9d913d33f1cb\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_cabd90a8a8a9",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Supplier Derivory CSV preview will be shown",
+      "content": "Harbor Inventory Demo, Supplier Derivory CSV preview will be shown",
+      "evidence_ids_json": "[\"ev_c9619932b298\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_15d8af8c90a1",
+      "project_id": "proj_e42a80c4",
+      "category": "constraint",
+      "classification": "Proposal",
+      "title": "Constraint: No one can approve their own correction",
+      "content": "Nobody can approve their own correction\nThe person who submits the correction cannot approve it themselves",
+      "evidence_ids_json": "[\"ev_9bbea9378017\", \"ev_8b12a04193b7\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_14c46d759a1f",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Harbor mail should alert the manager immediately when low stock occurs",
+      "content": "Harbor mail should alert the manager immediately when low stock occurs",
+      "evidence_ids_json": "[\"ev_c02809852e23\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_0492fe015bf6",
+      "project_id": "proj_e42a80c4",
+      "category": "proposal",
+      "classification": "Proposal",
+      "title": "Proposal: Replace Postgres with MongoDB to move faster",
+      "content": "Now a proposal I suggest we replace Postgres with MongoDB to move faster The main issue Postgres",
+      "evidence_ids_json": "[\"ev_55c90d00f070\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_2c1acbbd812e",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Confirm Postgres SQL will remain",
+      "content": "Confirm Postgres SQL will remain",
+      "evidence_ids_json": "[\"ev_6f6f21e7c5bf\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_1f4e3a0bd92d",
+      "project_id": "proj_e42a80c4",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Decision: Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "content": "Final Recap for Harbor is Postgres SQL, React, Passed API, Shipping, Stay Blocked Until Recallation Passes",
+      "evidence_ids_json": "[\"ev_c1f5d015b85a\", \"ev_9d913d33f1cb\"]",
+      "status": "proposed"
+    },
+    {
+      "id": "cand_83de61a9f98d",
+      "project_id": "proj_e42a80c4",
+      "category": "conflict_signal",
+      "classification": "Proposal",
+      "title": "Hard rule regarding shipping blocking",
+      "content": "Hard rule regarding shipping blocking",
+      "evidence_ids_json": "[\"ev_7af2caabd5b2\"]",
+      "status": "candidate"
+    }
+  ],
+  "unknown": [
+    {
+      "id": "unk_6374b1585118",
+      "evidence_id": "ev_131f36d722f5",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_830a5942d40c",
+      "evidence_id": "ev_573898386c72",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_00476b3865b3",
+      "evidence_id": "ev_9bbea9378017",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_2c2ff10dd1c3",
+      "evidence_id": "ev_5040ec1cf723",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_764b307fc23b",
+      "evidence_id": "ev_c02809852e23",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_aabe0f002ba7",
+      "evidence_id": "ev_312662c86465",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_4503dcb7f93c",
+      "evidence_id": "ev_0020365432fb",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_54ece7a10488",
+      "evidence_id": "ev_e64c9b992a40",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_ed665c54a41e",
+      "evidence_id": "ev_23a1f82cd731",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_ed1a3c958703",
+      "evidence_id": "ev_57a2dc30e5b8",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_f96f59ba2e87",
+      "evidence_id": "ev_8b12a04193b7",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_2e59e53a3a53",
+      "evidence_id": "ev_55c90d00f070",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_4a6798ade334",
+      "evidence_id": "ev_abcef35f2337",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_816259c12492",
+      "evidence_id": "ev_60d40cd6f0f9",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_e8c1db2733c0",
+      "evidence_id": "ev_6f6f21e7c5bf",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_ffd783856825",
+      "evidence_id": "ev_d33d0b6b18c3",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_fda42d540e72",
+      "evidence_id": "ev_4d4620f214a3",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_e4c92ca1b8ad",
+      "evidence_id": "ev_c66d43d84003",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_c21b23a27c03",
+      "evidence_id": "ev_6fb403317f74",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_f95106ab643a",
+      "evidence_id": "ev_9f4dcde1bb3c",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_452398648af1",
+      "evidence_id": "ev_a2d3ba4cb4dc",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_6f90127de587",
+      "evidence_id": "ev_bde0af437acb",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_9c16d7752182",
+      "evidence_id": "ev_60c65edce449",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_7756b4ebac8d",
+      "evidence_id": "ev_74b6f04e3662",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_17dfc154b451",
+      "evidence_id": "ev_626b7b142d9c",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_0507bb18652d",
+      "evidence_id": "ev_f9e903de7bee",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_cbe0ab9d4f3f",
+      "evidence_id": "ev_bb75d097f4c2",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_610d3f185946",
+      "evidence_id": "ev_4aa53faec2ae",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_cca12ece6a36",
+      "evidence_id": "ev_5073d993390a",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_1ea59f05c32b",
+      "evidence_id": "ev_598d46ffca76",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_a06b563c6c6f",
+      "evidence_id": "ev_c9619932b298",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_d470be25be3a",
+      "evidence_id": "ev_7af2caabd5b2",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_88db3523ba9d",
+      "evidence_id": "ev_9d913d33f1cb",
+      "status": "assigned",
+      "assigned_project_id": "proj_e42a80c4"
+    },
+    {
+      "id": "unk_f8e67821b535",
+      "evidence_id": "ev_2d2f534f8085",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_1fceea6d4070",
+      "evidence_id": "ev_1efb07db927a",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_30aad833c021",
+      "evidence_id": "ev_ef8a1c7cb28b",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_3742ce37cc97",
+      "evidence_id": "ev_7e9ff572ab59",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_4a55940615eb",
+      "evidence_id": "ev_4982fa89088e",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_512a07130fe2",
+      "evidence_id": "ev_d7d6ad29d8bd",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_bf7e2690377e",
+      "evidence_id": "ev_9e3d2cc36a2c",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_ce9b6edc98ca",
+      "evidence_id": "ev_9da5edf3eca3",
+      "status": "pending",
+      "assigned_project_id": null
+    },
+    {
+      "id": "unk_d84aa49ebeb7",
+      "evidence_id": "ev_6e042ae7a6c1",
+      "status": "pending",
+      "assigned_project_id": null
+    }
+  ],
+  "states": [
+    {
+      "project_id": "proj_e42a80c4",
+      "current_version": 3,
+      "requirements_json": "[]",
+      "architecture_json": "[]",
+      "decisions_json": "[]",
+      "constraints_json": "[]",
+      "assumptions_json": "[]",
+      "open_questions_json": "[{\"source\": \"google_meet\", \"source_candidate_id\": \"cand_1c25cdb6e4d7\", \"evidence_ids\": [\"ev_6f6f21e7c5bf\"], \"created_at\": \"2026-10-18T15:44:44.411740+00:00\", \"id\": \"q_mem_7a67b5e6fd\", \"title\": \"Confirm Postgres SQL will remain\", \"content\": \"Confirm Postgres SQL will remain\"}]"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_d3908082",
+      "name": "Orion Water Demo"
+    },
+    {
+      "id": "proj_workspace_atlas",
+      "name": "Project Atlas"
+    },
+    {
+      "id": "proj_unknown_context",
+      "name": "Unknown Context"
+    },
+    {
+      "id": "proj_e42a80c4",
+      "name": "Harbor_inventory"
+    }
+  ],
+  "source_hashes": {
+    "entries": "4db2bcf375df41aa7f10bf217304bfe6e80034348a0bf7d5e39bbc1f09465a6d",
+    "evidence": "415d7905d3d8b59fca24206fab4174094005a60a9adb6d05ac5c0aa747598549"
+  }
+}
