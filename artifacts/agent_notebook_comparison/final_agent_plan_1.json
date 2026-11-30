@@ -1,0 +1,71 @@
+{
+  "title": "ClearDesk Ticketing Architecture & Workflow",
+  "canvas_strategy": "mixed",
+  "layout_direction": "horizontal",
+  "grouping_intent": [],
+  "nodes": [],
+  "relationships": [],
+  "groups": [],
+  "layout": null,
+  "emphasis": [],
+  "preserve": [],
+  "add": [],
+  "change": [],
+  "remove": [],
+  "notes_document": {
+    "title": "ClearDesk Ticketing Notes",
+    "subtitle": null,
+    "sections": [
+      {
+        "id": "sec_02",
+        "title": "Open Questions",
+        "blocks": [
+          {
+            "id": "blk_02",
+            "block_type": "text",
+            "text": "- Polling vs server‑sent events for ticket updates (ev_29bb4cd111ac)",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "ev_29bb4cd111ac"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 2,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      }
+    ],
+    "updated_label": null
+  },
+  "notes_sections": [],
+  "visualizations": [
+    {
+      "id": "vis_01",
+      "kind": "visual_notebook",
+      "title": "ClearDesk Ticketing Flow",
+      "purpose": "Illustrate UI, API, DB interactions, audit logging, and key decisions",
+      "value": null,
+      "elements": [],
+      "content": {
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 800\" font-family=\"Arial\" font-size=\"18\" fill=\"#000\"><!-- Background --> <rect width=\"1200\" height=\"800\" fill=\"#f9f9f9\"/><g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"><!-- React Ticket Page --> <rect id=\"node1\" x=\"50\" y=\"50\" width=\"250\" height=\"120\" rx=\"10\" ry=\"10\"/><text x=\"125\" y=\"110\" text-anchor=\"middle\" font-weight=\"bold\">React Ticket Page</text><text x=\"125\" y=\"140\" text-anchor=\"middle\" font-size=\"14\">UI for ticket list, retry, delete</text><text x=\"125\" y=\"170\" text-anchor=\"middle\" font-size=\"14\">Owner: SPEAKER_01</text><text x=\"125\" y=\"200\" text-anchor=\"middle\" font-size=\"14\">Deadline: 2026‑11‑03</text><text x=\"125\" y=\"230\" text-anchor=\"middle\" font-size=\"14\">Source: ev_d0bf51fb7c96</text></g><g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"><!-- FastAPI Ticket API --> <rect id=\"node2\" x=\"400\" y=\"50\" width=\"250\" height=\"120\" rx=\"10\" ry=\"10\"/><text x=\"525\" y=\"110\" text-anchor=\"middle\" font-weight=\"bold\">FastAPI Ticket API</text><text x=\"525\" y=\"140\" text-anchor=\"middle\" font-size=\"14\">HTTPS endpoint</text><text x=\"525\" y=\"170\" text-anchor=\"middle\" font-size=\"14\">Owner: SPEAKER_02</text><text x=\"525\" y=\"200\" text-anchor=\"middle\" font-size=\"14\">Deadline: 2026‑11‑02</text><text x=\"525\" y=\"230\" text-anchor=\"middle\" font-size=\"14\">Source: ev_934947f14501</text></g><g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"><!-- PostgreSQL --> <rect id=\"node3\" x=\"750\" y=\"50\" width=\"200\" height=\"120\" rx=\"10\" ry=\"10\"/><text x=\"850\" y=\"110\" text-anchor=\"middle\" font-weight=\"bold\">PostgreSQL</text><text x=\"850\" y=\"140\" text-anchor=\"middle\" font-size=\"14\">Ticket store</text><text x=\"850\" y=\"170\" text-anchor=\"middle\" font-size=\"14\">Source: ev_02eed4760d24</text></g><g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"><!-- Audit Log --> <rect id=\"node4\" x=\"400\" y=\"250\" width=\"250\" height=\"120\" rx=\"10\" ry=\"10\"/><text x=\"525\" y=\"310\" text-anchor=\"middle\" font-weight=\"bold\">Audit Log</text><text x=\"525\" y=\"340\" text-anchor=\"middle\" font-size=\"14\">Prev/Next status, actor</text><text x=\"525\" y=\"370\" text-anchor=\"middle\" font-size=\"14\">Source: ev_ada4f2c8a424</text></g><g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"><!-- Empty State --> <rect id=\"node5\" x=\"750\" y=\"250\" width=\"200\" height=\"120\" rx=\"10\" ry=\"10\"/><text x=\"850\" y=\"310\" text-anchor=\"middle\" font-weight=\"bold\">Empty State</text><text x=\"850\" y=\"340\" text-anchor=\"middle\" font-size=\"14\">No tickets</text><text x=\"850\" y=\"370\" text-anchor=\"middle\" font-size=\"14\">Source: ev_715be4d5dce4</text></g><g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"><!-- Delete Confirmation --> <rect id=\"node6\" x=\"50\" y=\"250\" width=\"250\" height=\"120\" rx=\"10\" ry=\"10\"/><text x=\"125\" y=\"310\" text-anchor=\"middle\" font-weight=\"bold\">Delete Confirmation</text><text x=\"125\" y=\"340\" text-anchor=\"middle\" font-size=\"14\">Explicit confirm</text><text x=\"125\" y=\"370\" text-anchor=\"middle\" font-size=\"14\">Source: ev_ada4f2c8a424</text></g><g id=\"edges\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#arrow)\"><!-- React to API --> <path d=\"M300,110 L400,110\"/><text x=\"250\" y=\"100\" font-size=\"14\">HTTPS call</text><!-- API to DB --> <path d=\"M650,110 L750,110\"/><text x=\"600\" y=\"100\" font-size=\"14\">SQL CRUD</text><!-- API to Audit --> <path d=\"M525,170 L525,250\"/><text x=\"525\" y=\"210\" font-size=\"14\">Log on update</text><!-- API to Empty State --> <path d=\"M650,110 L850,110\"/><text x=\"750\" y=\"100\" font-size=\"14\">Check ticket count</text><!-- API to Delete Confirmation --> <path d=\"M300,170 L300,250\"/><text x=\"250\" y=\"210\" font-size=\"14\">Trigger delete flow</text></g><defs><marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 Z\" fill=\"#000\"/></marker></defs></svg>",
+        "fallback_text": "React ticket page calls FastAPI ticket API over HTTPS. API writes to PostgreSQL and logs each update in an audit log that records previous status, new status, and actor. Empty state shown when no tickets exist. Ticket deletion requires explicit confirmation. All interactions are backed by evidence."
+      },
+      "evidence_ids": [
+        "ev_d0bf51fb7c96",
+        "ev_934947f14501",
+        "ev_02eed4760d24",
+        "ev_ada4f2c8a424",
+        "ev_715be4d5dce4"
+      ],
+      "support_type": "explicit"
+    }
+  ],
+  "notes": [],
+  "model": "groq/openai/gpt-oss-20b",
+  "prompt_version": "visual-plan-v3.1"
+}

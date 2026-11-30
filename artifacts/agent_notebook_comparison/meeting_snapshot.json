@@ -1,0 +1,712 @@
+{
+  "meeting_id": "mtg_4bf3a8dfa4dc",
+  "synced": false,
+  "reason": "cached",
+  "ai_status": "ai",
+  "evidence_changed": false,
+  "refresh_available": false,
+  "template_upgrade_available": false,
+  "artifact": {
+    "id": "art_447c00ce51e8",
+    "project_id": "meeting_canvas:mtg_4bf3a8dfa4dc",
+    "tenant_id": "default_tenant",
+    "name": "Meeting Notes · ClearDesk - Fixed sources architecture meeting",
+    "version": 7,
+    "elements": [
+      {
+        "id": "notes_page_952aa83dc436_0",
+        "type": "rectangle",
+        "x": 1100,
+        "y": 80,
+        "width": 560,
+        "height": 770,
+        "angle": 0,
+        "strokeColor": "#8a8a8a",
+        "backgroundColor": "#fffdf7",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_page",
+            "semantic_id": "project_notes",
+            "page": 1
+          }
+        }
+      },
+      {
+        "id": "lbl_notes_hdr_952aa83dc436",
+        "type": "text",
+        "x": 1124,
+        "y": 104,
+        "width": 512,
+        "height": 52,
+        "text": "ClearDesk – Fixed Sources Architecture\nMeeting",
+        "originalText": "ClearDesk – Fixed Sources Architecture\nMeeting",
+        "fontSize": 19,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 18,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "project_notes_title",
+            "semantic_id": "project_notes"
+          }
+        }
+      },
+      {
+        "id": "note_section_60313407bdc2_header",
+        "type": "text",
+        "x": 1124,
+        "y": 160,
+        "width": 512,
+        "height": 20,
+        "text": "Decisions",
+        "originalText": "Decisions",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "sec_decisions",
+            "section_order": 1,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_60313407bdc2_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 156,
+        "width": 536,
+        "height": 146,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#edf8f0",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "sec_decisions",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_c2364337601a_text",
+        "type": "text",
+        "x": 1128,
+        "y": 192,
+        "width": 504,
+        "height": 42,
+        "text": "React ticket page calls FastAPI ticket API over HTTPS –\ndatabase access only via backend",
+        "originalText": "React ticket page calls FastAPI ticket API over HTTPS –\ndatabase access only via backend",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "blk_dec_1",
+            "block_type": "bullet",
+            "section_id": "sec_decisions",
+            "block_items": [],
+            "block_text": "React ticket page calls FastAPI ticket API over HTTPS – database access only via backend",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_aeabc232acb9"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_70b25fd473d9_text",
+        "type": "text",
+        "x": 1128,
+        "y": 246,
+        "width": 504,
+        "height": 42,
+        "text": "Reject spreadsheet replacement – PostgreSQL remains approved\nticket store",
+        "originalText": "Reject spreadsheet replacement – PostgreSQL remains approved\nticket store",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "blk_dec_2",
+            "block_type": "bullet",
+            "section_id": "sec_decisions",
+            "block_items": [],
+            "block_text": "Reject spreadsheet replacement – PostgreSQL remains approved ticket store",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_881ef8127ea8"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_3056c8ae3a3d_header",
+        "type": "text",
+        "x": 1124,
+        "y": 326,
+        "width": 512,
+        "height": 20,
+        "text": "Requirements",
+        "originalText": "Requirements",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "sec_requirements",
+            "section_order": 2,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_3056c8ae3a3d_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 322,
+        "width": 536,
+        "height": 138,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "sec_requirements",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_75388a16e59a_text",
+        "type": "text",
+        "x": 1128,
+        "y": 358,
+        "width": 504,
+        "height": 42,
+        "text": "Sign‑in and backend workspace membership check required before\nany ticket update – browser guard insufficient",
+        "originalText": "Sign‑in and backend workspace membership check required before\nany ticket update – browser guard insufficient",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "blk_req_1",
+            "block_type": "bullet",
+            "section_id": "sec_requirements",
+            "block_items": [],
+            "block_text": "Sign‑in and backend workspace membership check required before any ticket update – browser guard insufficient",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_60bb94ac280b"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_af4a6cf0a088_text",
+        "type": "text",
+        "x": 1128,
+        "y": 412,
+        "width": 504,
+        "height": 34,
+        "text": "Ticket deletion requires explicit confirmation",
+        "originalText": "Ticket deletion requires explicit confirmation",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "blk_req_2",
+            "block_type": "bullet",
+            "section_id": "sec_requirements",
+            "block_items": [],
+            "block_text": "Ticket deletion requires explicit confirmation",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_1fe1dfe904e6"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_7d120bfa4555_header",
+        "type": "text",
+        "x": 1124,
+        "y": 484,
+        "width": 512,
+        "height": 20,
+        "text": "Action Items",
+        "originalText": "Action Items",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "sec_actions",
+            "section_order": 3,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_7d120bfa4555_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 480,
+        "width": 536,
+        "height": 146,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "sec_actions",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_143e7c884ab0_text",
+        "type": "text",
+        "x": 1128,
+        "y": 516,
+        "width": 504,
+        "height": 42,
+        "text": "Implement ClearDesk ticket API and authorization checks – due\n2026‑11‑02 – SPEAKER_02",
+        "originalText": "Implement ClearDesk ticket API and authorization checks – due\n2026‑11‑02 – SPEAKER_02",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "blk_act_1",
+            "block_type": "bullet",
+            "section_id": "sec_actions",
+            "block_items": [],
+            "block_text": "Implement ClearDesk ticket API and authorization checks – due 2026‑11‑02 – SPEAKER_02",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_2965e538bcd3"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_c7a2538789d4_text",
+        "type": "text",
+        "x": 1128,
+        "y": 570,
+        "width": 504,
+        "height": 42,
+        "text": "Implement React ticket list, loading state and retry button –\ndue 2026‑11‑03 – SPEAKER_01",
+        "originalText": "Implement React ticket list, loading state and retry button –\ndue 2026‑11‑03 – SPEAKER_01",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "blk_act_2",
+            "block_type": "bullet",
+            "section_id": "sec_actions",
+            "block_items": [],
+            "block_text": "Implement React ticket list, loading state and retry button – due 2026‑11‑03 – SPEAKER_01",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_e761fbd4cf4c"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_2459a36c8a1c_header",
+        "type": "text",
+        "x": 1124,
+        "y": 650,
+        "width": 512,
+        "height": 20,
+        "text": "Open Questions",
+        "originalText": "Open Questions",
+        "fontSize": 16,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.2,
+        "baseline": 13,
+        "autoResize": false,
+        "strokeColor": "#1f4d40",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_header",
+            "section_id": "sec_questions",
+            "section_order": 4,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_section_2459a36c8a1c_body",
+        "type": "rectangle",
+        "x": 1112,
+        "y": 646,
+        "width": 536,
+        "height": 92,
+        "angle": 0,
+        "strokeColor": "#e2e6e1",
+        "backgroundColor": "#fbfdfb",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "roundness": {
+          "type": 3
+        },
+        "boundElements": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_section_body",
+            "section_id": "sec_questions",
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "note_block_526514f10357_text",
+        "type": "text",
+        "x": 1128,
+        "y": 682,
+        "width": 504,
+        "height": 42,
+        "text": "Should ticket updates use polling or server‑sent events? – no\ndecision yet",
+        "originalText": "Should ticket updates use polling or server‑sent events? – no\ndecision yet",
+        "fontSize": 12,
+        "fontFamily": 1,
+        "textAlign": "left",
+        "verticalAlign": "top",
+        "lineHeight": 1.4,
+        "baseline": 12,
+        "autoResize": false,
+        "strokeColor": "#202522",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "angle": 0,
+        "groupIds": [],
+        "isDeleted": false,
+        "customData": {
+          "visual": {
+            "type": "note_block",
+            "block_id": "blk_q_1",
+            "block_type": "bullet",
+            "section_id": "sec_questions",
+            "block_items": [],
+            "block_text": "Should ticket updates use polling or server‑sent events? – no decision yet",
+            "block_rows": [],
+            "tone": null,
+            "evidence_ids": [
+              "tent_1fe1dfe904e6"
+            ],
+            "support_type": "explicit"
+          }
+        }
+      },
+      {
+        "id": "visual_22725e1640b3_image",
+        "type": "image",
+        "x": 80,
+        "y": 200,
+        "width": 900,
+        "height": 675.0,
+        "fileId": "0e2187e2702b7395edaf216d562fcab9",
+        "status": "saved",
+        "scale": [
+          1,
+          1
+        ],
+        "crop": null,
+        "angle": 0,
+        "groupIds": [],
+        "strokeColor": "transparent",
+        "backgroundColor": "transparent",
+        "fillStyle": "solid",
+        "strokeWidth": 1,
+        "roughness": 0,
+        "opacity": 100,
+        "isDeleted": false,
+        "customData": {
+          "diagramAsset": {
+            "id": "0e2187e2702b7395edaf216d562fcab9",
+            "mimeType": "image/svg+xml",
+            "dataURL": "data:image/svg+xml;base64,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMC4wIDAuMCA4MDAuMCA2MDAuMCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE4IiBmaWxsPSIjMDAwIiB3aWR0aD0iODAwLjAiIGhlaWdodD0iNjAwLjAiPiA8bnMwOnJlY3QgeD0iNTAiIHk9IjUwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjEyMCIgcng9IjEwIiByeT0iMTAiIGZpbGw9IiNlMGY3ZmEiIHN0cm9rZT0iIzAwNjA2NCIgc3Ryb2tlLXdpZHRoPSIyIiAvPjxuczA6dGV4dCB4PSI2MCIgeT0iOTAiIGZvbnQtc2l6ZT0iMTYiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+PG5zMDp0c3BhbiBzdHJva2U9Im5vbmUiPlJlYWN0IFRpY2tldCBQYWdlPC9uczA6dHNwYW4+PC9uczA6dGV4dD48bnMwOnRleHQgeD0iNjAiIHk9IjExNSIgZm9udC1zaXplPSIxMiIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj48bnMwOnRzcGFuIHN0cm9rZT0ibm9uZSI+T3duZXI6IFNQRUFLRVJfMDE8L25zMDp0c3Bhbj48L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI2MCIgeT0iMTMwIiBmb250LXNpemU9IjEyIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPjxuczA6dHNwYW4gc3Ryb2tlPSJub25lIj5EdWU6IDIwMjbigJExMeKAkTAzPC9uczA6dHNwYW4+PC9uczA6dGV4dD48bnMwOnRleHQgeD0iNjAiIHk9IjE0NSIgZm9udC1zaXplPSIxMiIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj48bnMwOnRzcGFuIHN0cm9rZT0ibm9uZSI+RXZpZGVuY2U6IHRlbnRfZTc2MWZiZDRjZjRjPC9uczA6dHNwYW4+PC9uczA6dGV4dD4gPG5zMDpyZWN0IHg9IjMwMCIgeT0iNTAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgZmlsbD0iI2ZmZjNlMCIgc3Ryb2tlPSIjZTY1MTAwIiBzdHJva2Utd2lkdGg9IjIiIC8+PG5zMDp0ZXh0IHg9IjMxMCIgeT0iOTAiIGZvbnQtc2l6ZT0iMTYiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+PG5zMDp0c3BhbiBzdHJva2U9Im5vbmUiPkZhc3RBUEkgVGlja2V0IEFQSTwvbnMwOnRzcGFuPjwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjMxMCIgeT0iMTE1IiBmb250LXNpemU9IjEyIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPjxuczA6dHNwYW4gc3Ryb2tlPSJub25lIj5IVFRQUzwvbnMwOnRzcGFuPjwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjMxMCIgeT0iMTMwIiBmb250LXNpemU9IjEyIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPjxuczA6dHNwYW4gc3Ryb2tlPSJub25lIj5FdmlkZW5jZTogdGVudF9hZWFiYzIzMmFjYjk8L25zMDp0c3Bhbj48L25zMDp0ZXh0PiA8bnMwOnJlY3QgeD0iNTUwIiB5PSI1MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMjAiIHJ4PSIxMCIgcnk9IjEwIiBmaWxsPSIjZThmNWU5IiBzdHJva2U9IiMxYjVlMjAiIHN0cm9rZS13aWR0aD0iMiIgLz48bnMwOnRleHQgeD0iNTYwIiB5PSI5MCIgZm9udC1zaXplPSIxNiIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj48bnMwOnRzcGFuIHN0cm9rZT0ibm9uZSI+UG9zdGdyZVNRTCBUaWNrZXQgU3RvcmU8L25zMDp0c3Bhbj48L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI1NjAiIHk9IjExNSIgZm9udC1zaXplPSIxMiIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj48bnMwOnRzcGFuIHN0cm9rZT0ibm9uZSI+RXZpZGVuY2U6IHRlbnRfODgxZWY4MTI3ZWE4PC9uczA6dHNwYW4+PC9uczA6dGV4dD4gPG5zMDpyZWN0IHg9IjMwMCIgeT0iMjUwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjgwIiByeD0iMTAiIHJ5PSIxMCIgZmlsbD0iI2YzZTVmNSIgc3Ryb2tlPSIjNmExYjlhIiBzdHJva2Utd2lkdGg9IjIiIC8+PG5zMDp0ZXh0IHg9IjMxMCIgeT0iMjgwIiBmb250LXNpemU9IjE2IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPjxuczA6dHNwYW4gc3Ryb2tlPSJub25lIj5CYWNrZW5kIEF1dGggJmFtcDsgTWVtYmVyc2hpcCBDaGVjazwvbnMwOnRzcGFuPjwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjMxMCIgeT0iMzA1IiBmb250LXNpemU9IjEyIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPjxuczA6dHNwYW4gc3Ryb2tlPSJub25lIj5FdmlkZW5jZTogdGVudF82MGJiOTRhYzI4MGI8L25zMDp0c3Bhbj48L25zMDp0ZXh0PiA8bnMwOmxpbmUgeDE9IjI1MCIgeTE9IjExMCIgeDI9IjMwMCIgeTI9IjExMCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIiAvPjxuczA6bGluZSB4MT0iNTAwIiB5MT0iMTEwIiB4Mj0iNTUwIiB5Mj0iMTEwIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiIC8+PG5zMDpsaW5lIHgxPSI0MDAiIHkxPSIxNzAiIHgyPSI0MDAiIHkyPSIyNTAiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIgLz48bnMwOmRlZnM+PG5zMDptYXJrZXIgaWQ9ImFycm93IiBtYXJrZXJXaWR0aD0iMTAiIG1hcmtlckhlaWdodD0iNyIgcmVmWD0iMTAiIHJlZlk9IjMuNSIgb3JpZW50PSJhdXRvIj48bnMwOnBvbHlnb24gcG9pbnRzPSIwIDAsIDEwIDMuNSwgMCA3IiBmaWxsPSIjMDAwIiAvPjwvbnMwOm1hcmtlcj48L25zMDpkZWZzPjwvbnMwOnN2Zz4=",
+            "created": 1
+          },
+          "visual": {
+            "type": "agent_visual_notebook",
+            "visualization_id": "viz_1",
+            "evidence_ids": [
+              "tent_aeabc232acb9",
+              "tent_881ef8127ea8",
+              "tent_60bb94ac280b"
+            ],
+            "support_type": "explicit",
+            "summary": "Illustrate approved components and data flow",
+            "svg_source": "<ns0:svg xmlns:ns0=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 800.0 600.0\" font-family=\"Arial\" font-size=\"18\" fill=\"#000\" width=\"800.0\" height=\"600.0\"> <ns0:rect x=\"50\" y=\"50\" width=\"200\" height=\"120\" rx=\"10\" ry=\"10\" fill=\"#e0f7fa\" stroke=\"#006064\" stroke-width=\"2\" /><ns0:text x=\"60\" y=\"90\" font-size=\"16\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">React Ticket Page</ns0:tspan></ns0:text><ns0:text x=\"60\" y=\"115\" font-size=\"12\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">Owner: SPEAKER_01</ns0:tspan></ns0:text><ns0:text x=\"60\" y=\"130\" font-size=\"12\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">Due: 2026‑11‑03</ns0:tspan></ns0:text><ns0:text x=\"60\" y=\"145\" font-size=\"12\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">Evidence: tent_e761fbd4cf4c</ns0:tspan></ns0:text> <ns0:rect x=\"300\" y=\"50\" width=\"200\" height=\"120\" rx=\"10\" ry=\"10\" fill=\"#fff3e0\" stroke=\"#e65100\" stroke-width=\"2\" /><ns0:text x=\"310\" y=\"90\" font-size=\"16\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">FastAPI Ticket API</ns0:tspan></ns0:text><ns0:text x=\"310\" y=\"115\" font-size=\"12\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">HTTPS</ns0:tspan></ns0:text><ns0:text x=\"310\" y=\"130\" font-size=\"12\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">Evidence: tent_aeabc232acb9</ns0:tspan></ns0:text> <ns0:rect x=\"550\" y=\"50\" width=\"200\" height=\"120\" rx=\"10\" ry=\"10\" fill=\"#e8f5e9\" stroke=\"#1b5e20\" stroke-width=\"2\" /><ns0:text x=\"560\" y=\"90\" font-size=\"16\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">PostgreSQL Ticket Store</ns0:tspan></ns0:text><ns0:text x=\"560\" y=\"115\" font-size=\"12\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">Evidence: tent_881ef8127ea8</ns0:tspan></ns0:text> <ns0:rect x=\"300\" y=\"250\" width=\"200\" height=\"80\" rx=\"10\" ry=\"10\" fill=\"#f3e5f5\" stroke=\"#6a1b9a\" stroke-width=\"2\" /><ns0:text x=\"310\" y=\"280\" font-size=\"16\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">Backend Auth &amp; Membership Check</ns0:tspan></ns0:text><ns0:text x=\"310\" y=\"305\" font-size=\"12\" stroke=\"none\" fill=\"#17212b\"><ns0:tspan stroke=\"none\">Evidence: tent_60bb94ac280b</ns0:tspan></ns0:text> <ns0:line x1=\"250\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#arrow)\" /><ns0:line x1=\"500\" y1=\"110\" x2=\"550\" y2=\"110\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#arrow)\" /><ns0:line x1=\"400\" y1=\"170\" x2=\"400\" y2=\"250\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#arrow)\" /><ns0:defs><ns0:marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"7\" refX=\"10\" refY=\"3.5\" orient=\"auto\"><ns0:polygon points=\"0 0, 10 3.5, 0 7\" fill=\"#000\" /></ns0:marker></ns0:defs></ns0:svg>"
+          }
+        }
+      }
+    ],
+    "app_state": {
+      "theme": "light",
+      "viewBackgroundColor": "#ffffff",
+      "meeting_canvas": {
+        "meeting_id": "mtg_4bf3a8dfa4dc",
+        "notes_structure_version": "meeting-notes-v3",
+        "ai_status": "ai",
+        "plan_fingerprint": "cd2d62bc8667b4e21c78fd3b52074f2fc93a257ef6f55de82a7a89d9fe4b3d5b",
+        "evidence_ids": [
+          "ev_71b437b536b2",
+          "ev_b5bb5a9ea753",
+          "ev_87051673f7aa",
+          "ev_a73ff742ade1",
+          "ev_02eed4760d24",
+          "ev_934947f14501",
+          "ev_d0bf51fb7c96",
+          "ev_29bb4cd111ac"
+        ],
+        "transcript_entry_count": 8,
+        "discussion_snippet_count": 8,
+        "context_scope": "complete_meeting_discussion",
+        "project_filtering": false,
+        "discussion_filter": {
+          "kept": 8,
+          "dropped_noise": 0,
+          "total": 8
+        },
+        "batches": 1,
+        "batches_ai": 1,
+        "notes_language": "en",
+        "translation_pending_count": 0,
+        "non_english_fields_withheld": 0,
+        "verification": {
+          "checked": 11,
+          "verified": 11,
+          "unverified": [],
+          "unverified_total": 0,
+          "version": 3
+        },
+        "selected_generated_revision": "vrev_f07ed1d53e40"
+      }
+    },
+    "extracted_nodes": [],
+    "created_at": "2026-10-27T09:29:51.349988",
+    "updated_at": "2026-10-27T09:57:06.019164"
+  }
+}

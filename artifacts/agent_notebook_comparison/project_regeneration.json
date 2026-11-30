@@ -1,0 +1,17 @@
+{
+  "project_id": "proj_4b738d72",
+  "synced": true,
+  "reason": "reconciled",
+  "revision_id": "vrev_2a8e4d91b08d",
+  "revision_number": 5,
+  "ai_status": "ai",
+  "representation": "mixed",
+  "diagram": false,
+  "state_version": 3,
+  "verification": {
+    "checked": 6,
+    "verified": 6,
+    "unverified": [],
+    "unverified_total": 0
+  }
+}

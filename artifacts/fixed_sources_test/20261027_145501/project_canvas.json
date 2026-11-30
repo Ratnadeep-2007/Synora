@@ -1,0 +1,199 @@
+{
+  "id": "art_ef7bfb993768",
+  "project_id": "proj_ceca58cc",
+  "tenant_id": "default_tenant",
+  "name": "ClearDesk - Fixed Sources Test Living Architecture Canvas",
+  "version": 2,
+  "elements": [
+    {
+      "id": "visual_d86dcbfdff2a_frame",
+      "type": "rectangle",
+      "x": 80,
+      "y": 200,
+      "width": 900,
+      "height": 220,
+      "angle": 0,
+      "strokeColor": "#a0aaa4",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "freeform_visual_frame",
+          "visualization_id": "viz_01",
+          "kind": "visual_notebook",
+          "evidence_ids": [
+            "ev_baef898df678",
+            "ev_261f5cf71894",
+            "ev_e165daa226d6",
+            "ev_0e23620a04be"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_ceca58cc",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "visual_d86dcbfdff2a_title",
+      "type": "text",
+      "x": 98,
+      "y": 214,
+      "width": 864,
+      "height": 22,
+      "text": "ClearDesk Ticket Flow & Requirements",
+      "originalText": "ClearDesk Ticket Flow & Requirements",
+      "fontSize": 13,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 12,
+      "autoResize": false,
+      "strokeColor": "#34433c",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {}
+    },
+    {
+      "id": "visual_d86dcbfdff2a_9f310ba1e4",
+      "type": "rectangle",
+      "x": 80,
+      "y": 242,
+      "width": 320,
+      "height": 130.0,
+      "angle": 0,
+      "strokeColor": "#4b5a53",
+      "backgroundColor": "#f7f9f6",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "visual_d86dcbfdff2a_9f310ba1e4_label"
+        }
+      ],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "freeform_visual_primitive",
+          "visualization_id": "viz_01",
+          "primitive_id": "viz_01_summary",
+          "kind": "visual_notebook",
+          "evidence_ids": [
+            "ev_baef898df678",
+            "ev_261f5cf71894",
+            "ev_e165daa226d6",
+            "ev_0e23620a04be"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_ceca58cc",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "visual_d86dcbfdff2a_9f310ba1e4_label",
+      "type": "text",
+      "x": 92,
+      "y": 254,
+      "width": 296,
+      "height": 113,
+      "text": "ClearDesk Ticket Flow & Requirements\nShow ticket lifecycle, audit logging,\nretry, empty state, membership\nvalidation and deletion confirmation\nShow ticket lifecycle, audit logging,\nretry, empty state, membership\nvalidation and deletion confirmation",
+      "originalText": "ClearDesk Ticket Flow & Requirements\nShow ticket lifecycle, audit logging,\nretry, empty state, membership\nvalidation and deletion confirmation\nShow ticket lifecycle, audit logging,\nretry, empty state, membership\nvalidation and deletion confirmation",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "lineHeight": 1.3,
+      "baseline": 11,
+      "autoResize": false,
+      "strokeColor": "#23302a",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "freeform_visual_label",
+          "visualization_id": "viz_01",
+          "primitive_id": "viz_01_summary",
+          "evidence_ids": [
+            "ev_baef898df678",
+            "ev_261f5cf71894",
+            "ev_e165daa226d6",
+            "ev_0e23620a04be"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_ceca58cc",
+          "record_status": "source"
+        }
+      }
+    }
+  ],
+  "app_state": {
+    "living_canvas": {
+      "ai_status": "ai",
+      "representation": "diagram",
+      "diagram_created": false,
+      "plan_fingerprint": "e4fb64a698a64db7e750e2992a1b155080b463a8f7fd11be286380672325633a",
+      "input_fingerprint": "e33453041e17c560f0d6f749eb4e9a111dc9194b4782196ea330e44d2540e89d",
+      "memory_version": 3,
+      "evidence_ids": [
+        "ev_23b6f4a292c5",
+        "ev_eb909ce8e192",
+        "ev_5969e9f6296f",
+        "ev_96b5305f2538",
+        "ev_32bc04f3911b",
+        "ev_96562f35e121",
+        "ev_d0d21677016d",
+        "ev_baef898df678",
+        "ev_2b75d9fd20c8",
+        "ev_6751c82b53e1",
+        "ev_1cdda3ba6dfa",
+        "ev_64429f869462",
+        "ev_e165daa226d6",
+        "ev_0e23620a04be",
+        "ev_261f5cf71894",
+        "ev_46bb205c730f"
+      ],
+      "notes_sections": 0,
+      "visualizations": 1,
+      "verification": {
+        "checked": 2,
+        "verified": 2,
+        "unverified": [],
+        "unverified_total": 0
+      }
+    }
+  },
+  "extracted_nodes": [],
+  "created_at": "2026-10-27T09:25:20.001135",
+  "updated_at": "2026-10-27T09:25:44.840363"
+}

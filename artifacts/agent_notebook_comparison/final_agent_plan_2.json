@@ -1,0 +1,431 @@
+{
+  "title": "ClearDesk - Fixed sources architecture meeting",
+  "canvas_strategy": "text",
+  "layout_direction": "horizontal",
+  "grouping_intent": [],
+  "nodes": [],
+  "relationships": [],
+  "groups": [],
+  "layout": null,
+  "emphasis": [],
+  "preserve": [],
+  "add": [],
+  "change": [],
+  "remove": [],
+  "notes_document": {
+    "title": "ClearDesk - Fixed sources architecture meeting",
+    "subtitle": "Meeting notes · memory proposals require separate approval",
+    "sections": [
+      {
+        "id": "meeting_header",
+        "title": "Meeting",
+        "blocks": [
+          {
+            "id": "meeting_metadata",
+            "block_type": "key_value",
+            "text": "",
+            "items": [],
+            "rows": [
+              [
+                "Title",
+                "ClearDesk - Fixed sources architecture meeting"
+              ],
+              [
+                "Date / time",
+                "2026-10-27T09:29:47.095796"
+              ],
+              [
+                "Speakers",
+                "SPEAKER_00, SPEAKER_01, SPEAKER_02"
+              ],
+              [
+                "Observed duration",
+                "0 min 0 sec"
+              ]
+            ],
+            "title": null,
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 0,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_1",
+        "title": "Summary",
+        "blocks": [
+          {
+            "id": "meeting_empty_1",
+            "block_type": "paragraph",
+            "text": "Structured summary unavailable; review the discussion details.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [],
+            "support_type": "status"
+          }
+        ],
+        "order": 1,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_2",
+        "title": "Decisions",
+        "blocks": [
+          {
+            "id": "meeting_claim_5df783ac93f04786",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "ClearDesk - Fixed Sources Test — For ClearDesk, we agreed that the React ticket page calls the FastAPI ticket API over HTTPS. FastAPI reads and writes tickets in PostgreSQL. The browser must not connect to the database directly."
+            ],
+            "rows": [],
+            "title": "ClearDesk - Fixed Sources Test",
+            "level": 2,
+            "tone": "success",
+            "evidence_ids": [
+              "tent_aeabc232acb9"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 2,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_3",
+        "title": "Next steps",
+        "blocks": [
+          {
+            "id": "meeting_claim_868c8a4ef3f778a9",
+            "block_type": "checklist",
+            "text": "",
+            "items": [
+              "ClearDesk - Fixed Sources Test — I, SPEAKER_02, will implement the ClearDesk ticket API and authorization checks by November 2, 2026. — Due: November 2, 2026"
+            ],
+            "rows": [],
+            "title": "ClearDesk - Fixed Sources Test",
+            "level": 2,
+            "tone": "warning",
+            "evidence_ids": [
+              "tent_2965e538bcd3"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_f2095d615b9d186d",
+            "block_type": "checklist",
+            "text": "",
+            "items": [
+              "ClearDesk - Fixed Sources Test — I, SPEAKER_01, will implement the React ticket list, loading state and retry button by November 3, 2026. — Due: November 3, 2026"
+            ],
+            "rows": [],
+            "title": "ClearDesk - Fixed Sources Test",
+            "level": 2,
+            "tone": "warning",
+            "evidence_ids": [
+              "tent_e761fbd4cf4c"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 3,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_4",
+        "title": "Topics discussed",
+        "blocks": [
+          {
+            "id": "meeting_topic_4_0",
+            "block_type": "heading",
+            "text": "ClearDesk - Fixed Sources Test",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_60bb94ac280b",
+              "tent_1fe1dfe904e6"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_58b08721b4087380",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "ClearDesk requires sign-in and a backend workspace membership check before any ticket update. A route guard in the browser is not sufficient. (01:10)"
+            ],
+            "rows": [],
+            "title": "ClearDesk - Fixed Sources Test",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_60bb94ac280b"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_9042da9fed79bbc7",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "A user may delete a ticket only after explicit confirmation. (04:05)"
+            ],
+            "rows": [],
+            "title": "ClearDesk - Fixed Sources Test",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_1fe1dfe904e6"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 4,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_5",
+        "title": "Discussed and rejected",
+        "blocks": [
+          {
+            "id": "meeting_claim_cd5c387c51c6717a",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "ClearDesk - Fixed Sources Test — We reject the spreadsheet replacement for ClearDesk. PostgreSQL remains the approved ticket store for this release. (02:20)"
+            ],
+            "rows": [],
+            "title": "ClearDesk - Fixed Sources Test",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_881ef8127ea8"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 5,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_6",
+        "title": "Open questions",
+        "blocks": [
+          {
+            "id": "meeting_claim_a29b73cf3dd9b516",
+            "block_type": "bullets",
+            "text": "",
+            "items": [
+              "ClearDesk - Fixed Sources Test — ClearDesk has one unresolved question: should ticket updates use polling or server‑sent events? Neither option is approved yet."
+            ],
+            "rows": [],
+            "title": "ClearDesk - Fixed Sources Test",
+            "level": 2,
+            "tone": "info",
+            "evidence_ids": [
+              "tent_1fe1dfe904e6"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 6,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_section_7",
+        "title": "Details",
+        "blocks": [
+          {
+            "id": "meeting_topic_7_0",
+            "block_type": "heading",
+            "text": "Additional discussion · source excerpts",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_1eaaaed22dd3",
+              "tent_0a112ba88dec"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_3b8d1d7a31273e2a",
+            "block_type": "paragraph",
+            "text": "ClearDesk Service Portal manages support tickets, ticket status and the audit history. (00:00)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_1eaaaed22dd3"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_claim_27f8e2b85ee04b08",
+            "block_type": "paragraph",
+            "text": "I propose using a spreadsheet instead of PostgreSQL for ClearDesk ticket storage. (01:45)",
+            "items": [],
+            "rows": [],
+            "title": "Additional discussion · source excerpts",
+            "level": 2,
+            "tone": null,
+            "evidence_ids": [
+              "tent_0a112ba88dec"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 7,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "meeting_transcript_appendix",
+        "title": "Transcript appendix · source excerpts",
+        "blocks": [
+          {
+            "id": "meeting_source_tent_1eaaaed22dd3",
+            "block_type": "paragraph",
+            "text": "(00:00) ClearDesk Service Portal manages support tickets, ticket status and the audit history.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_1eaaaed22dd3"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_aeabc232acb9",
+            "block_type": "paragraph",
+            "text": "(00:35) For ClearDesk, we agreed that the React ticket page calls the FastAPI ticket API over HTTPS. FastAPI reads and writes tickets in PostgreSQL. The browser must not connect to the database directly.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_aeabc232acb9"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_60bb94ac280b",
+            "block_type": "paragraph",
+            "text": "(01:10) ClearDesk requires sign-in and a backend workspace membership check before any ticket update. A route guard in the browser is not sufficient.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_60bb94ac280b"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_0a112ba88dec",
+            "block_type": "paragraph",
+            "text": "(01:45) I propose using a spreadsheet instead of PostgreSQL for ClearDesk ticket storage.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_0a112ba88dec"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_881ef8127ea8",
+            "block_type": "paragraph",
+            "text": "(02:20) We reject the spreadsheet replacement for ClearDesk. PostgreSQL remains the approved ticket store for this release.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_881ef8127ea8"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_2965e538bcd3",
+            "block_type": "paragraph",
+            "text": "(02:55) I, SPEAKER_02, will implement the ClearDesk ticket API and authorization checks by November 2, 2026.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_2965e538bcd3"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_e761fbd4cf4c",
+            "block_type": "paragraph",
+            "text": "(03:30) I, SPEAKER_01, will implement the React ticket list, loading state and retry button by November 3, 2026.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_e761fbd4cf4c"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "meeting_source_tent_1fe1dfe904e6",
+            "block_type": "paragraph",
+            "text": "(04:05) ClearDesk has one unresolved question: should ticket updates use polling or server-sent events? Neither option is approved yet. A user may delete a ticket only after explicit confirmation.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 2,
+            "tone": "muted",
+            "evidence_ids": [
+              "tent_1fe1dfe904e6"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 9,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      }
+    ],
+    "updated_label": null
+  },
+  "notes_sections": [],
+  "visualizations": [],
+  "notes": [],
+  "model": "deterministic",
+  "prompt_version": "meeting-notes-v3"
+}

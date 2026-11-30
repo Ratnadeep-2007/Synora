@@ -1,0 +1,287 @@
+{
+  "title": "ClearDesk – Fixed Sources Architecture Meeting",
+  "canvas_strategy": "mixed",
+  "layout_direction": "vertical",
+  "grouping_intent": [
+    "Decisions",
+    "Requirements",
+    "Action Items",
+    "Open Questions"
+  ],
+  "nodes": [
+    {
+      "id": "node_decision_https",
+      "label": "React Ticket Page calls FastAPI Ticket API over HTTPS",
+      "node_type": "decision",
+      "group": "Decisions",
+      "emphasis": "bold",
+      "annotations": [],
+      "evidence_ids": [
+        "ev_95bdccb97b8e"
+      ],
+      "support_type": "explicit"
+    },
+    {
+      "id": "node_decision_pg",
+      "label": "PostgreSQL remains approved ticket store",
+      "node_type": "decision",
+      "group": "Decisions",
+      "emphasis": "bold",
+      "annotations": [],
+      "evidence_ids": [
+        "ev_fcc58b096ab8"
+      ],
+      "support_type": "explicit"
+    },
+    {
+      "id": "node_req_auth",
+      "label": "Sign‑in & backend workspace membership check required before any ticket update",
+      "node_type": "requirement",
+      "group": "Requirements",
+      "emphasis": "bold",
+      "annotations": [],
+      "evidence_ids": [
+        "ev_1c0ee4ad2c08"
+      ],
+      "support_type": "explicit"
+    },
+    {
+      "id": "node_action_api",
+      "label": "Implement ClearDesk ticket API & auth checks – SPEAKER_02 – due Nov 2 2026",
+      "node_type": "action",
+      "group": "Action Items",
+      "emphasis": "bold",
+      "annotations": [],
+      "evidence_ids": [
+        "ev_6712703b7b25"
+      ],
+      "support_type": "explicit"
+    },
+    {
+      "id": "node_action_ui",
+      "label": "Implement React ticket list, loading state & retry button – SPEAKER_01 – due Nov 3 2026",
+      "node_type": "action",
+      "group": "Action Items",
+      "emphasis": "bold",
+      "annotations": [],
+      "evidence_ids": [
+        "ev_bf280a535ad2"
+      ],
+      "support_type": "explicit"
+    },
+    {
+      "id": "node_question_update",
+      "label": "Unresolved: polling vs server‑sent events for ticket updates",
+      "node_type": "question",
+      "group": "Open Questions",
+      "emphasis": "italic",
+      "annotations": [],
+      "evidence_ids": [
+        "ev_50ddbb36de4c"
+      ],
+      "support_type": "explicit"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "node_decision_https",
+      "target": "node_decision_pg",
+      "label": "uses",
+      "style": "solid",
+      "evidence_ids": [
+        "ev_95bdccb97b8e"
+      ],
+      "support_type": "explicit"
+    },
+    {
+      "source": "node_decision_https",
+      "target": "node_req_auth",
+      "label": "requires auth",
+      "style": "dashed",
+      "evidence_ids": [
+        "ev_1c0ee4ad2c08"
+      ],
+      "support_type": "explicit"
+    },
+    {
+      "source": "node_action_api",
+      "target": "node_decision_pg",
+      "label": "writes to",
+      "style": "solid",
+      "evidence_ids": [
+        "ev_6712703b7b25"
+      ],
+      "support_type": "explicit"
+    },
+    {
+      "source": "node_action_ui",
+      "target": "node_decision_https",
+      "label": "consumes",
+      "style": "solid",
+      "evidence_ids": [
+        "ev_bf280a535ad2"
+      ],
+      "support_type": "explicit"
+    }
+  ],
+  "groups": [],
+  "layout": null,
+  "emphasis": [],
+  "preserve": [],
+  "add": [],
+  "change": [],
+  "remove": [],
+  "notes_document": {
+    "title": "Meeting Summary",
+    "subtitle": "ClearDesk – Fixed Sources Architecture",
+    "sections": [
+      {
+        "id": "sec_decisions",
+        "title": "Decisions",
+        "blocks": [
+          {
+            "id": "blk_decision_https",
+            "block_type": "bullet",
+            "text": "React ticket page calls FastAPI ticket API over HTTPS – browser does not connect to DB directly.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 1,
+            "tone": "neutral",
+            "evidence_ids": [
+              "ev_95bdccb97b8e"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "blk_decision_pg",
+            "block_type": "bullet",
+            "text": "PostgreSQL remains the approved ticket store for this release – spreadsheet replacement rejected.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 1,
+            "tone": "neutral",
+            "evidence_ids": [
+              "ev_fcc58b096ab8"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 1,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "sec_requirements",
+        "title": "Requirements",
+        "blocks": [
+          {
+            "id": "blk_req_auth",
+            "block_type": "bullet",
+            "text": "Sign‑in and backend workspace membership check required before any ticket update – route guard in browser insufficient.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 1,
+            "tone": "neutral",
+            "evidence_ids": [
+              "ev_1c0ee4ad2c08"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 2,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "sec_actions",
+        "title": "Action Items",
+        "blocks": [
+          {
+            "id": "blk_action_api",
+            "block_type": "bullet",
+            "text": "SPEAKER_02: Implement ClearDesk ticket API and authorization checks by Nov 2 2026.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 1,
+            "tone": "neutral",
+            "evidence_ids": [
+              "ev_6712703b7b25"
+            ],
+            "support_type": "explicit"
+          },
+          {
+            "id": "blk_action_ui",
+            "block_type": "bullet",
+            "text": "SPEAKER_01: Implement React ticket list, loading state and retry button by Nov 3 2026.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 1,
+            "tone": "neutral",
+            "evidence_ids": [
+              "ev_bf280a535ad2"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 3,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      },
+      {
+        "id": "sec_questions",
+        "title": "Open Questions",
+        "blocks": [
+          {
+            "id": "blk_question_update",
+            "block_type": "bullet",
+            "text": "Should ticket updates use polling or server‑sent events? Neither option approved yet. User may delete a ticket only after explicit confirmation.",
+            "items": [],
+            "rows": [],
+            "title": null,
+            "level": 1,
+            "tone": "neutral",
+            "evidence_ids": [
+              "ev_50ddbb36de4c"
+            ],
+            "support_type": "explicit"
+          }
+        ],
+        "order": 4,
+        "evidence_ids": [],
+        "support_type": "explicit"
+      }
+    ],
+    "updated_label": null
+  },
+  "notes_sections": [],
+  "visualizations": [
+    {
+      "id": "viz_arch",
+      "kind": "visual_notebook",
+      "title": "ClearDesk Architecture Snapshot",
+      "purpose": "Illustrate component interactions and decision points",
+      "value": null,
+      "elements": [],
+      "content": {
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1200 800\" font-family=\"Arial\" font-size=\"18\"><style>.node{fill:#f0f8ff;stroke:#4682b4;stroke-width:2;rx:10;ry:10;} .decision{stroke:#2e8b57;stroke-width:3;} .requirement{stroke:#8b4513;stroke-width:3;} .action{stroke:#1e90ff;stroke-width:3;} .question{stroke:#d2691e;stroke-width:3;} .arrow{stroke:#000;stroke-width:2;fill:none;marker-end:url(#arrow);} .label{fill:#000;font-size:16;} .note{fill:#555;font-size:12;}</style><defs><marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto\" markerUnits=\"strokeWidth\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#000\"/></marker></defs><g id=\"node_decision_https\" class=\"node decision\"><rect x=\"200\" y=\"100\" width=\"400\" height=\"80\"/><text class=\"label\" x=\"210\" y=\"140\"><tspan>React Ticket Page</tspan><tspan x=\"210\" dy=\"20\">calls FastAPI Ticket API over HTTPS</tspan></text></g><g id=\"node_decision_pg\" class=\"node decision\"><rect x=\"200\" y=\"250\" width=\"400\" height=\"80\"/><text class=\"label\" x=\"210\" y=\"290\"><tspan>PostgreSQL Ticket Store</tspan></text></g><g id=\"node_req_auth\" class=\"node requirement\"><rect x=\"200\" y=\"400\" width=\"400\" height=\"80\"/><text class=\"label\" x=\"210\" y=\"440\"><tspan>Sign‑in & backend workspace membership check</tspan></text></g><g id=\"node_action_api\" class=\"node action\"><rect x=\"700\" y=\"250\" width=\"350\" height=\"80\"/><text class=\"label\" x=\"710\" y=\"290\"><tspan>SPEAKER_02: Implement ticket API & auth checks</tspan><tspan x=\"710\" dy=\"20\">due Nov 2 2026</tspan></text></g><g id=\"node_action_ui\" class=\"node action\"><rect x=\"700\" y=\"100\" width=\"350\" height=\"80\"/><text class=\"label\" x=\"710\" y=\"140\"><tspan>SPEAKER_01: Implement React ticket list, loading state & retry button</tspan><tspan x=\"710\" dy=\"20\">due Nov 3 2026</tspan></text></g><g id=\"node_question_update\" class=\"node question\"><rect x=\"700\" y=\"400\" width=\"350\" height=\"80\"/><text class=\"label\" x=\"710\" y=\"440\"><tspan>Unresolved: polling vs server‑sent events for ticket updates</tspan></text></g><path class=\"arrow\" d=\"M600,140 L600,250\"/><path class=\"arrow\" d=\"M600,290 L600,400\"/><path class=\"arrow\" d=\"M600,140 L700,140\"/><path class=\"arrow\" d=\"M600,250 L700,250\"/><path class=\"arrow\" d=\"M600,400 L700,400\"/><text class=\"note\" x=\"10\" y=\"780\">Sources: ev_95bdccb97b8e, ev_fcc58b096ab8, ev_1c0ee4ad2c08, ev_6712703b7b25, ev_bf280a535ad2, ev_50ddbb36de4c</text></svg>"
+      },
+      "evidence_ids": [
+        "ev_95bdccb97b8e",
+        "ev_fcc58b096ab8",
+        "ev_1c0ee4ad2c08",
+        "ev_6712703b7b25",
+        "ev_bf280a535ad2",
+        "ev_50ddbb36de4c"
+      ],
+      "support_type": "explicit"
+    }
+  ],
+  "notes": [],
+  "model": "groq/openai/gpt-oss-20b",
+  "prompt_version": "visual-plan-v2"
+}

@@ -1,0 +1,7 @@
+{
+  "started_at": "2026-10-27T06:51:24.278487+00:00",
+  "status": "FAIL",
+  "cases": [],
+  "scope": "Fixed synthetic source adapters plus real configured AI/media extraction. No live Slack/WhatsApp delivery, Google OAuth, Vexa admission or diarization is claimed.",
+  "error": "Port 8000 belongs to another checkout. Start Synora's backend first."
+}

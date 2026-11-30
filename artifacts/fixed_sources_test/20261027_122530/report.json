@@ -1,0 +1,112 @@
+{
+  "started_at": "2026-10-27T06:55:30.618597+00:00",
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "slack_message",
+      "source": "slack",
+      "status": "ingested"
+    },
+    {
+      "case": "whatsapp_text",
+      "source": "whatsapp",
+      "status": "ingested"
+    },
+    {
+      "case": "excalidraw_input",
+      "source": "excalidraw",
+      "status": "ingested"
+    },
+    {
+      "case": "manual_text",
+      "source": "manual_text",
+      "status": "ingested"
+    },
+    {
+      "case": "requirements.md",
+      "source": "file_upload",
+      "status": "ingested"
+    },
+    {
+      "case": "sample_tickets.csv",
+      "source": "file_upload",
+      "status": "ingested"
+    },
+    {
+      "case": "shared_whiteboard.png",
+      "source": "image_upload",
+      "status": "ingested"
+    },
+    {
+      "case": "whatsapp_image",
+      "source": "whatsapp",
+      "status": "ingested"
+    },
+    {
+      "case": "uploaded_audio",
+      "source": "manual_audio",
+      "status": "ingested"
+    },
+    {
+      "case": "whatsapp_audio",
+      "source": "whatsapp",
+      "status": "ingested"
+    },
+    {
+      "case": "meet_transcript",
+      "source": "google_meet",
+      "status": "ingested",
+      "live_capture": false
+    }
+  ],
+  "scope": "Fixed synthetic source adapters plus real configured AI/media extraction. No live Slack/WhatsApp delivery, Google OAuth, Vexa admission or diarization is claimed.",
+  "fixture_hashes": {
+    "requirements.md": "ad6116d04533b0b1d6d555133248fe31d065870d761659fddf4d654720a04bc0",
+    "sample_tickets.csv": "806ff7c59a3ae21965ca018b63abe402e891d014b6e319a408c31d44eb51821f",
+    "shared_whiteboard.png": "f922a23d8fbb7af58630bc58a2fab328b0068585201697cf0d205a66feb756fa",
+    "sources.json": "9680ee0e06d11df1bf37a013324b97a8c830f22167496e88656ff3ed4dd3a54d",
+    "voice_note.wav": "e0b3645802192cfd72ae4ed126733efa29dd6e57a98b635911634f71dc5a3e61"
+  },
+  "project": {
+    "id": "proj_b9725ce7",
+    "workspace_id": "ws_default",
+    "name": "ClearDesk - Fixed Sources Test",
+    "description": "Owned by test_all_sources.bat. Synthetic fixed fixtures.",
+    "project_agent_id": "pagent_e8956b777844",
+    "current_state_version": 1,
+    "created_at": "2026-10-27T06:55:37.732137",
+    "updated_at": "2026-10-27T06:55:37.732137"
+  },
+  "meeting_id": "mtg_8601eb07640a",
+  "project_canvas": {
+    "elements": 47,
+    "arrows": 7,
+    "version": 2
+  },
+  "meeting_canvas": {
+    "elements": 99,
+    "arrows": 7,
+    "version": 2
+  },
+  "atlas": {
+    "elements": 1670,
+    "arrows": 14,
+    "version": 93
+  },
+  "evidence_by_source": {
+    "slack": 1,
+    "whatsapp": 3,
+    "excalidraw": 1,
+    "manual_text": 1,
+    "file_upload": 2,
+    "image_upload": 1,
+    "manual_audio": 1,
+    "google_meet": 8
+  },
+  "candidates": 15,
+  "model": "openai/gpt-oss-20b",
+  "memory_versions": {
+    "sources": 2,
+    "meeting": 3
+  }
+}

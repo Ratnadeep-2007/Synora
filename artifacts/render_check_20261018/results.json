@@ -1,0 +1,125 @@
+{
+  "checked_at": "2026-10-18T04:08:46.913Z",
+  "frontend": "https://synora-frontend.onrender.com",
+  "backend": "https://synora-oduz.onrender.com",
+  "api": [
+    {
+      "method": "OPTIONS",
+      "url": "https://synora-oduz.onrender.com/projects",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "milliseconds": 464,
+      "cors": "https://synora-frontend.onrender.com"
+    },
+    {
+      "method": "GET",
+      "url": "https://synora-oduz.onrender.com/projects",
+      "status": 401,
+      "expected": 401,
+      "passed": true,
+      "milliseconds": 465,
+      "cors": "https://synora-frontend.onrender.com"
+    },
+    {
+      "method": "GET",
+      "url": "https://synora-oduz.onrender.com/health",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "milliseconds": 1506,
+      "cors": "https://synora-frontend.onrender.com",
+      "data": {
+        "status": "degraded",
+        "environment": "production",
+        "version": "0.1.0",
+        "total_latency_ms": 482.69,
+        "components": {
+          "database": {
+            "status": "healthy",
+            "latency_ms": 482.55,
+            "engine": "postgresql"
+          },
+          "connectors": {
+            "google_meet": {
+              "status": "degraded",
+              "latency_ms": 0,
+              "error": "Google OAuth credentials are not fully configured in environment."
+            },
+            "slack": {
+              "status": "authentication_required",
+              "latency_ms": 0,
+              "error": null
+            },
+            "whatsapp": {
+              "status": "degraded",
+              "latency_ms": null,
+              "error": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://synora-oduz.onrender.com/auth/workspace-access",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "milliseconds": 5413,
+      "cors": "https://synora-frontend.onrender.com",
+      "data": {
+        "status": "active",
+        "role": "owner",
+        "workspace_id": "ws_default",
+        "workspace_name": "Synora Demo Workspace"
+      }
+    },
+    {
+      "method": "GET",
+      "url": "https://synora-oduz.onrender.com/vexa/meetings/active",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "milliseconds": 6035,
+      "cors": "https://synora-frontend.onrender.com"
+    },
+    {
+      "method": "GET",
+      "url": "https://synora-oduz.onrender.com/projects",
+      "status": 200,
+      "expected": 200,
+      "passed": true,
+      "milliseconds": 6233,
+      "cors": "https://synora-frontend.onrender.com"
+    }
+  ],
+  "browser": {
+    "checks": [
+      {
+        "check": "Frontend navigation",
+        "status": 200
+      },
+      {
+        "check": "Sign-in opens workspace",
+        "passed": true
+      },
+      {
+        "check": "Session restored after reload",
+        "passed": true
+      },
+      {
+        "check": "Project Context tab opened",
+        "passed": true
+      }
+    ],
+    "failed_requests": [],
+    "http_errors": [],
+    "console_errors": []
+  },
+  "auth": {
+    "status": 200,
+    "passed": true
+  },
+  "api_checked_at": "2026-10-18T04:06:39.485Z"
+}

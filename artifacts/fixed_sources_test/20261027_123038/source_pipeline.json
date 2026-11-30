@@ -1,0 +1,75 @@
+{
+  "success": true,
+  "message": "Knowledge pipeline executed successfully for source 'fixed_source_integration_test'.",
+  "project_id": "proj_07276309",
+  "meeting_id": null,
+  "source": "fixed_source_integration_test",
+  "events_ingested": 10,
+  "evidence_created": 10,
+  "candidates_extracted": 8,
+  "proposals_created": 0,
+  "conflicts_detected": 0,
+  "authoritative_version_before": 1,
+  "authoritative_version_after": 2,
+  "candidates": [
+    {
+      "id": "cand_11ec5981711a",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Retry button for ticket API failures",
+      "content": "ClearDesk requires a retry button when the ticket API fails."
+    },
+    {
+      "id": "cand_c0c6b5236fbe",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Audit log details for ticket updates",
+      "content": "ClearDesk ticket updates must record the old status, new status and actor in an audit log."
+    },
+    {
+      "id": "cand_67e0b4711ad7",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Empty state for workspaces without tickets",
+      "content": "ClearDesk requires an empty state when a workspace has no support tickets."
+    },
+    {
+      "id": "cand_145db4b7fbf6",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Backend workspace membership validation for ticket updates",
+      "content": "Ticket updates require backend workspace membership validation."
+    },
+    {
+      "id": "cand_af98d8f454ec",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Explicit confirmation for ticket deletion",
+      "content": "Ticket deletion requires explicit confirmation."
+    },
+    {
+      "id": "cand_5a56f14e3927",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Audit entries retain status and actor",
+      "content": "Audit entries retain the previous status, new status and actor."
+    },
+    {
+      "id": "cand_d4fe27801884",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Audit log for every ticket update",
+      "content": "ClearDesk service portal requires an audit log for every ticket update."
+    },
+    {
+      "id": "cand_49148dd9c0ed",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "Backend must check workspace membership",
+      "content": "The backend must check workspace membership."
+    }
+  ],
+  "proposals": [],
+  "conflicts": [],
+  "meeting_intelligence": null
+}

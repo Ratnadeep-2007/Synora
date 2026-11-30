@@ -1,0 +1,71 @@
+{
+  "meeting": [
+    [
+      "SPEAKER_00",
+      "ClearDesk Service Portal manages support tickets, ticket status and the audit history."
+    ],
+    [
+      "SPEAKER_01",
+      "For ClearDesk, we agreed that the React ticket page calls the FastAPI ticket API over HTTPS. FastAPI reads and writes tickets in PostgreSQL. The browser must not connect to the database directly."
+    ],
+    [
+      "SPEAKER_02",
+      "ClearDesk requires sign-in and a backend workspace membership check before any ticket update. A route guard in the browser is not sufficient."
+    ],
+    [
+      "SPEAKER_00",
+      "I propose using a spreadsheet instead of PostgreSQL for ClearDesk ticket storage."
+    ],
+    [
+      "SPEAKER_01",
+      "We reject the spreadsheet replacement for ClearDesk. PostgreSQL remains the approved ticket store for this release."
+    ],
+    [
+      "SPEAKER_02",
+      "I, SPEAKER_02, will implement the ClearDesk ticket API and authorization checks by November 2, 2026."
+    ],
+    [
+      "SPEAKER_01",
+      "I, SPEAKER_01, will implement the React ticket list, loading state and retry button by November 3, 2026."
+    ],
+    [
+      "SPEAKER_00",
+      "ClearDesk has one unresolved question: should ticket updates use polling or server-sent events? Neither option is approved yet. A user may delete a ticket only after explicit confirmation."
+    ]
+  ],
+  "slack": {
+    "user": "SPEAKER_01",
+    "text": "ClearDesk requires a retry button when the ticket API fails.",
+    "ts": "1793095200.000001"
+  },
+  "whatsapp": {
+    "sender_name": "SPEAKER_02",
+    "group_jid": "fixed-test@g.us",
+    "group_name": "ClearDesk test group",
+    "text": "ClearDesk ticket updates must record the old status, new status and actor in an audit log."
+  },
+  "manual_text": "ClearDesk requires an empty state when a workspace has no support tickets.",
+  "audio_reference": "ClearDesk service portal requires an audit log for every ticket update. The backend must check workspace membership.",
+  "scene": {
+    "artifact_id": "fixed_cleardesk_input",
+    "version": 1,
+    "name": "ClearDesk source architecture",
+    "elements": [
+      {
+        "id": "input_react",
+        "type": "text",
+        "text": "ClearDesk React ticket page"
+      },
+      {
+        "id": "input_api",
+        "type": "text",
+        "text": "FastAPI ticket API"
+      },
+      {
+        "id": "input_db",
+        "type": "text",
+        "text": "PostgreSQL ticket storage"
+      }
+    ]
+  }
+}

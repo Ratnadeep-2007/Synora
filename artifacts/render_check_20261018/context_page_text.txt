@@ -1,0 +1,92 @@
+S
+Synora
+INTELLIGENCE
+Project memory that keeps moving
+NAVIGATE
+Home
+Start here
+1
+State
+Authoritative brain
+2
+Project Context
+Sources & memory
+3
+Atlas
+Living visual brain
+4
+Meetings
+Conversation memory
+5
+Sources
+Connected streams
+6
+WORKSPACE
+Settings
+How Synora works
+See the intelligence pipeline
+Synora is watching
+state v1 · continuous cognition
+Orion Water Demo
+v1
+Synora Demo Workspace · project intelligence
+State v1
+Live
+Search Synora
+⌘K
+Synora is watching
+U
+PROJECT WORKSPACE
+/
+CONTEXT
+Orion Water Demo context
+
+Add source material and review what Synora extracts for this project.
+
+Add project context
+
+Add a focused note, document, transcript, or audio. Synora extracts useful facts and keeps the original evidence linked for traceability.
+
+Source title (optional)
+Text or transcript
+0 / 200,000
+
+Useful project facts are extracted into memory. The source remains available as evidence; repeated facts are deduplicated by the memory pipeline.
+
+Add to project memory
+Documents and images
+Choose a document
+TXT, Markdown, CSV, VTT, SRT, PDF or DOCX · max 10 MB
+Process document
+Image or whiteboard
+Choose an image
+PNG, JPG or WebP · max 10 MB
+Analyze image
+Audio recording
+Choose an audio file
+MP3, M4A, WAV, OGG, WebM or FLAC · max 10 MB
+Transcribe to editable text
+Keep the original recording with the transcript
+
+Review the transcript before submitting. Retained recordings remain available for source inspection and retry.
+
+Current project memory
+
+Selected active project knowledge
+
+Recent source material
+
+Evidence connected to this project
+
+0
+
+No sources yet
+
+Add a note, document, image, or audio transcript.
+
+Latest extracted context
+
+Signals from newly ingested sources
+
+0
+Extracted facts and proposals will appear here after ingestion.

@@ -1,0 +1,286 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "Synora actual generated scene; selected real AI variant and typography-only replay",
+  "elements": [
+    {
+      "id": "notes_page_f7afb61bd669_0",
+      "type": "rectangle",
+      "x": 1100,
+      "y": 80,
+      "width": 560,
+      "height": 520,
+      "angle": 0,
+      "strokeColor": "#8a8a8a",
+      "backgroundColor": "#fffdf7",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "project_notes_page",
+          "semantic_id": "project_notes",
+          "page": 1,
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_4b738d72",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "lbl_notes_hdr_f7afb61bd669",
+      "type": "text",
+      "x": 1434,
+      "y": 104,
+      "width": 512,
+      "height": 32,
+      "text": "ClearDesk Ticketing Notes",
+      "originalText": "ClearDesk Ticketing Notes",
+      "fontSize": 19,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 18,
+      "autoResize": false,
+      "strokeColor": "#202522",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "project_notes_title",
+          "semantic_id": "project_notes",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_4b738d72",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_section_9d5dc2b22845_header",
+      "type": "text",
+      "x": 1124,
+      "y": 140,
+      "width": 512,
+      "height": 20,
+      "text": "Open Questions",
+      "originalText": "Open Questions",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 13,
+      "autoResize": false,
+      "strokeColor": "#1f4d40",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_section_header",
+          "section_id": "sec_02",
+          "section_order": 2,
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_4b738d72",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_section_9d5dc2b22845_body",
+      "type": "rectangle",
+      "x": 1112,
+      "y": 136,
+      "width": 536,
+      "height": 92,
+      "angle": 0,
+      "strokeColor": "#e2e6e1",
+      "backgroundColor": "#fbfdfb",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_section_body",
+          "section_id": "sec_02",
+          "evidence_ids": [],
+          "support_type": "inferred",
+          "claim_ids": [],
+          "project_id": "proj_4b738d72",
+          "record_status": "inferred"
+        }
+      }
+    },
+    {
+      "id": "note_block_c470c8efffcb_text",
+      "type": "text",
+      "x": 1128,
+      "y": 172,
+      "width": 504,
+      "height": 42,
+      "text": "- Polling vs server‑sent events for ticket updates\n(ev_29bb4cd111ac)",
+      "originalText": "- Polling vs server‑sent events for ticket updates\n(ev_29bb4cd111ac)",
+      "fontSize": 12,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.4,
+      "baseline": 12,
+      "autoResize": false,
+      "strokeColor": "#202522",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "note_block",
+          "block_id": "blk_02",
+          "block_type": "text",
+          "section_id": "sec_02",
+          "block_items": [],
+          "block_text": "- Polling vs server‑sent events for ticket updates (ev_29bb4cd111ac)",
+          "block_rows": [],
+          "tone": null,
+          "evidence_ids": [
+            "ev_29bb4cd111ac"
+          ],
+          "support_type": "explicit",
+          "claim_ids": [],
+          "project_id": "proj_4b738d72",
+          "record_status": "source"
+        }
+      }
+    },
+    {
+      "id": "notes_footer_f7afb61bd669",
+      "type": "text",
+      "x": 1434,
+      "y": 566,
+      "width": 512,
+      "height": 27,
+      "text": "Maintained automatically from project memory • rechecked every\n30 seconds",
+      "originalText": "Maintained automatically from project memory • rechecked every\n30 seconds",
+      "fontSize": 9,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "lineHeight": 1.2,
+      "baseline": 9,
+      "autoResize": false,
+      "strokeColor": "#777a76",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "angle": 0,
+      "groupIds": [],
+      "isDeleted": false,
+      "customData": {
+        "visual": {
+          "type": "project_notes_footer",
+          "evidence_ids": [],
+          "claim_ids": [],
+          "project_id": "proj_4b738d72",
+          "record_status": "inferred",
+          "support_type": "inferred"
+        }
+      }
+    },
+    {
+      "id": "visual_53d167ef02ea_image",
+      "type": "image",
+      "x": 80,
+      "y": 200,
+      "width": 900,
+      "height": 600.0,
+      "fileId": "426a6ec67a8823ec3b6686677143643a",
+      "status": "saved",
+      "scale": [
+        1,
+        1
+      ],
+      "crop": null,
+      "angle": 0,
+      "groupIds": [],
+      "strokeColor": "transparent",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "roughness": 0,
+      "opacity": 100,
+      "isDeleted": false,
+      "customData": {
+        "diagramAsset": {
+          "id": "426a6ec67a8823ec3b6686677143643a",
+          "mimeType": "image/svg+xml",
+          "dataURL": "data:image/svg+xml;base64,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMC4wIDAuMCAxMjAwLjAgODAwLjAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzAwMCIgd2lkdGg9IjEyMDAuMCIgaGVpZ2h0PSI4MDAuMCI+IDxuczA6cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9IiNmOWY5ZjkiIC8+PG5zMDpnIGlkPSJub2RlcyIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9IiNmZmYiPiA8bnMwOnJlY3QgaWQ9Im5vZGUxIiB4PSI1MCIgeT0iNTAiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgLz48bnMwOnRleHQgeD0iMTI1IiB5PSIxMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlJlYWN0IFRpY2tldCBQYWdlPC9uczA6dGV4dD48bnMwOnRleHQgeD0iMTI1IiB5PSIxNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+VUkgZm9yIHRpY2tldCBsaXN0LCByZXRyeSwgZGVsZXRlPC9uczA6dGV4dD48bnMwOnRleHQgeD0iMTI1IiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+T3duZXI6IFNQRUFLRVJfMDE8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSIxMjUiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5EZWFkbGluZTogMjAyNuKAkTEx4oCRMDM8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSIxMjUiIHk9IjIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Tb3VyY2U6IGV2X2QwYmY1MWZiN2M5NjwvbnMwOnRleHQ+PC9uczA6Zz48bnMwOmcgaWQ9Im5vZGVzIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0iI2ZmZiI+IDxuczA6cmVjdCBpZD0ibm9kZTIiIHg9IjQwMCIgeT0iNTAiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgLz48bnMwOnRleHQgeD0iNTI1IiB5PSIxMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkZhc3RBUEkgVGlja2V0IEFQSTwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjUyNSIgeT0iMTQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkhUVFBTIGVuZHBvaW50PC9uczA6dGV4dD48bnMwOnRleHQgeD0iNTI1IiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+T3duZXI6IFNQRUFLRVJfMDI8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI1MjUiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5EZWFkbGluZTogMjAyNuKAkTEx4oCRMDI8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI1MjUiIHk9IjIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Tb3VyY2U6IGV2XzkzNDk0N2YxNDUwMTwvbnMwOnRleHQ+PC9uczA6Zz48bnMwOmcgaWQ9Im5vZGVzIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0iI2ZmZiI+IDxuczA6cmVjdCBpZD0ibm9kZTMiIHg9Ijc1MCIgeT0iNTAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgLz48bnMwOnRleHQgeD0iODUwIiB5PSIxMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlBvc3RncmVTUUw8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI4NTAiIHk9IjE0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5UaWNrZXQgc3RvcmU8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI4NTAiIHk9IjE3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Tb3VyY2U6IGV2XzAyZWVkNDc2MGQyNDwvbnMwOnRleHQ+PC9uczA6Zz48bnMwOmcgaWQ9Im5vZGVzIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0iI2ZmZiI+IDxuczA6cmVjdCBpZD0ibm9kZTQiIHg9IjQwMCIgeT0iMjUwIiB3aWR0aD0iMjUwIiBoZWlnaHQ9IjEyMCIgcng9IjEwIiByeT0iMTAiIC8+PG5zMDp0ZXh0IHg9IjUyNSIgeT0iMzEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5BdWRpdCBMb2c8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI1MjUiIHk9IjM0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5QcmV2L05leHQgc3RhdHVzLCBhY3RvcjwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjUyNSIgeT0iMzcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlNvdXJjZTogZXZfYWRhNGYyYzhhNDI0PC9uczA6dGV4dD48L25zMDpnPjxuczA6ZyBpZD0ibm9kZXMiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSIjZmZmIj4gPG5zMDpyZWN0IGlkPSJub2RlNSIgeD0iNzUwIiB5PSIyNTAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgLz48bnMwOnRleHQgeD0iODUwIiB5PSIzMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkVtcHR5IFN0YXRlPC9uczA6dGV4dD48bnMwOnRleHQgeD0iODUwIiB5PSIzNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+Tm8gdGlja2V0czwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9Ijg1MCIgeT0iMzcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlNvdXJjZTogZXZfNzE1YmU0ZDVkY2U0PC9uczA6dGV4dD48L25zMDpnPjxuczA6ZyBpZD0ibm9kZXMiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSIjZmZmIj4gPG5zMDpyZWN0IGlkPSJub2RlNiIgeD0iNTAiIHk9IjI1MCIgd2lkdGg9IjI1MCIgaGVpZ2h0PSIxMjAiIHJ4PSIxMCIgcnk9IjEwIiAvPjxuczA6dGV4dCB4PSIxMjUiIHk9IjMxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+RGVsZXRlIENvbmZpcm1hdGlvbjwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjEyNSIgeT0iMzQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkV4cGxpY2l0IGNvbmZpcm08L25zMDp0ZXh0PjxuczA6dGV4dCB4PSIxMjUiIHk9IjM3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Tb3VyY2U6IGV2X2FkYTRmMmM4YTQyNDwvbnMwOnRleHQ+PC9uczA6Zz48bnMwOmcgaWQ9ImVkZ2VzIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiPiA8bnMwOnBhdGggZD0iTTMwMCwxMTAgTDQwMCwxMTAiIC8+PG5zMDp0ZXh0IHg9IjI1MCIgeT0iMTAwIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkhUVFBTIGNhbGw8L25zMDp0ZXh0PiA8bnMwOnBhdGggZD0iTTY1MCwxMTAgTDc1MCwxMTAiIC8+PG5zMDp0ZXh0IHg9IjYwMCIgeT0iMTAwIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlNRTCBDUlVEPC9uczA6dGV4dD4gPG5zMDpwYXRoIGQ9Ik01MjUsMTcwIEw1MjUsMjUwIiAvPjxuczA6dGV4dCB4PSI1MjUiIHk9IjIxMCIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Mb2cgb24gdXBkYXRlPC9uczA6dGV4dD4gPG5zMDpwYXRoIGQ9Ik02NTAsMTEwIEw4NTAsMTEwIiAvPjxuczA6dGV4dCB4PSI3NTAiIHk9IjEwMCIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5DaGVjayB0aWNrZXQgY291bnQ8L25zMDp0ZXh0PiA8bnMwOnBhdGggZD0iTTMwMCwxNzAgTDMwMCwyNTAiIC8+PG5zMDp0ZXh0IHg9IjI1MCIgeT0iMjEwIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlRyaWdnZXIgZGVsZXRlIGZsb3c8L25zMDp0ZXh0PjwvbnMwOmc+PG5zMDpkZWZzPjxuczA6bWFya2VyIGlkPSJhcnJvdyIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjEwIiByZWZYPSI1IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8iPjxuczA6cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIFoiIGZpbGw9IiMwMDAiIC8+PC9uczA6bWFya2VyPjwvbnMwOmRlZnM+PC9uczA6c3ZnPg==",
+          "created": 1
+        },
+        "visual": {
+          "type": "agent_visual_notebook",
+          "visualization_id": "vis_01",
+          "evidence_ids": [
+            "ev_d0bf51fb7c96",
+            "ev_934947f14501",
+            "ev_02eed4760d24",
+            "ev_ada4f2c8a424",
+            "ev_715be4d5dce4"
+          ],
+          "support_type": "explicit",
+          "summary": "React ticket page calls FastAPI ticket API over HTTPS. API writes to PostgreSQL and logs each update in an audit log that records previous status, new status, and actor. Empty state shown when no tickets exist. Ticket deletion requires explicit confirmation. All interactions are backed by evidence.",
+          "svg_source": "<ns0:svg xmlns:ns0=\"http://www.w3.org/2000/svg\" viewBox=\"0.0 0.0 1200.0 800.0\" font-family=\"Arial\" font-size=\"18\" fill=\"#000\" width=\"1200.0\" height=\"800.0\"> <ns0:rect width=\"1200\" height=\"800\" fill=\"#f9f9f9\" /><ns0:g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"> <ns0:rect id=\"node1\" x=\"50\" y=\"50\" width=\"250\" height=\"120\" rx=\"10\" ry=\"10\" /><ns0:text x=\"125\" y=\"110\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"none\" fill=\"#17212b\">React Ticket Page</ns0:text><ns0:text x=\"125\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">UI for ticket list, retry, delete</ns0:text><ns0:text x=\"125\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Owner: SPEAKER_01</ns0:text><ns0:text x=\"125\" y=\"200\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Deadline: 2026‑11‑03</ns0:text><ns0:text x=\"125\" y=\"230\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Source: ev_d0bf51fb7c96</ns0:text></ns0:g><ns0:g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"> <ns0:rect id=\"node2\" x=\"400\" y=\"50\" width=\"250\" height=\"120\" rx=\"10\" ry=\"10\" /><ns0:text x=\"525\" y=\"110\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"none\" fill=\"#17212b\">FastAPI Ticket API</ns0:text><ns0:text x=\"525\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">HTTPS endpoint</ns0:text><ns0:text x=\"525\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Owner: SPEAKER_02</ns0:text><ns0:text x=\"525\" y=\"200\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Deadline: 2026‑11‑02</ns0:text><ns0:text x=\"525\" y=\"230\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Source: ev_934947f14501</ns0:text></ns0:g><ns0:g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"> <ns0:rect id=\"node3\" x=\"750\" y=\"50\" width=\"200\" height=\"120\" rx=\"10\" ry=\"10\" /><ns0:text x=\"850\" y=\"110\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"none\" fill=\"#17212b\">PostgreSQL</ns0:text><ns0:text x=\"850\" y=\"140\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Ticket store</ns0:text><ns0:text x=\"850\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Source: ev_02eed4760d24</ns0:text></ns0:g><ns0:g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"> <ns0:rect id=\"node4\" x=\"400\" y=\"250\" width=\"250\" height=\"120\" rx=\"10\" ry=\"10\" /><ns0:text x=\"525\" y=\"310\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"none\" fill=\"#17212b\">Audit Log</ns0:text><ns0:text x=\"525\" y=\"340\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Prev/Next status, actor</ns0:text><ns0:text x=\"525\" y=\"370\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Source: ev_ada4f2c8a424</ns0:text></ns0:g><ns0:g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"> <ns0:rect id=\"node5\" x=\"750\" y=\"250\" width=\"200\" height=\"120\" rx=\"10\" ry=\"10\" /><ns0:text x=\"850\" y=\"310\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"none\" fill=\"#17212b\">Empty State</ns0:text><ns0:text x=\"850\" y=\"340\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">No tickets</ns0:text><ns0:text x=\"850\" y=\"370\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Source: ev_715be4d5dce4</ns0:text></ns0:g><ns0:g id=\"nodes\" stroke=\"#333\" stroke-width=\"2\" fill=\"#fff\"> <ns0:rect id=\"node6\" x=\"50\" y=\"250\" width=\"250\" height=\"120\" rx=\"10\" ry=\"10\" /><ns0:text x=\"125\" y=\"310\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"none\" fill=\"#17212b\">Delete Confirmation</ns0:text><ns0:text x=\"125\" y=\"340\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Explicit confirm</ns0:text><ns0:text x=\"125\" y=\"370\" text-anchor=\"middle\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Source: ev_ada4f2c8a424</ns0:text></ns0:g><ns0:g id=\"edges\" stroke=\"#000\" stroke-width=\"2\" marker-end=\"url(#arrow)\"> <ns0:path d=\"M300,110 L400,110\" /><ns0:text x=\"250\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">HTTPS call</ns0:text> <ns0:path d=\"M650,110 L750,110\" /><ns0:text x=\"600\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">SQL CRUD</ns0:text> <ns0:path d=\"M525,170 L525,250\" /><ns0:text x=\"525\" y=\"210\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Log on update</ns0:text> <ns0:path d=\"M650,110 L850,110\" /><ns0:text x=\"750\" y=\"100\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Check ticket count</ns0:text> <ns0:path d=\"M300,170 L300,250\" /><ns0:text x=\"250\" y=\"210\" font-size=\"14\" stroke=\"none\" fill=\"#17212b\">Trigger delete flow</ns0:text></ns0:g><ns0:defs><ns0:marker id=\"arrow\" markerWidth=\"10\" markerHeight=\"10\" refX=\"5\" refY=\"5\" orient=\"auto\"><ns0:path d=\"M0,0 L10,5 L0,10 Z\" fill=\"#000\" /></ns0:marker></ns0:defs></ns0:svg>",
+          "claim_ids": [],
+          "project_id": "proj_4b738d72",
+          "record_status": "source"
+        }
+      }
+    }
+  ],
+  "files": {
+    "426a6ec67a8823ec3b6686677143643a": {
+      "id": "426a6ec67a8823ec3b6686677143643a",
+      "mimeType": "image/svg+xml",
+      "dataURL": "data:image/svg+xml;base64,PG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMC4wIDAuMCAxMjAwLjAgODAwLjAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxOCIgZmlsbD0iIzAwMCIgd2lkdGg9IjEyMDAuMCIgaGVpZ2h0PSI4MDAuMCI+IDxuczA6cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI4MDAiIGZpbGw9IiNmOWY5ZjkiIC8+PG5zMDpnIGlkPSJub2RlcyIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9IiNmZmYiPiA8bnMwOnJlY3QgaWQ9Im5vZGUxIiB4PSI1MCIgeT0iNTAiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgLz48bnMwOnRleHQgeD0iMTI1IiB5PSIxMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlJlYWN0IFRpY2tldCBQYWdlPC9uczA6dGV4dD48bnMwOnRleHQgeD0iMTI1IiB5PSIxNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+VUkgZm9yIHRpY2tldCBsaXN0LCByZXRyeSwgZGVsZXRlPC9uczA6dGV4dD48bnMwOnRleHQgeD0iMTI1IiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+T3duZXI6IFNQRUFLRVJfMDE8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSIxMjUiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5EZWFkbGluZTogMjAyNuKAkTEx4oCRMDM8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSIxMjUiIHk9IjIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Tb3VyY2U6IGV2X2QwYmY1MWZiN2M5NjwvbnMwOnRleHQ+PC9uczA6Zz48bnMwOmcgaWQ9Im5vZGVzIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0iI2ZmZiI+IDxuczA6cmVjdCBpZD0ibm9kZTIiIHg9IjQwMCIgeT0iNTAiIHdpZHRoPSIyNTAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgLz48bnMwOnRleHQgeD0iNTI1IiB5PSIxMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkZhc3RBUEkgVGlja2V0IEFQSTwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjUyNSIgeT0iMTQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkhUVFBTIGVuZHBvaW50PC9uczA6dGV4dD48bnMwOnRleHQgeD0iNTI1IiB5PSIxNzAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+T3duZXI6IFNQRUFLRVJfMDI8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI1MjUiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5EZWFkbGluZTogMjAyNuKAkTEx4oCRMDI8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI1MjUiIHk9IjIzMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Tb3VyY2U6IGV2XzkzNDk0N2YxNDUwMTwvbnMwOnRleHQ+PC9uczA6Zz48bnMwOmcgaWQ9Im5vZGVzIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0iI2ZmZiI+IDxuczA6cmVjdCBpZD0ibm9kZTMiIHg9Ijc1MCIgeT0iNTAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgLz48bnMwOnRleHQgeD0iODUwIiB5PSIxMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlBvc3RncmVTUUw8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI4NTAiIHk9IjE0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5UaWNrZXQgc3RvcmU8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI4NTAiIHk9IjE3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Tb3VyY2U6IGV2XzAyZWVkNDc2MGQyNDwvbnMwOnRleHQ+PC9uczA6Zz48bnMwOmcgaWQ9Im5vZGVzIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0iI2ZmZiI+IDxuczA6cmVjdCBpZD0ibm9kZTQiIHg9IjQwMCIgeT0iMjUwIiB3aWR0aD0iMjUwIiBoZWlnaHQ9IjEyMCIgcng9IjEwIiByeT0iMTAiIC8+PG5zMDp0ZXh0IHg9IjUyNSIgeT0iMzEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXdlaWdodD0iYm9sZCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5BdWRpdCBMb2c8L25zMDp0ZXh0PjxuczA6dGV4dCB4PSI1MjUiIHk9IjM0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5QcmV2L05leHQgc3RhdHVzLCBhY3RvcjwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjUyNSIgeT0iMzcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlNvdXJjZTogZXZfYWRhNGYyYzhhNDI0PC9uczA6dGV4dD48L25zMDpnPjxuczA6ZyBpZD0ibm9kZXMiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSIjZmZmIj4gPG5zMDpyZWN0IGlkPSJub2RlNSIgeD0iNzUwIiB5PSIyNTAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMTIwIiByeD0iMTAiIHJ5PSIxMCIgLz48bnMwOnRleHQgeD0iODUwIiB5PSIzMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtd2VpZ2h0PSJib2xkIiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkVtcHR5IFN0YXRlPC9uczA6dGV4dD48bnMwOnRleHQgeD0iODUwIiB5PSIzNDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+Tm8gdGlja2V0czwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9Ijg1MCIgeT0iMzcwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlNvdXJjZTogZXZfNzE1YmU0ZDVkY2U0PC9uczA6dGV4dD48L25zMDpnPjxuczA6ZyBpZD0ibm9kZXMiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIyIiBmaWxsPSIjZmZmIj4gPG5zMDpyZWN0IGlkPSJub2RlNiIgeD0iNTAiIHk9IjI1MCIgd2lkdGg9IjI1MCIgaGVpZ2h0PSIxMjAiIHJ4PSIxMCIgcnk9IjEwIiAvPjxuczA6dGV4dCB4PSIxMjUiIHk9IjMxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC13ZWlnaHQ9ImJvbGQiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzE3MjEyYiI+RGVsZXRlIENvbmZpcm1hdGlvbjwvbnMwOnRleHQ+PG5zMDp0ZXh0IHg9IjEyNSIgeT0iMzQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkV4cGxpY2l0IGNvbmZpcm08L25zMDp0ZXh0PjxuczA6dGV4dCB4PSIxMjUiIHk9IjM3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Tb3VyY2U6IGV2X2FkYTRmMmM4YTQyNDwvbnMwOnRleHQ+PC9uczA6Zz48bnMwOmcgaWQ9ImVkZ2VzIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiPiA8bnMwOnBhdGggZD0iTTMwMCwxMTAgTDQwMCwxMTAiIC8+PG5zMDp0ZXh0IHg9IjI1MCIgeT0iMTAwIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPkhUVFBTIGNhbGw8L25zMDp0ZXh0PiA8bnMwOnBhdGggZD0iTTY1MCwxMTAgTDc1MCwxMTAiIC8+PG5zMDp0ZXh0IHg9IjYwMCIgeT0iMTAwIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlNRTCBDUlVEPC9uczA6dGV4dD4gPG5zMDpwYXRoIGQ9Ik01MjUsMTcwIEw1MjUsMjUwIiAvPjxuczA6dGV4dCB4PSI1MjUiIHk9IjIxMCIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5Mb2cgb24gdXBkYXRlPC9uczA6dGV4dD4gPG5zMDpwYXRoIGQ9Ik02NTAsMTEwIEw4NTAsMTEwIiAvPjxuczA6dGV4dCB4PSI3NTAiIHk9IjEwMCIgZm9udC1zaXplPSIxNCIgc3Ryb2tlPSJub25lIiBmaWxsPSIjMTcyMTJiIj5DaGVjayB0aWNrZXQgY291bnQ8L25zMDp0ZXh0PiA8bnMwOnBhdGggZD0iTTMwMCwxNzAgTDMwMCwyNTAiIC8+PG5zMDp0ZXh0IHg9IjI1MCIgeT0iMjEwIiBmb250LXNpemU9IjE0IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxNzIxMmIiPlRyaWdnZXIgZGVsZXRlIGZsb3c8L25zMDp0ZXh0PjwvbnMwOmc+PG5zMDpkZWZzPjxuczA6bWFya2VyIGlkPSJhcnJvdyIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjEwIiByZWZYPSI1IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8iPjxuczA6cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIFoiIGZpbGw9IiMwMDAiIC8+PC9uczA6bWFya2VyPjwvbnMwOmRlZnM+PC9uczA6c3ZnPg==",
+      "created": 1
+    }
+  },
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  }
+}

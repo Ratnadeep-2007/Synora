@@ -1,0 +1,1820 @@
+{
+  "success": true,
+  "message": "Completed meeting transcript processed into shared project memory and visual notes automatically.",
+  "project_id": "proj_c69109ff",
+  "meeting_id": "mtg_45f7e0616688",
+  "source": "google_meet",
+  "events_ingested": 8,
+  "evidence_created": 8,
+  "candidates_extracted": 11,
+  "proposals_created": 6,
+  "conflicts_detected": 0,
+  "authoritative_version_before": 2,
+  "authoritative_version_after": 3,
+  "candidates": [
+    {
+      "id": "cand_df9e200992f7",
+      "category": "proposal",
+      "classification": "Proposal",
+      "title": "ClearDesk Service Portal manages support tickets, ticket status and the audit history.",
+      "content": "ClearDesk Service Portal manages support tickets, ticket status and the audit history."
+    },
+    {
+      "id": "cand_ecd14c58ced7",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "React ticket page calls the FastAPI ticket API over HTTPS.",
+      "content": "For ClearDesk, we agreed that the React ticket page calls the FastAPI ticket API over HTTPS."
+    },
+    {
+      "id": "cand_6d7177060845",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "FastAPI reads and writes tickets in PostgreSQL.",
+      "content": "FastAPI reads and writes tickets in PostgreSQL."
+    },
+    {
+      "id": "cand_5d4cddbfe2ec",
+      "category": "constraint",
+      "classification": "Proposal",
+      "title": "Browser must not connect to the database directly.",
+      "content": "The browser must not connect to the database directly."
+    },
+    {
+      "id": "cand_67606dad1dc7",
+      "category": "requirement_candidate",
+      "classification": "Requirement",
+      "title": "ClearDesk requires sign-in and a backend workspace membership check before any ticket update.",
+      "content": "ClearDesk requires sign-in and a backend workspace membership check before any ticket update."
+    },
+    {
+      "id": "cand_81fd569137a3",
+      "category": "proposal",
+      "classification": "Proposal",
+      "title": "Use a spreadsheet instead of PostgreSQL for ClearDesk ticket storage.",
+      "content": "I propose using a spreadsheet instead of PostgreSQL for ClearDesk ticket storage."
+    },
+    {
+      "id": "cand_efbcf00c9c4e",
+      "category": "decision_candidate",
+      "classification": "Decision",
+      "title": "Reject spreadsheet replacement for ClearDesk.",
+      "content": "We reject the spreadsheet replacement for ClearDesk. PostgreSQL remains the approved ticket store for this release."
+    },
+    {
+      "id": "cand_87a6a9edd2e2",
+      "category": "action_item",
+      "classification": "ActionItem",
+      "title": "Implement the ClearDesk ticket API and authorization checks by November 2, 2026.",
+      "content": "I, SPEAKER_02, will implement the ClearDesk ticket API and authorization checks by November 2, 2026."
+    },
+    {
+      "id": "cand_6e958e6c0ad8",
+      "category": "action_item",
+      "classification": "ActionItem",
+      "title": "Implement the React ticket list, loading state and retry button by November 3, 2026.",
+      "content": "I, SPEAKER_01, will implement the React ticket list, loading state and retry button by November 3, 2026."
+    },
+    {
+      "id": "cand_dabc181ccf21",
+      "category": "question",
+      "classification": "Question",
+      "title": "Unresolved question: should ticket updates use polling or server-sent events?",
+      "content": "ClearDesk has one unresolved question: should ticket updates use polling or server-sent events? Neither option is approved yet."
+    },
+    {
+      "id": "cand_dba29639f2b7",
+      "category": "constraint",
+      "classification": "Proposal",
+      "title": "User may delete a ticket only after explicit confirmation.",
+      "content": "A user may delete a ticket only after explicit confirmation."
+    }
+  ],
+  "proposals": [
+    {
+      "id": "chg_f5495a78a3d5",
+      "target_section": "decisions",
+      "operation": "insert",
+      "status": "proposed",
+      "reason": "Candidate Proposal extracted from meeting mtg_45f7e0616688"
+    },
+    {
+      "id": "chg_25bc6d28e50c",
+      "target_section": "decisions",
+      "operation": "insert",
+      "status": "proposed",
+      "reason": "Candidate Decision extracted from meeting mtg_45f7e0616688"
+    },
+    {
+      "id": "chg_c299d2a8d276",
+      "target_section": "decisions",
+      "operation": "insert",
+      "status": "proposed",
+      "reason": "Candidate Decision extracted from meeting mtg_45f7e0616688"
+    },
+    {
+      "id": "chg_18bfae8cbec6",
+      "target_section": "requirements",
+      "operation": "insert",
+      "status": "proposed",
+      "reason": "Candidate Requirement extracted from meeting mtg_45f7e0616688"
+    },
+    {
+      "id": "chg_23ea70caed53",
+      "target_section": "decisions",
+      "operation": "insert",
+      "status": "proposed",
+      "reason": "Candidate Proposal extracted from meeting mtg_45f7e0616688"
+    },
+    {
+      "id": "chg_aa22a8cd0e99",
+      "target_section": "decisions",
+      "operation": "insert",
+      "status": "proposed",
+      "reason": "Candidate Decision extracted from meeting mtg_45f7e0616688"
+    }
+  ],
+  "conflicts": [],
+  "meeting_intelligence": {
+    "version": "v2",
+    "meeting_id": "mtg_45f7e0616688",
+    "provider": "google_meet",
+    "summary": "3 decisions · 1 requirements · 2 action items · 1 open questions across 1 project",
+    "participant_count": 3,
+    "participants": [
+      "SPEAKER_00",
+      "SPEAKER_01",
+      "SPEAKER_02"
+    ],
+    "transcript_entry_count": 8,
+    "routing_window_count": 1,
+    "segment_count": 1,
+    "segments": [
+      {
+        "segment_id": "mtg_45f7e0616688:seg0",
+        "start_time": "2026-10-27T10:00:00",
+        "end_time": "2026-10-27T10:04:35",
+        "entry_count": 8,
+        "speakers": [
+          "SPEAKER_00",
+          "SPEAKER_01",
+          "SPEAKER_02"
+        ],
+        "topics": [
+          "ClearDesk Service Portal manages support tickets, ticket status and the audit history.",
+          "React ticket page calls the FastAPI ticket API over HTTPS.",
+          "FastAPI reads and writes tickets in PostgreSQL.",
+          "Browser must not connect to the database directly."
+        ],
+        "preview": "SPEAKER_00: ClearDesk Service Portal manages support tickets, ticket status and the audit history. SPEAKER_01: For ClearDesk, we agreed that the React ticket page calls the FastAPI ticket API over HTTPS. FastAPI reads and writes tickets in PostgreSQL. The browser must not connect to the database directly. SPEAKER_02: ClearDesk requires sign-in and a backend workspace membership check before any ticket update. A route guard in the browser is not sufficient.",
+        "candidate_ids": [
+          "cand_df9e200992f7",
+          "cand_ecd14c58ced7",
+          "cand_6d7177060845",
+          "cand_5d4cddbfe2ec",
+          "cand_67606dad1dc7",
+          "cand_81fd569137a3",
+          "cand_efbcf00c9c4e",
+          "cand_87a6a9edd2e2",
+          "cand_6e958e6c0ad8",
+          "cand_dabc181ccf21",
+          "cand_dba29639f2b7"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "id": "cand_ecd14c58ced7",
+        "title": "React ticket page calls the FastAPI ticket API over HTTPS.",
+        "content": "For ClearDesk, we agreed that the React ticket page calls the FastAPI ticket API over HTTPS.",
+        "project_id": "proj_c69109ff",
+        "classification": "Decision",
+        "category": "decision_candidate",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_b8de354ed7a4"
+        ],
+        "owner_hints": [
+          "SPEAKER_01"
+        ],
+        "due_hint": null
+      },
+      {
+        "id": "cand_6d7177060845",
+        "title": "FastAPI reads and writes tickets in PostgreSQL.",
+        "content": "FastAPI reads and writes tickets in PostgreSQL.",
+        "project_id": "proj_c69109ff",
+        "classification": "Decision",
+        "category": "decision_candidate",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_b8de354ed7a4"
+        ],
+        "owner_hints": [
+          "SPEAKER_01"
+        ],
+        "due_hint": null
+      },
+      {
+        "id": "cand_efbcf00c9c4e",
+        "title": "Reject spreadsheet replacement for ClearDesk.",
+        "content": "We reject the spreadsheet replacement for ClearDesk. PostgreSQL remains the approved ticket store for this release.",
+        "project_id": "proj_c69109ff",
+        "classification": "Decision",
+        "category": "decision_candidate",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_88199a90d9df"
+        ],
+        "owner_hints": [
+          "SPEAKER_01"
+        ],
+        "due_hint": null
+      }
+    ],
+    "requirements": [
+      {
+        "id": "cand_67606dad1dc7",
+        "title": "ClearDesk requires sign-in and a backend workspace membership check before any ticket update.",
+        "content": "ClearDesk requires sign-in and a backend workspace membership check before any ticket update.",
+        "project_id": "proj_c69109ff",
+        "classification": "Requirement",
+        "category": "requirement_candidate",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_12d032802a1e"
+        ],
+        "owner_hints": [
+          "SPEAKER_02"
+        ],
+        "due_hint": "any ticket update"
+      }
+    ],
+    "action_items": [
+      {
+        "id": "cand_87a6a9edd2e2",
+        "title": "Implement the ClearDesk ticket API and authorization checks by November 2, 2026.",
+        "content": "I, SPEAKER_02, will implement the ClearDesk ticket API and authorization checks by November 2, 2026.",
+        "project_id": "proj_c69109ff",
+        "classification": "ActionItem",
+        "category": "action_item",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_1406082798ca"
+        ],
+        "owner_hints": [
+          "SPEAKER_02"
+        ],
+        "due_hint": "November 2, 2026"
+      },
+      {
+        "id": "cand_6e958e6c0ad8",
+        "title": "Implement the React ticket list, loading state and retry button by November 3, 2026.",
+        "content": "I, SPEAKER_01, will implement the React ticket list, loading state and retry button by November 3, 2026.",
+        "project_id": "proj_c69109ff",
+        "classification": "ActionItem",
+        "category": "action_item",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_0ef038f48774"
+        ],
+        "owner_hints": [
+          "SPEAKER_01"
+        ],
+        "due_hint": "November 3, 2026"
+      }
+    ],
+    "open_questions": [
+      {
+        "id": "cand_dabc181ccf21",
+        "title": "Unresolved question: should ticket updates use polling or server-sent events?",
+        "content": "ClearDesk has one unresolved question: should ticket updates use polling or server-sent events? Neither option is approved yet.",
+        "project_id": "proj_c69109ff",
+        "classification": "Question",
+        "category": "question",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_5ae5ae81c65e"
+        ],
+        "owner_hints": [
+          "SPEAKER_00"
+        ],
+        "due_hint": null
+      }
+    ],
+    "constraints": [
+      {
+        "id": "cand_5d4cddbfe2ec",
+        "title": "Browser must not connect to the database directly.",
+        "content": "The browser must not connect to the database directly.",
+        "project_id": "proj_c69109ff",
+        "classification": "Proposal",
+        "category": "constraint",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_b8de354ed7a4"
+        ],
+        "owner_hints": [
+          "SPEAKER_01"
+        ],
+        "due_hint": null
+      },
+      {
+        "id": "cand_dba29639f2b7",
+        "title": "User may delete a ticket only after explicit confirmation.",
+        "content": "A user may delete a ticket only after explicit confirmation.",
+        "project_id": "proj_c69109ff",
+        "classification": "Proposal",
+        "category": "constraint",
+        "confidence": 0.9,
+        "evidence_ids": [
+          "ev_5ae5ae81c65e"
+        ],
+        "owner_hints": [
+          "SPEAKER_00"
+        ],
+        "due_hint": null
+      }
+    ],
+    "assumptions": [],
+    "memory_delta": [
+      {
+        "project_id": "proj_c69109ff",
+        "version_before": 2,
+        "version_after": 3,
+        "applied": 1,
+        "skipped": 4
+      }
+    ],
+    "source_sync": {
+      "retrieval_mode": "completed_meeting_once",
+      "intelligence_input": "full_persisted_transcript",
+      "google_api_calls_after_persistence": 0,
+      "transcript_entry_count": 8
+    },
+    "generated_at": "2026-10-27T09:23:16.714087+00:00",
+    "meeting_canvas": {
+      "meeting_id": "mtg_45f7e0616688",
+      "artifact": {
+        "id": "art_340e13018620",
+        "project_id": "meeting_canvas:mtg_45f7e0616688",
+        "tenant_id": "default_tenant",
+        "name": "Meeting Notes · ClearDesk - Fixed sources architecture meeting",
+        "version": 2,
+        "elements": [
+          {
+            "id": "group_backdrop_0_Decisions",
+            "type": "rectangle",
+            "x": 52,
+            "y": 52,
+            "width": 936,
+            "height": 162,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#cbd5e1",
+            "backgroundColor": "#f8fafc",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 1,
+            "opacity": 45,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "architecture_group",
+                "group": "Decisions",
+                "evidence_ids": [
+                  "tent_bf24bdc6e7d8",
+                  "tent_ed94540b611c"
+                ],
+                "support_type": "explicit",
+                "node_count": 3
+              }
+            }
+          },
+          {
+            "id": "group_label_0_Decisions",
+            "type": "text",
+            "x": 66,
+            "y": 60,
+            "width": 908,
+            "height": 16,
+            "text": "DECISIONS",
+            "originalText": "DECISIONS",
+            "fontSize": 9,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.15,
+            "baseline": 9,
+            "autoResize": false,
+            "strokeColor": "#66736a",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "architecture_group_label",
+                "group": "Decisions"
+              }
+            }
+          },
+          {
+            "id": "group_backdrop_1_Requirements",
+            "type": "rectangle",
+            "x": 52,
+            "y": 278,
+            "width": 276,
+            "height": 162,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#bbdbc4",
+            "backgroundColor": "#f0fdf4",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 1,
+            "opacity": 45,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "architecture_group",
+                "group": "Requirements",
+                "evidence_ids": [
+                  "tent_7ec24bdb9e9a"
+                ],
+                "support_type": "explicit",
+                "node_count": 1
+              }
+            }
+          },
+          {
+            "id": "group_label_1_Requirements",
+            "type": "text",
+            "x": 66,
+            "y": 286,
+            "width": 248,
+            "height": 16,
+            "text": "REQUIREMENTS",
+            "originalText": "REQUIREMENTS",
+            "fontSize": 9,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.15,
+            "baseline": 9,
+            "autoResize": false,
+            "strokeColor": "#66736a",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "architecture_group_label",
+                "group": "Requirements"
+              }
+            }
+          },
+          {
+            "id": "group_backdrop_2_Action Items",
+            "type": "rectangle",
+            "x": 52,
+            "y": 504,
+            "width": 606,
+            "height": 162,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#bfdbfe",
+            "backgroundColor": "#eff6ff",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 1,
+            "opacity": 45,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "architecture_group",
+                "group": "Action Items",
+                "evidence_ids": [
+                  "tent_0e23fbc69788",
+                  "tent_f23721d117c2"
+                ],
+                "support_type": "explicit",
+                "node_count": 2
+              }
+            }
+          },
+          {
+            "id": "group_label_2_Action Items",
+            "type": "text",
+            "x": 66,
+            "y": 512,
+            "width": 578,
+            "height": 16,
+            "text": "ACTION ITEMS",
+            "originalText": "ACTION ITEMS",
+            "fontSize": 9,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.15,
+            "baseline": 9,
+            "autoResize": false,
+            "strokeColor": "#66736a",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "architecture_group_label",
+                "group": "Action Items"
+              }
+            }
+          },
+          {
+            "id": "group_backdrop_3_Open Questions",
+            "type": "rectangle",
+            "x": 52,
+            "y": 730,
+            "width": 276,
+            "height": 162,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#fed7aa",
+            "backgroundColor": "#fff7ed",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 1,
+            "opacity": 45,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "architecture_group",
+                "group": "Open Questions",
+                "evidence_ids": [
+                  "tent_0c821d9beb48"
+                ],
+                "support_type": "explicit",
+                "node_count": 1
+              }
+            }
+          },
+          {
+            "id": "group_label_3_Open Questions",
+            "type": "text",
+            "x": 66,
+            "y": 738,
+            "width": 248,
+            "height": 16,
+            "text": "OPEN QUESTIONS",
+            "originalText": "OPEN QUESTIONS",
+            "fontSize": 9,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.15,
+            "baseline": 9,
+            "autoResize": false,
+            "strokeColor": "#66736a",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "architecture_group_label",
+                "group": "Open Questions"
+              }
+            }
+          },
+          {
+            "id": "node_dec_1",
+            "type": "rectangle",
+            "x": 80,
+            "y": 80,
+            "width": 220,
+            "height": 92,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#0f766e",
+            "backgroundColor": "#ffffff",
+            "fillStyle": "solid",
+            "strokeWidth": 2,
+            "roughness": 1,
+            "opacity": 100,
+            "groupIds": [
+              "Decisions"
+            ],
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [
+              {
+                "type": "text",
+                "id": "label_dec_1"
+              }
+            ],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "semantic_id": "dec_1",
+                "node_type": "Decision",
+                "group": "Decisions",
+                "emphasis": "primary",
+                "evidence_ids": [
+                  "tent_bf24bdc6e7d8"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "label_dec_1",
+            "type": "text",
+            "x": 92,
+            "y": 99.5,
+            "width": 196,
+            "height": 53,
+            "text": "React ticket page calls\nFastAPI ticket API over\nHTTPS",
+            "originalText": "React ticket page calls\nFastAPI ticket API over\nHTTPS",
+            "fontSize": 13,
+            "fontFamily": 1,
+            "textAlign": "center",
+            "verticalAlign": "middle",
+            "containerId": "node_dec_1",
+            "lineHeight": 1.25,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#1e1e1e",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "strokeStyle": "solid",
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false
+          },
+          {
+            "id": "node_dec_2",
+            "type": "rectangle",
+            "x": 410,
+            "y": 80,
+            "width": 220,
+            "height": 92,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#0f766e",
+            "backgroundColor": "#ffffff",
+            "fillStyle": "solid",
+            "strokeWidth": 2,
+            "roughness": 1,
+            "opacity": 100,
+            "groupIds": [
+              "Decisions"
+            ],
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [
+              {
+                "type": "text",
+                "id": "label_dec_2"
+              }
+            ],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "semantic_id": "dec_2",
+                "node_type": "Decision",
+                "group": "Decisions",
+                "emphasis": "primary",
+                "evidence_ids": [
+                  "tent_bf24bdc6e7d8"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "label_dec_2",
+            "type": "text",
+            "x": 422,
+            "y": 107.0,
+            "width": 196,
+            "height": 38,
+            "text": "FastAPI reads/writes\ntickets in PostgreSQL",
+            "originalText": "FastAPI reads/writes\ntickets in PostgreSQL",
+            "fontSize": 13,
+            "fontFamily": 1,
+            "textAlign": "center",
+            "verticalAlign": "middle",
+            "containerId": "node_dec_2",
+            "lineHeight": 1.25,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#1e1e1e",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "strokeStyle": "solid",
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false
+          },
+          {
+            "id": "node_dec_3",
+            "type": "rectangle",
+            "x": 740,
+            "y": 80,
+            "width": 220,
+            "height": 92,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#0f766e",
+            "backgroundColor": "#ffffff",
+            "fillStyle": "solid",
+            "strokeWidth": 2,
+            "roughness": 1,
+            "opacity": 100,
+            "groupIds": [
+              "Decisions"
+            ],
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [
+              {
+                "type": "text",
+                "id": "label_dec_3"
+              }
+            ],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "semantic_id": "dec_3",
+                "node_type": "Decision",
+                "group": "Decisions",
+                "emphasis": "primary",
+                "evidence_ids": [
+                  "tent_ed94540b611c"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "label_dec_3",
+            "type": "text",
+            "x": 752,
+            "y": 99.5,
+            "width": 196,
+            "height": 53,
+            "text": "Reject spreadsheet\nreplacement – PostgreSQL\nremains approved store",
+            "originalText": "Reject spreadsheet\nreplacement – PostgreSQL\nremains approved store",
+            "fontSize": 13,
+            "fontFamily": 1,
+            "textAlign": "center",
+            "verticalAlign": "middle",
+            "containerId": "node_dec_3",
+            "lineHeight": 1.25,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#1e1e1e",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "strokeStyle": "solid",
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false
+          },
+          {
+            "id": "node_req_1",
+            "type": "rectangle",
+            "x": 80,
+            "y": 306,
+            "width": 220,
+            "height": 92,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#0f766e",
+            "backgroundColor": "#ffffff",
+            "fillStyle": "solid",
+            "strokeWidth": 2,
+            "roughness": 1,
+            "opacity": 100,
+            "groupIds": [
+              "Requirements"
+            ],
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [
+              {
+                "type": "text",
+                "id": "label_req_1"
+              }
+            ],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "semantic_id": "req_1",
+                "node_type": "Requirement",
+                "group": "Requirements",
+                "emphasis": "primary",
+                "evidence_ids": [
+                  "tent_7ec24bdb9e9a"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "label_req_1",
+            "type": "text",
+            "x": 92,
+            "y": 318.0,
+            "width": 196,
+            "height": 68,
+            "text": "Sign‑in + backend\nworkspace membership\ncheck before any ticket\nupdate",
+            "originalText": "Sign‑in + backend\nworkspace membership\ncheck before any ticket\nupdate",
+            "fontSize": 13,
+            "fontFamily": 1,
+            "textAlign": "center",
+            "verticalAlign": "middle",
+            "containerId": "node_req_1",
+            "lineHeight": 1.25,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#1e1e1e",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "strokeStyle": "solid",
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false
+          },
+          {
+            "id": "node_act_1",
+            "type": "rectangle",
+            "x": 80,
+            "y": 532,
+            "width": 220,
+            "height": 92,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#0f766e",
+            "backgroundColor": "#ffffff",
+            "fillStyle": "solid",
+            "strokeWidth": 2,
+            "roughness": 1,
+            "opacity": 100,
+            "groupIds": [
+              "Action Items"
+            ],
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [
+              {
+                "type": "text",
+                "id": "label_act_1"
+              }
+            ],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "semantic_id": "act_1",
+                "node_type": "ActionItem",
+                "group": "Action Items",
+                "emphasis": "primary",
+                "evidence_ids": [
+                  "tent_0e23fbc69788"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "label_act_1",
+            "type": "text",
+            "x": 92,
+            "y": 551.5,
+            "width": 196,
+            "height": 53,
+            "text": "Implement ClearDesk\nticket API & auth checks\nby Nov 2 2026",
+            "originalText": "Implement ClearDesk\nticket API & auth checks\nby Nov 2 2026",
+            "fontSize": 13,
+            "fontFamily": 1,
+            "textAlign": "center",
+            "verticalAlign": "middle",
+            "containerId": "node_act_1",
+            "lineHeight": 1.25,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#1e1e1e",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "strokeStyle": "solid",
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false
+          },
+          {
+            "id": "node_act_2",
+            "type": "rectangle",
+            "x": 410,
+            "y": 532,
+            "width": 220,
+            "height": 92,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#0f766e",
+            "backgroundColor": "#ffffff",
+            "fillStyle": "solid",
+            "strokeWidth": 2,
+            "roughness": 1,
+            "opacity": 100,
+            "groupIds": [
+              "Action Items"
+            ],
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [
+              {
+                "type": "text",
+                "id": "label_act_2"
+              }
+            ],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "semantic_id": "act_2",
+                "node_type": "ActionItem",
+                "group": "Action Items",
+                "emphasis": "primary",
+                "evidence_ids": [
+                  "tent_f23721d117c2"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "label_act_2",
+            "type": "text",
+            "x": 422,
+            "y": 544.0,
+            "width": 196,
+            "height": 68,
+            "text": "Implement React ticket\nlist, loading state &\nretry button by Nov 3\n2026",
+            "originalText": "Implement React ticket\nlist, loading state &\nretry button by Nov 3\n2026",
+            "fontSize": 13,
+            "fontFamily": 1,
+            "textAlign": "center",
+            "verticalAlign": "middle",
+            "containerId": "node_act_2",
+            "lineHeight": 1.25,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#1e1e1e",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "strokeStyle": "solid",
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false
+          },
+          {
+            "id": "node_q_1",
+            "type": "rectangle",
+            "x": 80,
+            "y": 758,
+            "width": 220,
+            "height": 92,
+            "angle": 0,
+            "strokeStyle": "solid",
+            "strokeColor": "#0f766e",
+            "backgroundColor": "#ffffff",
+            "fillStyle": "solid",
+            "strokeWidth": 2,
+            "roughness": 1,
+            "opacity": 100,
+            "groupIds": [
+              "Open Questions"
+            ],
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [
+              {
+                "type": "text",
+                "id": "label_q_1"
+              }
+            ],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "semantic_id": "q_1",
+                "node_type": "Question",
+                "group": "Open Questions",
+                "emphasis": "primary",
+                "evidence_ids": [
+                  "tent_0c821d9beb48"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "label_q_1",
+            "type": "text",
+            "x": 92,
+            "y": 777.5,
+            "width": 196,
+            "height": 53,
+            "text": "Should ticket updates\nuse polling or\nserver‑sent events?",
+            "originalText": "Should ticket updates\nuse polling or\nserver‑sent events?",
+            "fontSize": 13,
+            "fontFamily": 1,
+            "textAlign": "center",
+            "verticalAlign": "middle",
+            "containerId": "node_q_1",
+            "lineHeight": 1.25,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#1e1e1e",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "strokeStyle": "solid",
+            "roughness": 1,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false
+          },
+          {
+            "id": "notes_page_952aa83dc436_0",
+            "type": "rectangle",
+            "x": 1100,
+            "y": 80,
+            "width": 560,
+            "height": 754,
+            "angle": 0,
+            "strokeColor": "#8a8a8a",
+            "backgroundColor": "#fffdf7",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "project_notes_page",
+                "semantic_id": "project_notes",
+                "page": 1
+              }
+            }
+          },
+          {
+            "id": "lbl_notes_hdr_952aa83dc436",
+            "type": "text",
+            "x": 1124,
+            "y": 104,
+            "width": 512,
+            "height": 52,
+            "text": "ClearDesk – Fixed Sources Architecture\nMeeting",
+            "originalText": "ClearDesk – Fixed Sources Architecture\nMeeting",
+            "fontSize": 19,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.2,
+            "baseline": 18,
+            "autoResize": false,
+            "strokeColor": "#202522",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "project_notes_title",
+                "semantic_id": "project_notes"
+              }
+            }
+          },
+          {
+            "id": "note_section_571d165b04ff_header",
+            "type": "text",
+            "x": 1124,
+            "y": 160,
+            "width": 512,
+            "height": 20,
+            "text": "Key Decisions",
+            "originalText": "Key Decisions",
+            "fontSize": 16,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.2,
+            "baseline": 13,
+            "autoResize": false,
+            "strokeColor": "#1f4d40",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_section_header",
+                "section_id": "sec_1",
+                "section_order": 1,
+                "evidence_ids": [],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_section_571d165b04ff_body",
+            "type": "rectangle",
+            "x": 1112,
+            "y": 156,
+            "width": 536,
+            "height": 184,
+            "angle": 0,
+            "strokeColor": "#e2e6e1",
+            "backgroundColor": "#fbfdfb",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_section_body",
+                "section_id": "sec_1",
+                "evidence_ids": [],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_block_e46af07b2a4c_text",
+            "type": "text",
+            "x": 1128,
+            "y": 192,
+            "width": 504,
+            "height": 34,
+            "text": "React ticket page will call FastAPI ticket API over HTTPS.",
+            "originalText": "React ticket page will call FastAPI ticket API over HTTPS.",
+            "fontSize": 12,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.4,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#202522",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_block",
+                "block_id": "blk_1",
+                "block_type": "bullet",
+                "section_id": "sec_1",
+                "block_items": [],
+                "block_text": "React ticket page will call FastAPI ticket API over HTTPS.",
+                "block_rows": [],
+                "tone": "neutral",
+                "evidence_ids": [
+                  "tent_bf24bdc6e7d8"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_block_5a41ebcea17d_text",
+            "type": "text",
+            "x": 1128,
+            "y": 238,
+            "width": 504,
+            "height": 34,
+            "text": "FastAPI will read/write tickets in PostgreSQL.",
+            "originalText": "FastAPI will read/write tickets in PostgreSQL.",
+            "fontSize": 12,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.4,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#202522",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_block",
+                "block_id": "blk_2",
+                "block_type": "bullet",
+                "section_id": "sec_1",
+                "block_items": [],
+                "block_text": "FastAPI will read/write tickets in PostgreSQL.",
+                "block_rows": [],
+                "tone": "neutral",
+                "evidence_ids": [
+                  "tent_bf24bdc6e7d8"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_block_ab852036f431_text",
+            "type": "text",
+            "x": 1128,
+            "y": 284,
+            "width": 504,
+            "height": 42,
+            "text": "Spreadsheet replacement rejected – PostgreSQL remains the\napproved ticket store for this release.",
+            "originalText": "Spreadsheet replacement rejected – PostgreSQL remains the\napproved ticket store for this release.",
+            "fontSize": 12,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.4,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#202522",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_block",
+                "block_id": "blk_3",
+                "block_type": "bullet",
+                "section_id": "sec_1",
+                "block_items": [],
+                "block_text": "Spreadsheet replacement rejected – PostgreSQL remains the approved ticket store for this release.",
+                "block_rows": [],
+                "tone": "neutral",
+                "evidence_ids": [
+                  "tent_ed94540b611c"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_section_54d4144faa15_header",
+            "type": "text",
+            "x": 1124,
+            "y": 364,
+            "width": 512,
+            "height": 20,
+            "text": "Requirements",
+            "originalText": "Requirements",
+            "fontSize": 16,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.2,
+            "baseline": 13,
+            "autoResize": false,
+            "strokeColor": "#1f4d40",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_section_header",
+                "section_id": "sec_2",
+                "section_order": 2,
+                "evidence_ids": [],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_section_54d4144faa15_body",
+            "type": "rectangle",
+            "x": 1112,
+            "y": 360,
+            "width": 536,
+            "height": 92,
+            "angle": 0,
+            "strokeColor": "#e2e6e1",
+            "backgroundColor": "#fbfdfb",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_section_body",
+                "section_id": "sec_2",
+                "evidence_ids": [],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_block_bb93ec70b15a_text",
+            "type": "text",
+            "x": 1128,
+            "y": 396,
+            "width": 504,
+            "height": 42,
+            "text": "ClearDesk requires sign‑in and a backend workspace membership\ncheck before any ticket update.",
+            "originalText": "ClearDesk requires sign‑in and a backend workspace membership\ncheck before any ticket update.",
+            "fontSize": 12,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.4,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#202522",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_block",
+                "block_id": "blk_4",
+                "block_type": "bullet",
+                "section_id": "sec_2",
+                "block_items": [],
+                "block_text": "ClearDesk requires sign‑in and a backend workspace membership check before any ticket update.",
+                "block_rows": [],
+                "tone": "neutral",
+                "evidence_ids": [
+                  "tent_7ec24bdb9e9a"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_section_776b26ca85b2_header",
+            "type": "text",
+            "x": 1124,
+            "y": 476,
+            "width": 512,
+            "height": 20,
+            "text": "Action Items",
+            "originalText": "Action Items",
+            "fontSize": 16,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.2,
+            "baseline": 13,
+            "autoResize": false,
+            "strokeColor": "#1f4d40",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_section_header",
+                "section_id": "sec_3",
+                "section_order": 3,
+                "evidence_ids": [],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_section_776b26ca85b2_body",
+            "type": "rectangle",
+            "x": 1112,
+            "y": 472,
+            "width": 536,
+            "height": 146,
+            "angle": 0,
+            "strokeColor": "#e2e6e1",
+            "backgroundColor": "#fbfdfb",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_section_body",
+                "section_id": "sec_3",
+                "evidence_ids": [],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_block_2c42f9556b1c_text",
+            "type": "text",
+            "x": 1128,
+            "y": 508,
+            "width": 504,
+            "height": 42,
+            "text": "SPEAKER_02 will implement the ClearDesk ticket API and\nauthorization checks by November 2 2026.",
+            "originalText": "SPEAKER_02 will implement the ClearDesk ticket API and\nauthorization checks by November 2 2026.",
+            "fontSize": 12,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.4,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#202522",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_block",
+                "block_id": "blk_5",
+                "block_type": "bullet",
+                "section_id": "sec_3",
+                "block_items": [],
+                "block_text": "SPEAKER_02 will implement the ClearDesk ticket API and authorization checks by November 2 2026.",
+                "block_rows": [],
+                "tone": "neutral",
+                "evidence_ids": [
+                  "tent_0e23fbc69788"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_block_dea490ae7202_text",
+            "type": "text",
+            "x": 1128,
+            "y": 562,
+            "width": 504,
+            "height": 42,
+            "text": "SPEAKER_01 will implement the React ticket list, loading state\nand retry button by November 3 2026.",
+            "originalText": "SPEAKER_01 will implement the React ticket list, loading state\nand retry button by November 3 2026.",
+            "fontSize": 12,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.4,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#202522",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_block",
+                "block_id": "blk_6",
+                "block_type": "bullet",
+                "section_id": "sec_3",
+                "block_items": [],
+                "block_text": "SPEAKER_01 will implement the React ticket list, loading state and retry button by November 3 2026.",
+                "block_rows": [],
+                "tone": "neutral",
+                "evidence_ids": [
+                  "tent_f23721d117c2"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_section_42c6b7c09121_header",
+            "type": "text",
+            "x": 1124,
+            "y": 642,
+            "width": 512,
+            "height": 20,
+            "text": "Open Questions",
+            "originalText": "Open Questions",
+            "fontSize": 16,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.2,
+            "baseline": 13,
+            "autoResize": false,
+            "strokeColor": "#1f4d40",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_section_header",
+                "section_id": "sec_4",
+                "section_order": 4,
+                "evidence_ids": [],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_section_42c6b7c09121_body",
+            "type": "rectangle",
+            "x": 1112,
+            "y": 638,
+            "width": 536,
+            "height": 84,
+            "angle": 0,
+            "strokeColor": "#e2e6e1",
+            "backgroundColor": "#fbfdfb",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "roundness": {
+              "type": 3
+            },
+            "boundElements": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_section_body",
+                "section_id": "sec_4",
+                "evidence_ids": [],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "note_block_c9077f875987_text",
+            "type": "text",
+            "x": 1128,
+            "y": 674,
+            "width": 504,
+            "height": 34,
+            "text": "Should ticket updates use polling or server‑sent events?",
+            "originalText": "Should ticket updates use polling or server‑sent events?",
+            "fontSize": 12,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.4,
+            "baseline": 12,
+            "autoResize": false,
+            "strokeColor": "#202522",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "angle": 0,
+            "groupIds": [],
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "note_block",
+                "block_id": "blk_7",
+                "block_type": "bullet",
+                "section_id": "sec_4",
+                "block_items": [],
+                "block_text": "Should ticket updates use polling or server‑sent events?",
+                "block_rows": [],
+                "tone": "neutral",
+                "evidence_ids": [
+                  "tent_0c821d9beb48"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          },
+          {
+            "id": "visual_22725e1640b3_mermaid",
+            "type": "text",
+            "x": 80,
+            "y": 950,
+            "width": 900,
+            "height": 480,
+            "text": "ClearDesk Ticket Flow\nIllustrate API and UI interactions",
+            "originalText": "ClearDesk Ticket Flow\nIllustrate API and UI interactions",
+            "fontSize": 18,
+            "fontFamily": 1,
+            "textAlign": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.35,
+            "autoResize": false,
+            "angle": 0,
+            "groupIds": [],
+            "strokeColor": "#1f3a34",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 1,
+            "roughness": 0,
+            "opacity": 100,
+            "isDeleted": false,
+            "customData": {
+              "visual": {
+                "type": "mermaid_diagram",
+                "visualization_id": "viz_1",
+                "mermaid": "graph TD\n  A[React Ticket Page] -->|HTTPS| B[FastAPI Ticket API]\n  B -->|Read/Write| C[PostgreSQL Ticket Store]\n  A -->|Auth Check| D[Backend Workspace Membership]\n  D -->|Allow| B\n  D -->|Reject| B\n  subgraph \"UI States\"\n    E[Loading]\n    F[Retry Button]\n  end\n  A --> E\n  E --> F\n  F --> B",
+                "kind": "mermaid",
+                "evidence_ids": [
+                  "tent_bf24bdc6e7d8",
+                  "tent_7ec24bdb9e9a"
+                ],
+                "support_type": "explicit"
+              }
+            }
+          }
+        ],
+        "app_state": {
+          "theme": "light",
+          "viewBackgroundColor": "#ffffff",
+          "meeting_canvas": {
+            "meeting_id": "mtg_45f7e0616688",
+            "notes_structure_version": "meeting-notes-v3",
+            "ai_status": "ai",
+            "plan_fingerprint": "32aa0c1bcea1e8fd6a2e10e67e75a57ca11605d529bc9200260b714ca371d854",
+            "evidence_ids": [
+              "ev_25c8374367aa",
+              "ev_b8de354ed7a4",
+              "ev_12d032802a1e",
+              "ev_22880b7ea54b",
+              "ev_88199a90d9df",
+              "ev_1406082798ca",
+              "ev_0ef038f48774",
+              "ev_5ae5ae81c65e"
+            ],
+            "transcript_entry_count": 8,
+            "discussion_snippet_count": 8,
+            "context_scope": "complete_meeting_discussion",
+            "project_filtering": false,
+            "discussion_filter": {
+              "kept": 8,
+              "dropped_noise": 0,
+              "total": 8
+            },
+            "batches": 1,
+            "batches_ai": 1,
+            "notes_language": "en",
+            "translation_pending_count": 0,
+            "non_english_fields_withheld": 0,
+            "verification": {
+              "checked": 15,
+              "verified": 15,
+              "unverified": [],
+              "unverified_total": 0,
+              "version": 2
+            }
+          }
+        },
+        "extracted_nodes": [],
+        "created_at": "2026-10-27T09:23:16.733476",
+        "updated_at": "2026-10-27T09:23:19.288056"
+      },
+      "synced": true,
+      "revision_number": 2,
+      "ai_status": "ai",
+      "plan_fingerprint": "32aa0c1bcea1e8fd6a2e10e67e75a57ca11605d529bc9200260b714ca371d854",
+      "evidence_count": 8,
+      "transcript_entry_count": 8,
+      "discussion_snippet_count": 8,
+      "context_scope": "complete_meeting_discussion",
+      "project_filtering": false,
+      "discussion_filter": {
+        "kept": 8,
+        "dropped_noise": 0,
+        "total": 8
+      },
+      "batches": 1,
+      "batches_ai": 1,
+      "verification": {
+        "checked": 15,
+        "verified": 15,
+        "unverified": [],
+        "unverified_total": 0,
+        "version": 2
+      }
+    }
+  }
+}

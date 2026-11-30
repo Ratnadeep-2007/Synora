@@ -1,0 +1,52 @@
+[
+  {
+    "case": "slack_message",
+    "source": "slack",
+    "status": "normalized"
+  },
+  {
+    "case": "whatsapp_text",
+    "source": "whatsapp",
+    "status": "normalized"
+  },
+  {
+    "case": "excalidraw_input",
+    "source": "excalidraw",
+    "status": "normalized"
+  },
+  {
+    "case": "manual_text",
+    "source": "manual_text",
+    "status": "normalized"
+  },
+  {
+    "case": "requirements.md",
+    "source": "file_upload",
+    "status": "normalized"
+  },
+  {
+    "case": "sample_tickets.csv",
+    "source": "file_upload",
+    "status": "normalized"
+  },
+  {
+    "case": "shared_whiteboard.png",
+    "source": "image_upload",
+    "status": "normalized"
+  },
+  {
+    "case": "whatsapp_image",
+    "source": "whatsapp",
+    "status": "normalized"
+  },
+  {
+    "case": "uploaded_audio",
+    "source": "manual_audio",
+    "status": "normalized"
+  },
+  {
+    "case": "whatsapp_audio",
+    "source": "whatsapp",
+    "status": "normalized"
+  }
+]
